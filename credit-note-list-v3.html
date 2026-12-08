@@ -260,6 +260,36 @@ th.num .th-s{justify-content:flex-end;width:100%}
 .card + .pager{margin-top:-17px;min-height:48px;padding:6px 8px 6px 16px;box-sizing:border-box;background:var(--surface);border:1px solid var(--line);border-top-color:var(--line2);border-radius:0 0 8px 8px;flex-wrap:wrap;row-gap:4px}
 .cn3-tb{align-items:center;flex-wrap:wrap}
 .ftb .cn2-seg button{height:33px}
+/* Credit note details pop-up (review 07-Dec): same document layout as Ready to invoice in Voyage Invoicing (.ri) */
+.ri{padding:0 32px 28px;max-width:1240px;width:100%;margin:0 auto;box-sizing:border-box;font-size:13px;line-height:19px}
+.ri .k{font-size:11px;line-height:16px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);font-weight:600;display:block}
+.ri-hd{text-align:center;padding:24px 0 18px;border-bottom:1px solid var(--line2)}.ri-hd h1{margin:0;font-size:24px;line-height:30px;letter-spacing:.04em;font-weight:700}
+.ri-err{color:var(--bad);letter-spacing:0}.ri-sub{margin-top:6px;font-size:13px}
+.ri-errs{margin-top:18px;padding:10px 14px;border-radius:6px;background:var(--badbg);border:1px solid var(--badbd);color:var(--bad);font-size:13px}.ri-errs ul{margin:4px 0 0;padding-inline-start:18px}.ri-errs .mu{color:var(--bad);opacity:.8}
+.ri-strip{display:grid;grid-template-columns:repeat(3,1fr);margin-top:20px;border:1px solid var(--line);border-radius:8px}.ri-strip>div{padding:12px 16px;border-inline-start:1px solid var(--line)}.ri-strip>div:first-child{border-inline-start:0}.ri-strip .v{margin-top:4px;font-weight:600;font-size:15px;line-height:20px}
+.ri-parties{display:grid;grid-template-columns:1fr 1fr 1fr;gap:32px;margin-top:24px}.ri-parties .n{font-weight:600;font-size:15px;line-height:21px;margin-top:8px}.ri-parties .l{color:var(--muted2)}
+.ri-kv{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin-top:8px}.ri-kv span:nth-child(odd){color:var(--muted)}
+.ri-ship{margin-top:24px;padding:16px 20px;border-radius:8px;background:var(--sub);display:grid;grid-template-columns:repeat(3,1fr);gap:14px 32px}.ri-ship .v{margin-top:2px;font-weight:500}
+.ri-tbl{width:100%;border-collapse:collapse;margin-top:24px;font-size:13px}.ri-tbl th{background:var(--bg);text-align:left;font-weight:600;font-size:12px;color:var(--muted2);padding:10px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+.ri-tbl td{padding:10px 8px;border-bottom:1px solid var(--line2);white-space:nowrap;font-variant-numeric:tabular-nums;vertical-align:middle}.ri-tbl td.w{white-space:normal;min-width:180px;font-weight:500}.ri-tbl .r{text-align:end}
+.ri-tbl th:first-child,.ri-tbl td:first-child{padding-inline-start:12px}.ri-tbl tr.add td{background:var(--tint2)}
+.ri-bt{display:grid;grid-template-columns:1fr 360px;gap:48px;margin-top:20px;align-items:start}
+.ri-tot{display:flex;flex-direction:column;gap:8px}.ri-tot>div{display:flex;justify-content:space-between;gap:16px;font-variant-numeric:tabular-nums}.ri-tot>div.g{border-top:1px solid var(--ink);padding-top:10px;margin-top:2px;font-weight:700;font-size:16px;line-height:22px}
+.ri-words{margin-top:14px;padding:10px 14px;border-radius:6px;background:var(--sub);color:var(--muted2)}
+.cm2-code{display:inline-flex;align-items:center;height:26px;padding:0 10px;border-radius:6px;background:var(--tint);color:var(--accent2);font-size:13px;font-weight:600}
+.cnd .dh{align-items:center;padding:14px 16px 14px 24px;gap:12px}.cnd .dh .cn2-src,.cnd .dh .cn2-st{flex:none}
+.cnd-h{display:flex;flex-direction:column;margin-inline-end:auto;min-width:0}.cnd-h h2{margin:0;font-size:16px;font-weight:600;line-height:22px}.cnd-h span{font-size:12px;color:var(--muted)}
+.cnd-b{flex:1 1 auto;min-height:0;overflow:auto;background:var(--surface)}.cnd-b .ri{max-width:none}
+.cnd-note{margin:8px 0 0;font-size:12px;line-height:17px;color:var(--muted)}.cnd-rm{margin:8px 0 0;color:var(--muted2);white-space:pre-wrap}
+.cnd-apr{margin-top:28px;padding-top:20px;border-top:1px solid var(--line2)}.cnd-apr .cn2-ap{margin-top:12px;max-width:640px}
+.cnd-accs{margin-top:24px}.cnd-accs .acc{border:1px solid var(--line);border-radius:8px;overflow:hidden;min-width:0}
+.cnd-accs .acc-h{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:12px;width:100%;padding:12px 16px}.cnd-accs .acc-h:hover{background:var(--hover2)}.cnd-accs .acc-h:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.cnd-accs .acc-tx{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:2px}.cnd-accs .acc-t{font-size:14px;font-weight:600;color:var(--ink)}.cnd-accs .acc-s{font-size:12px;color:var(--muted)}.cnd-accs .acc-h[aria-expanded=true] .acc-s{display:none}
+.cnd-accs .acc-b{padding:0 16px 16px;overflow-x:auto}
+.cnd-tl{margin-top:12px}.cnd-tl .cnd-tl1{flex:1 1 auto;min-width:0;flex-direction:row!important;justify-content:space-between;gap:24px}.cnd-tl .cnd-tl1>div{display:flex;flex-direction:column;gap:1px;min-width:0}.cnd-at{flex:none;font-size:12px;color:var(--muted);white-space:nowrap;text-align:end}
+.fl-ev .cn2-mk{border-color:var(--accent);color:var(--accent);font-size:9px}.cn2-fl li.fl-ev:not(:last-child)::after{background:var(--line)}
+.ri-tbl td.cnd-wrap{white-space:normal;color:var(--muted)}
+.cnd-f{display:flex;align-items:center;gap:10px}.cnd-hint{margin-inline-end:auto;font-size:12px;color:var(--muted)}
 </style>
 <link rel="stylesheet" href="girs-ui.css">
 </helmet>
@@ -300,11 +330,11 @@ th.num .th-s{justify-content:flex-end;width:100%}
               <sc-if value="{{shell.flyOn}}" hint-placeholder-val="{{ false }}"><div class="ng-fh">{{shell.l.g1}}</div></sc-if>
           <a href="invoice-list-v3.html" class="nav-item" title="Invoice List">Invoice List
           </a>
-          <a href="manual-invoice.html" class="nav-item" title="{{shell.l.nManualInvoice}}">{{shell.l.nManualInvoice}}
+          <a href="manual-invoice-v2.html" class="nav-item" title="{{shell.l.nManualInvoice}}">{{shell.l.nManualInvoice}}
           </a>
           <a href="credit-note-list-v3.html" class="nav-item nav-on" aria-current="page" title="{{shell.l.nCreditNoteList}}">{{shell.l.nCreditNoteList}}
           </a>
-          <a href="refund-requests.html" class="nav-item" title="Refund Requests">Refund Requests
+          <a href="refund-requests.html" class="nav-item" title="Credit Note Requests">Credit Note Requests
           </a>
             </div>
           </sc-if>
@@ -321,6 +351,8 @@ th.num .th-s{justify-content:flex-end;width:100%}
           <a href="integration-monitor.html" class="nav-item" title="{{shell.l.nIntegrationMonitor}}">{{shell.l.nIntegrationMonitor}}
           </a>
           <a href="mis-reports-v2.html" class="nav-item" title="MIS Reports">MIS Reports
+          </a>
+          <a href="exception-control-tower.html" class="nav-item" title="Exception Control Tower">Exception Control Tower
           </a>
             </div>
           </sc-if>
@@ -342,13 +374,15 @@ th.num .th-s{justify-content:flex-end;width:100%}
           </a>
           <a href="charge-master-v2c.html" class="nav-item" title="{{shell.l.nChargeMaster}}">{{shell.l.nChargeMaster}}
           </a>
+          <a href="tax-setup.html" class="nav-item" title="{{shell.l.nTaxSetup}}">{{shell.l.nTaxSetup}}
+          </a>
           <a href="tariff-setup.html" class="nav-item" title="Tariff Setup">Tariff Setup
           </a>
           <a href="business-rule-engine-v8.html" class="nav-item" title="Business Rule Engine">Business Rule Engine
           </a>
-          <a href="accounting-configuration.html" class="nav-item" title="{{shell.l.nAccountingConfig}}">{{shell.l.nAccountingConfig}}
-          </a>
           <a href="exchange-rate-master.html" class="nav-item" title="{{shell.l.nExchangeRate}}">{{shell.l.nExchangeRate}}
+          </a>
+          <a href="rbac.html" class="nav-item" title="Role Based Access Control">Role Based Access Control
           </a>
             </div>
           </sc-if>
@@ -369,8 +403,6 @@ th.num .th-s{justify-content:flex-end;width:100%}
           <a href="city-master.html" class="nav-item" title="{{shell.l.nCityMaster}}">{{shell.l.nCityMaster}}
           </a>
           <a href="port-master.html" class="nav-item" title="{{shell.l.nPortMaster}}">{{shell.l.nPortMaster}}
-          </a>
-          <a href="tax-setup.html" class="nav-item" title="{{shell.l.nTaxSetup}}">{{shell.l.nTaxSetup}}
           </a>
             </div>
           </sc-if>
@@ -397,28 +429,19 @@ th.num .th-s{justify-content:flex-end;width:100%}
             <input id="gq" class="input" placeholder="{{shell.ph}}" autocomplete="off" spellcheck="false">
           </div>
           <div class="grow"></div>
-          <div class="gctx" style="position: relative">
-            <label for="ghub" class="sr">Hub</label>
-            <select id="ghub" class="select select-sm" value="{{shell.hub}}" onChange="{{shell.setHub}}" style="width: 148px">
-              <option value="SIN">Singapore · SIN</option>
-              <option value="NSA">India · NSA</option>
-              <option value="LCH">Thailand · LCH</option>
-              <option value="PKG">Malaysia · PKG</option>
-              <option value="JED">Saudi Arabia · JED</option>
-              <option value="ZLO">Mexico · ZLO</option>
-            </select>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position: absolute; inset-inline-end: 10px; top: 50%; margin-top: -8px; pointer-events: none; color: var(--muted)"><path d="M6 9l6 6 6-6"></path></svg>
+          <sc-for list="{{shell.ctx.dds}}" as="d" hint-placeholder-count="3">
+          <div class="hdd gctx hdd-{{d.key}}">
+            <button class="{{d.btn}}" style="{{d.w}}" aria-haspopup="listbox" aria-expanded="{{d.aria}}" aria-label="{{d.name}}: {{d.label}}" title="{{d.name}}: {{d.tip}}" onClick="{{d.toggle}}"><span class="hdd-v">{{d.label}}</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
+            <sc-if value="{{d.open}}" hint-placeholder-val="{{ false }}">
+              <button class="hdd-scrim" tabindex="-1" aria-hidden="true" onClick="{{d.close}}"></button>
+              <div class="hdd-p" role="dialog" aria-label="Select {{d.lname}}">
+                <sc-if value="{{d.search}}" hint-placeholder-val="{{ true }}"><div class="hdd-s"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg><input class="hdd-q" placeholder="Search {{d.lname}}" aria-label="Search {{d.lname}}" autocomplete="off" value="{{d.q}}" onInput="{{d.setQ}}" onKeyDown="{{d.key2}}"></div></sc-if>
+                <ul class="hdd-l" role="listbox" aria-label="{{d.name}}"><sc-for list="{{d.items}}" as="o" hint-placeholder-count="6"><li><button class="{{o.cls}}" role="option" aria-selected="{{o.on}}" onClick="{{o.pick}}"><span>{{o.label}}</span><span class="hdd-c">{{o.sub}}</span></button></li></sc-for></ul>
+                <sc-if value="{{d.none}}" hint-placeholder-val="{{ false }}"><div class="hdd-e">No {{d.lname}} matches your search</div></sc-if>
+              </div>
+            </sc-if>
           </div>
-          <div class="gctx" style="position: relative">
-            <label for="gent" class="sr">Entity</label>
-            <select id="gent" class="select select-sm" value="{{shell.ent}}" onChange="{{shell.setEnt}}" style="width: 100px">
-              <option value="PIL">PIL</option>
-              <option value="MELL">MELL</option>
-              <option value="MSC">MSC</option>
-            </select>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position: absolute; inset-inline-end: 10px; top: 50%; margin-top: -8px; pointer-events: none; color: var(--muted)"><path d="M6 9l6 6 6-6"></path></svg>
-          </div>
-          <span class="chip gperiod" style="background: var(--okbg); color: var(--ok); height: 32px; border-radius: 6px"><span style="width: 8px; height: 8px; border-radius: 50%; background: var(--okdot)"></span>Period [Fiscal period] · Open</span>
+          </sc-for>
           <div class="ghl">
             <button class="{{shell.health.cls}}" aria-haspopup="dialog" aria-expanded="{{shell.health.aria}}" aria-label="{{shell.health.label}}" title="{{shell.health.label}}" onClick="{{shell.health.toggle}}">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"></path></svg>
@@ -430,6 +453,18 @@ th.num .th-s{justify-content:flex-end;width:100%}
                 <div class="ghl-h"><div><b>System health</b><small>{{shell.health.upd}}</small></div><span class="{{shell.health.tone}}">{{shell.health.sum}}</span></div>
                 <ul><sc-for list="{{shell.health.items}}" as="h" hint-placeholder-count="10"><sc-if value="{{h.isHead}}" hint-placeholder-val="{{ false }}"><li class="ghl-g">{{h.head}}</li></sc-if><sc-if value="{{h.isRow}}" hint-placeholder-val="{{ true }}"><li class="ghl-r"><i class="{{h.dot}}" aria-hidden="true"></i><span class="ghl-b"><b>{{h.name}}</b><small>{{h.detail}}</small></span><span class="{{h.sc}}">{{h.state}}</span></li></sc-if></sc-for></ul>
                 <a class="ghl-f lnk" href="integration-monitor.html">Open Integration Monitor</a>
+              </div>
+            </sc-if>
+          </div>
+          <div class="gnt">
+            <button class="btn btn-icon" aria-haspopup="dialog" aria-expanded="{{shell.ctx.nt.aria}}" aria-label="Notifications" title="Notifications" onClick="{{shell.ctx.nt.toggle}}">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"></path><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"></path></svg>
+            </button>
+            <sc-if value="{{shell.ctx.nt.open}}" hint-placeholder-val="{{ false }}">
+              <button class="gnt-scrim" tabindex="-1" aria-hidden="true" onClick="{{shell.ctx.nt.close}}"></button>
+              <div class="gnt-p" role="dialog" aria-label="Notifications">
+                <div class="gnt-h">Notifications</div>
+                <div class="gnt-b">Under discussion</div>
               </div>
             </sc-if>
           </div>
@@ -502,7 +537,7 @@ th.num .th-s{justify-content:flex-end;width:100%}
             <p style="margin: 0; font-size: 12px; line-height: 16px; color: var(--muted)">Automatic and manual credit notes · full or partial credit · posted to GFS</p>
           </div>
           <div class="gright" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 10px; margin-inline-start: auto">
-          <nav aria-label="Design versions" style="display: flex; align-items: center; gap: 8px"><span style="font-size: 12px; color: var(--muted)">Version</span><div style="display: flex; gap: 2px; padding: 2px; border-radius: 6px; background: var(--neutral)"><a class="lay" href="credit-note-list.html" title="Current">1</a><a class="lay" href="credit-note-list-v2.html" title="Partial credit">2</a><a class="lay" href="credit-note-list-v3.html" aria-current="page" title="Same as Invoice List">3</a></div></nav>
+          
           <span class="chip" style="background: var(--warnbg); color: var(--warn); height: 32px; border-radius: 6px">Sample values</span>
           <div style="position: relative">
             <label for="gexp" class="sr">Export</label>
@@ -538,7 +573,7 @@ th.num .th-s{justify-content:flex-end;width:100%}
         <section class="card" style="flex: 1 1 auto; min-height: 0; overflow: auto">
           <table class="lst">
             <thead><tr><th class="c-sel"><input type="checkbox" class="cbx" aria-label="Select all credit notes" checked="{{allOn}}" onChange="{{toggleAll}}"></th><th class="c-no {{noSort.cls}}" aria-sort="{{noSort.aria}}"><button class="th-s" onClick="{{noSort.sort}}" title="Click to sort">Credit Note No.<span class="th-i" aria-hidden="true">{{noSort.ic}}</span></button></th><sc-for list="{{headCols}}" as="h" hint-placeholder-count="11"><th class="{{h.cls}}" draggable="true" data-hcol="{{h.k}}" aria-sort="{{h.aria}}" title="Drag to move the column"><button class="th-s" onClick="{{h.sort}}" title="Click to sort">{{h.label}}<span class="th-i" aria-hidden="true">{{h.ic}}</span></button></th></sc-for><th class="c-act">Action</th></tr></thead>
-            <tbody><sc-for list="{{rows}}" as="r" hint-placeholder-count="8"><tr class="{{r.rowCls}}" data-found="{{r.hl}}"><td class="c-sel"><input type="checkbox" class="cbx" aria-label="Select {{r.no}}" checked="{{r.on}}" onChange="{{r.toggle}}"></td><td class="c-no"><button class="lnk mono" onClick="{{r.details}}" title="View Credit Note Details">{{r.no}}</button></td><sc-for list="{{r.cells}}" as="x" hint-placeholder-count="11"><td class="{{x.cls}}" style="{{x.st}}"><sc-if value="{{x.isChip}}" hint-placeholder-val="{{ true }}"><span class="chip" style="{{x.pill}}">{{x.t}}</span></sc-if><sc-if value="{{x.isTxt}}" hint-placeholder-val="{{ false }}">{{x.t}}</sc-if><sc-if value="{{x.isDash}}" hint-placeholder-val="{{ false }}"><span class="mu">—</span></sc-if><sc-if value="{{x.isLink}}" hint-placeholder-val="{{ false }}"><button class="lnk mono" onClick="{{x.go}}" title="View Invoice">{{x.t}}</button></sc-if><sc-if value="{{x.isStack}}" hint-placeholder-val="{{ false }}"><span class="stack"><sc-for list="{{x.vals}}" as="a" hint-placeholder-count="1"><span>{{a}}</span></sc-for></span></sc-if></td></sc-for><td class="c-act"><button class="dots" aria-label="Actions for {{r.no}}" aria-haspopup="menu" aria-expanded="{{r.menuOpen}}" onClick="{{r.openMenu}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="1.8"></circle><circle cx="12" cy="12" r="1.8"></circle><circle cx="12" cy="19" r="1.8"></circle></svg></button></td></tr></sc-for></tbody>
+            <tbody><sc-for list="{{rows}}" as="r" hint-placeholder-count="8"><tr class="{{r.rowCls}}" data-found="{{r.hl}}"><td class="c-sel"><input type="checkbox" class="cbx" aria-label="Select {{r.no}}" checked="{{r.on}}" onChange="{{r.toggle}}"></td><td class="c-no"><button class="lnk mono" onClick="{{r.pdf}}" title="{{r.pdfT}}">{{r.no}}</button></td><sc-for list="{{r.cells}}" as="x" hint-placeholder-count="11"><td class="{{x.cls}}" style="{{x.st}}"><sc-if value="{{x.isChip}}" hint-placeholder-val="{{ true }}"><span class="chip" style="{{x.pill}}">{{x.t}}</span></sc-if><sc-if value="{{x.isTxt}}" hint-placeholder-val="{{ false }}">{{x.t}}</sc-if><sc-if value="{{x.isDash}}" hint-placeholder-val="{{ false }}"><span class="mu">—</span></sc-if><sc-if value="{{x.isLink}}" hint-placeholder-val="{{ false }}"><button class="lnk mono" onClick="{{x.go}}" title="View Invoice">{{x.t}}</button></sc-if><sc-if value="{{x.isStack}}" hint-placeholder-val="{{ false }}"><span class="stack"><sc-for list="{{x.vals}}" as="a" hint-placeholder-count="1"><span>{{a}}</span></sc-for></span></sc-if></td></sc-for><td class="c-act"><button class="dots" aria-label="Actions for {{r.no}}" aria-haspopup="menu" aria-expanded="{{r.menuOpen}}" onClick="{{r.openMenu}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="1.8"></circle><circle cx="12" cy="12" r="1.8"></circle><circle cx="12" cy="19" r="1.8"></circle></svg></button></td></tr></sc-for></tbody>
           </table>
           <sc-if value="{{empty}}" hint-placeholder-val="{{ false }}"><div style="padding: 40px; text-align: center; color: var(--muted)">No credit notes match these filters</div></sc-if>
         </section>
@@ -559,40 +594,56 @@ th.num .th-s{justify-content:flex-end;width:100%}
         <div class="df"><button class="btn" onClick="{{dlg.close}}">{{dlg.closeL}}</button><sc-if value="{{dlg.isMail}}" hint-placeholder-val="{{ false }}"><button class="btn btn-primary" onClick="{{dlg.ok}}">{{dlg.okL}}</button></sc-if></div>
       </div></sc-if>
       <sc-if value="{{dr.on}}" hint-placeholder-val="{{ false }}">
-        <button class="cn2-scrim" tabindex="-1" aria-label="Close" onClick="{{dr.close}}"></button>
-        <aside class="cn2-dr" role="dialog" aria-modal="true" aria-labelledby="cn2-dt">
-          <div class="cn2-dh">
-            <div><div class="cn2-dh1"><h2 id="cn2-dt" class="mono">{{dr.no}}</h2><span class="cn2-src {{dr.srcCls}}">{{dr.src}}</span><span class="cn2-st {{dr.stCls}}">{{dr.stT}}</span></div><p>Credit note against <span class="mono">{{dr.orig}}</span> · {{dr.party}}</p></div>
-            <div class="cn2-pdf"><sc-if value="{{dr.canReview}}" hint-placeholder-val="{{ false }}"><a class="btn btn-sm btn-primary" href="{{dr.rvHref}}" style="text-decoration: none">Review</a></sc-if><button class="btn btn-sm" onClick="{{dr.viewPdf}}" disabled="{{dr.pdfDis}}" title="{{dr.pdfTip}}">View PDF</button><button class="btn btn-sm" onClick="{{dr.dlPdf}}" disabled="{{dr.pdfDis}}" title="{{dr.pdfTip}}">Download PDF</button><button class="btn btn-icon btn-sm" onClick="{{dr.close}}" aria-label="Close" title="Close" style="width: 32px; flex: none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div>
+        <!-- Credit note details (review 07-Dec): pop-up with the same layout as Ready to invoice in Voyage Invoicing -->
+        <button class="scrim" tabindex="-1" aria-label="Close" onClick="{{dr.close}}" style="z-index: 70"></button>
+        <div class="dlg doc dim cnd" style="z-index: 71" role="dialog" aria-modal="true" aria-labelledby="cnd-t">
+          <div class="dh">
+            <span class="cm2-code mono">{{dr.no}}</span>
+            <div class="cnd-h"><h2 id="cnd-t">Credit note details</h2><span>{{dr.head}}</span></div>
+            <span class="cn2-src {{dr.srcCls}}">{{dr.src}}</span><span class="cn2-st {{dr.stCls}}">{{dr.stT}}</span>
+            <button class="btn btn-icon btn-sm" aria-label="Close" onClick="{{dr.close}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
           </div>
-          <div class="cn2-tabs" role="tablist"><sc-for list="{{dr.tabs}}" as="t" hint-placeholder-count="4"><button role="tab" aria-selected="{{t.on}}" onClick="{{t.go}}">{{t.t}}</button></sc-for></div>
-          <div class="cn2-db">
-            <sc-if value="{{dr.isExc}}" hint-placeholder-val="{{ false }}"><div class="cn2-exc" role="alert"><b>Needs action</b><span>{{dr.exc}}</span><div><button class="btn btn-primary" onClick="{{dr.retry}}">{{dr.excRetryT}}</button><button class="btn" onClick="{{dr.manual}}">Handle manually</button></div></div></sc-if>
-            <sc-if value="{{dr.isDet}}" hint-placeholder-val="{{ true }}">
-              <section class="cn2-sec"><h3>{{dr.flowT}}</h3><p class="cn2-sub">{{dr.flowSub}}</p>
-                <ol class="cn2-fl"><sc-for list="{{dr.flow}}" as="f" hint-placeholder-count="5"><li class="{{f.cls}}"><span class="cn2-mk" aria-hidden="true">{{f.mk}}</span><div><b>{{f.t}}</b><span>{{f.d}}</span></div></li></sc-for></ol></section>
-              <section class="cn2-sec"><h3>Credit details</h3><dl class="cn2-kv"><sc-for list="{{dr.kv}}" as="x" hint-placeholder-count="8"><div><dt>{{x.l}}</dt><dd>{{x.v}}</dd></div></sc-for></dl>
-                <sc-if value="{{dr.hasRemark}}" hint-placeholder-val="{{ false }}"><div class="cn2-rm"><span>Remarks</span><p>{{dr.remark}}</p></div></sc-if></section>
-            </sc-if>
-            <sc-if value="{{dr.isLines}}" hint-placeholder-val="{{ false }}">
-              <p class="cn2-sub">{{dr.linesSub}}</p>
-              <table class="cn2-lt"><thead><tr><th>Charge</th><th>Currency</th><sc-if value="{{dr.isPart}}" hint-placeholder-val="{{ false }}"><th class="num">Invoice amount</th></sc-if><th class="num">{{dr.amtL}}</th><th>Tax</th><th class="num">Tax reversed</th><th class="num">Credit total</th></tr></thead>
-                <tbody><sc-for list="{{dr.lines}}" as="l" hint-placeholder-count="2"><tr><td><b class="mono">{{l.code}}</b><small>{{l.name}}</small></td><td class="mono">{{l.cur}}</td><sc-if value="{{dr.isPart}}" hint-placeholder-val="{{ false }}"><td class="num mono dim">{{l.inv}}</td></sc-if><td class="num mono">{{l.amt}}</td><td><span class="mono dim">{{l.tcode}}</span><small>{{l.rate}}</small></td><td class="num mono">{{l.tr}}</td><td class="num mono">{{l.tot}}</td></tr></sc-for></tbody>
-                <tfoot><sc-for list="{{dr.tots}}" as="t" hint-placeholder-count="1"><tr><td colspan="{{dr.totSpan}}"><b>Total</b> · {{t.cur}}</td><td class="num mono"><b>{{t.a}}</b></td><td></td><td class="num mono"><b>{{t.t}}</b></td><td class="num mono cn2-g">{{t.cur}} {{t.g}}</td></tr></sc-for></tfoot></table>
-            </sc-if>
-            <sc-if value="{{dr.isAppr}}" hint-placeholder-val="{{ false }}">
-              <sc-if value="{{dr.isAuto}}" hint-placeholder-val="{{ false }}"><p class="cn2-info">{{dr.autoT}}</p></sc-if>
-              <sc-if value="{{dr.hasAppr}}" hint-placeholder-val="{{ true }}"><ol class="cn2-ap"><sc-for list="{{dr.appr}}" as="a" hint-placeholder-count="2"><li class="{{a.cls}}"><div class="cn2-ap1"><b>{{a.lvl}}</b><span class="cn2-apr">{{a.res}}</span></div><span class="dim">{{a.who}} · {{a.at}}</span><sc-if value="{{a.hasC}}" hint-placeholder-val="{{ false }}"><q>{{a.c}}</q></sc-if></li></sc-for></ol></sc-if>
-              <sc-if value="{{dr.canAct}}" hint-placeholder-val="{{ false }}">
-                <sc-if value="{{dr.mine}}" hint-placeholder-val="{{ false }}"><p class="cn2-info">{{dr.mineT}}</p></sc-if>
-                <sc-if value="{{dr.didApprove}}" hint-placeholder-val="{{ false }}"><p class="cn2-info">You approved the previous level, so another approver decides this one.</p></sc-if><sc-if value="{{dr.canReview}}" hint-placeholder-val="{{ true }}"><div class="cn2-act cn2-rvb"><p>Open the credit note as it was raised. You can change the reason, credit type, lines, amounts and remarks before you approve or reject.</p><a class="btn btn-primary" href="{{dr.rvHref}}" style="text-decoration: none">Review credit note</a></div></sc-if>
-              </sc-if>
-            </sc-if>
-            <sc-if value="{{dr.isHist}}" hint-placeholder-val="{{ false }}">
-              <table class="cn2-lt"><thead><tr><th>Date / Time</th><th>User</th><th>Action</th><th>Details</th></tr></thead><tbody><sc-for list="{{dr.hist}}" as="h" hint-placeholder-count="3"><tr><td class="mono">{{h.at}}</td><td>{{h.who}}</td><td><b>{{h.what}}</b></td><td class="dim">{{h.d}}</td></tr></sc-for></tbody></table>
-            </sc-if>
+          <div class="cnd-b">
+            <section class="ri" aria-label="Credit note">
+              <div class="ri-hd"><h1>CREDIT NOTE<sc-if value="{{dr.isExc}}" hint-placeholder-val="{{ false }}"> <span class="ri-err">(Error)</span></sc-if></h1>
+                <div class="ri-sub"><span class="mu">Reason:</span> <b>{{dr.reason}}</b></div></div>
+              <sc-if value="{{dr.isExc}}" hint-placeholder-val="{{ false }}"><div class="ri-errs" role="alert"><b>1 error to resolve before the credit note can be completed</b><ul><li><span class="mu">{{dr.excArea}} ·</span> {{dr.exc}}</li></ul></div></sc-if>
+              <div class="ri-strip"><sc-for list="{{dr.strip}}" as="x" hint-placeholder-count="3"><div><div class="k">{{x.k}}</div><div class="v">{{x.v}}</div></div></sc-for></div>
+              <div class="ri-parties">
+                <div><div class="k">From</div><div class="n">{{dr.from0}}</div><sc-for list="{{dr.fromL}}" as="l" hint-placeholder-count="2"><div class="l">{{l}}</div></sc-for></div>
+                <div><div class="k">To</div><div class="n">{{dr.party}}</div><div class="l">{{dr.toAddr}}</div></div>
+                <div><div class="k">Customer &amp; credit</div><div class="ri-kv"><sc-for list="{{dr.kv}}" as="x" hint-placeholder-count="6"><span>{{x.l}}</span><span>{{x.v}}</span></sc-for></div></div>
+              </div>
+              <div class="ri-ship"><sc-for list="{{dr.ship}}" as="x" hint-placeholder-count="6"><div><div class="k">{{x.k}}</div><div class="v">{{x.v}}</div></div></sc-for></div>
+              <table class="ri-tbl"><thead><tr><th>Charge head</th><th>Currency</th><sc-if value="{{dr.isPart}}" hint-placeholder-val="{{ false }}"><th class="r">Invoice amount</th></sc-if><th class="r">{{dr.amtL}}</th><th>Tax</th><th class="r">Tax applicability</th><th class="r">Tax reversed</th><th class="r">Credit total</th></tr></thead>
+                <tbody><sc-for list="{{dr.lines}}" as="l" hint-placeholder-count="2"><tr><td class="w">{{l.name}}</td><td>{{l.cur}}</td><sc-if value="{{dr.isPart}}" hint-placeholder-val="{{ false }}"><td class="r">{{l.inv}}</td></sc-if><td class="r">{{l.amt}}</td><td>{{l.tcode}}</td><td class="r">{{l.rate}}</td><td class="r">{{l.tr}}</td><td class="r">{{l.tot}}</td></tr></sc-for></tbody></table>
+              <p class="cnd-note">{{dr.linesSub}}</p>
+              <div class="ri-bt">
+                <div><div class="k">Remarks</div><p class="cnd-rm">{{dr.remarkT}}</p></div>
+                <div class="ri-tot"><sc-for list="{{dr.totals}}" as="t" hint-placeholder-count="3"><div class="{{t.cls}}"><span>{{t.k}}</span><span>{{t.v}}</span></div></sc-for></div>
+              </div>
+              <div class="cnd-apr"><div class="k">Approval</div>
+                <sc-if value="{{dr.isAuto}}" hint-placeholder-val="{{ false }}"><p class="cnd-note">{{dr.autoT}}</p></sc-if>
+                <sc-if value="{{dr.hasAppr}}" hint-placeholder-val="{{ true }}"><ol class="cn2-ap"><sc-for list="{{dr.appr}}" as="a" hint-placeholder-count="2"><li class="{{a.cls}}"><div class="cn2-ap1"><b>{{a.lvl}}</b><span class="cn2-apr">{{a.res}}</span></div><span class="dim">{{a.who}} · {{a.at}}</span><sc-if value="{{a.hasC}}" hint-placeholder-val="{{ false }}"><q>{{a.c}}</q></sc-if></li></sc-for></ol></sc-if>
+                <sc-if value="{{dr.mineOn}}" hint-placeholder-val="{{ false }}"><p class="cnd-note">{{dr.mineT}}</p></sc-if>
+                <sc-if value="{{dr.didApprove}}" hint-placeholder-val="{{ false }}"><p class="cnd-note">You approved the previous level, so another approver decides this one.</p></sc-if></div>
+              <!-- review 07-Dec: flow and history as accordions (same accordion as the master screens), closed by default -->
+              <!-- review 07-Dec: flow and history merged into one timeline accordion, closed by default -->
+              <div class="cnd-accs">
+                <div class="acc"><button class="acc-h" aria-expanded="{{dr.flowA}}" aria-controls="cnd-acc-fl" onClick="{{dr.flowTg}}"><span class="acc-tx"><span class="acc-t">Progress &amp; history</span><span class="acc-s">{{dr.flowSum}}</span></span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; transform: rotate({{dr.flowRot}}); transition: transform .15s"><path d="M6 9l6 6 6-6"></path></svg></button>
+                  <sc-if value="{{dr.flowOpen}}" hint-placeholder-val="{{ false }}"><div class="acc-b" id="cnd-acc-fl"><p class="cnd-note" style="margin-top: 0">{{dr.flowT}} · {{dr.flowSub}}</p>
+                    <ol class="cn2-fl cnd-tl"><sc-for list="{{dr.tl}}" as="f" hint-placeholder-count="5"><li class="{{f.cls}}"><span class="cn2-mk" aria-hidden="true">{{f.mk}}</span><div class="cnd-tl1"><div><b>{{f.t}}</b><span>{{f.d}}</span></div><small class="cnd-at">{{f.at}}</small></div></li></sc-for></ol></div></sc-if></div>
+              </div>
+            </section>
           </div>
-        </aside>
+          <div class="df cnd-f">
+            <span class="cnd-hint">{{dr.hint}}</span>
+            <button class="btn" onClick="{{dr.viewPdf}}" disabled="{{dr.pdfDis}}" title="{{dr.pdfTip}}">View PDF</button>
+            <button class="btn" onClick="{{dr.dlPdf}}" disabled="{{dr.pdfDis}}" title="{{dr.pdfTip}}">Download PDF</button>
+            <sc-if value="{{dr.isExc}}" hint-placeholder-val="{{ false }}"><button class="btn" onClick="{{dr.manual}}">Handle manually</button><button class="btn btn-primary" onClick="{{dr.retry}}">{{dr.excRetryT}}</button></sc-if>
+            <sc-if value="{{dr.canReview}}" hint-placeholder-val="{{ false }}"><a class="btn btn-primary" href="{{dr.rvHref}}" style="text-decoration: none">Review credit note</a></sc-if>
+          </div>
+        </div>
       </sc-if>
     </div>
   </div>
@@ -644,7 +695,7 @@ class GirsPage extends DCLogic {
         lines: [L('DEM', 'Demurrage', 4200, 'SG-SR-9', 9, 'SGD')], status: 'Generated', gfs: 'JV-SG-26-118377', repl: '', steps: { val: 'done', cxl: 'done', cn: 'done', gfs: 'done' } },
       { no: 'PKGOF2600045CR', orig: 'PKGOF2600917', party: 'Kinabalu Home Furnishings (MY)', src: 'Auto', reason: 'FCA approval', ref: 'FCA-26-0151', date: '20 Nov 2026', by: 'GIRS rule BR-CRN-003',
         lines: [L('OFT', 'Ocean Freight', 1650, 'MY-SST-8', 8, 'USD')], status: 'Exception', gfs: '', repl: '', steps: { val: 'fail' },
-        exc: 'Revised charges for BL-MY-24003 not received from LMS. The credit note and new invoice can\'t be generated until LMS sends them.' },
+        exc: 'Revised charges for PKG846120409 not received from LMS. The credit note and new invoice can\'t be generated until LMS sends them.' },
       { no: 'SINOF2600347CR', orig: 'SINOF2602281', party: 'Meridian Agro Exports (SG)', src: 'Auto', reason: 'FCA approval', ref: 'FCA-26-0160', date: '19 Nov 2026', by: 'GIRS rule BR-CRN-003',
         lines: [L('OFT', 'Ocean Freight', 62400, 'ZR-INTL', 0, 'USD')], status: 'Exception', gfs: '', repl: '', steps: { val: 'done', cxl: 'done', cn: 'done', inv: 'done', gfs: 'fail' },
         exc: 'GFS posting failed: accounting period 2026-11 is closed for entity PIL-SG. Credit note and new invoice are created but not yet posted.' },
@@ -670,8 +721,11 @@ class GirsPage extends DCLogic {
       no: c.no, orig: c.orig, party: c.party || '—', src: c.src || 'Manual', reason: c.reason, ref: c.ref && c.ref !== '—' ? c.ref : '', file: c.file || '', date: c.date || '', by: c.by || ME, remark: c.remark || '',
       lines: Array.isArray(c.lines) && c.lines.length && Array.isArray(c.lines[0]) ? c.lines : [L('—', 'Invoice total', c.amount || 0, (c.taxrev || '—').split(' · ')[0], 0, c.cur || 'USD')],
       ctype: c.ctype || 'Full', gfs: c.appr === 'Approved' ? 'JV-' + String(c.no).slice(0, 2) + '-26-1186' + String(c.no).slice(-4, -2) : '', repl: c.appr === 'Approved' && c.reason === 'FCA approval' ? String(c.orig).slice(0, 7) + '2650' : '',
-      status: c.appr === 'Approved' ? 'Generated' : (c.appr || 'Pending approval'), appr: c.ctype === 'Partial' ? [['L1 · Agency Finance', 'Mei Lin Ong', 'Pending', '', ''], ['L2 · Finance Approver', 'Thushy (PIL)', 'Not reached', '', '']] : [] }));
-    const R = fromPopup.concat(SEED).map((r) => { const o = s.local[r.no]; return o ? Object.assign({}, r, o) : r; });
+      status: c.appr === 'Approved' ? 'Generated' : (c.appr || 'Pending approval'), appr: Array.isArray(c.apprSteps) ? c.apprSteps : c.ctype === 'Partial' ? [['L1 · Agency Finance', 'Mei Lin Ong', 'Pending', '', ''], ['L2 · Finance Approver', 'Thushy (PIL)', 'Not reached', '', '']] : [] }));
+    // Credit notes of the generated sample invoices (girs-inv.js): one per Credited invoice, plus a few in approval
+    const head = fromPopup.concat(SEED), seen = new Set(head.map((r) => r.orig));
+    const gen = window.GirsInv && window.GirsInv.creditNotes ? window.GirsInv.creditNotes().filter((r) => !seen.has(r.orig)) : [];
+    const R = head.concat(gen).map((r) => { const o = s.local[r.no]; return o ? Object.assign({}, r, o) : r; });
     const cx = s.ctx;
     // ---- flow steps
     const flowOf = (r) => {
@@ -708,7 +762,7 @@ class GirsPage extends DCLogic {
         party: r.party, src: r.src, srcCls: r.src === 'Auto' ? 'src-a' : 'src-m', reason: r.reason, ctype: r.ctype === 'Partial' ? 'Partial' : 'Full', ref: r.ref || '—', refDim: r.ref ? '' : 'dim',
         tot: tt[0] || '—', tot2: tt.slice(1).join(' · '), hasTot2: tt.length > 1, stT: STL[r.status] || r.status, stCls: ST[r.status] || 'st-mu',
         gfs: r.gfs || '—', gfsDim: r.gfs ? '' : 'dim', repl: r.repl || '—', replDim: r.repl ? '' : 'dim', date: r.date || '—',
-        on: s.open === r.no ? 'true' : 'false', hl: cx && r.orig === cx.inv ? 'true' : 'false', open: () => self.setState({ open: r.no, tab: 'det', note: '' }) };
+        on: s.open === r.no ? 'true' : 'false', hl: cx && r.orig === cx.inv ? 'true' : 'false', open: () => self.setState({ open: r.no, tab: 'det', note: '', acc: {} }) };
     });
     const chips = KS.map(([k, t, v]) => ({ t, n: String(base.filter((r) => !v || r.status === v).length), on: s.st === k ? 'true' : 'false', cls: k === 'exc' ? 'chip-exc' : '', go: () => self.setState({ st: k }) }));
     // ---- drawer
@@ -755,6 +809,31 @@ class GirsPage extends DCLogic {
         canAct: pendIdx >= 0 && r.status === 'Pending approval', mine, notMine: !mine, rvHref: 'credit-note-approval.html?cn=' + encodeURIComponent(r.no), didApprove: !mine && (r.appr || []).some((a) => a[1] === ME && a[2] === 'Approved') && r.status === 'Pending approval', canReview: pendIdx >= 0 && r.status === 'Pending approval' && !mine && !(r.appr || []).some((a) => a[1] === ME && a[2] === 'Approved'), mineT: 'You raised this request, so you can\'t approve it. It waits for ' + (((r.appr || [])[pendIdx] || [])[1] || 'the approver') + '.',
         note: s.note, setNote: (e) => self.setState({ note: e.target.value }), approve: () => act('Approved'), reject: () => act('Rejected'),
         hist: hist.map(([at, who, what, d]) => ({ at, who, what, d })) };
+      // fields of the details pop-up (same layout as Ready to invoice): parties, shipment and totals from the credit note document
+      const dv = (() => { try { return window.GirsDocs.creditView(pdfIn); } catch (e) { return null; } })() || { ship: [], tots: [] };
+      const dm = (() => { try { return window.GirsDocs.creditMeta(pdfIn); } catch (e) { return { cust: {} }; } })(), dc = dm.cust || {};
+      const pendWho = ((r.appr || [])[pendIdx] || [])[1] || 'the approver';
+      Object.assign(dr, { head: 'Against ' + r.orig + ' · ' + r.party, reason: r.reason || '—', party: r.party,
+        excArea: (r.steps || {}).gfs === 'fail' ? 'GFS posting' : 'LMS data',
+        strip: [['Credit note date', r.date || '—'], ['Original invoice', r.orig + (dm.origDate ? ' · ' + dm.origDate : '')], ['Credit type', r.ctype === 'Partial' ? 'Partial · selected lines' : 'Full · whole invoice']].map(([k, v]) => ({ k, v })),
+        from0: dv.hq0 || '', fromL: [dv.hq1, dv.hq2].filter(Boolean), toAddr: dc.addr || '',
+        kv: [['Customer Code', dc.code || '—'], ['Tax Registration', dc.tax || '—'], ['Source', r.src === 'Auto' ? 'Automatic' : 'Manual']].concat(r.reason === 'FCA approval' || r.reason === 'DAR waiver' ? [[r.reason === 'FCA approval' ? 'FCA Reference' : 'DAR Reference', r.ref || '—']] : [])
+          .concat([['Raised by', r.by || '—'], ['Replacement Invoice', r.repl || '—'], ['GFS Posting', r.gfs || '—']]).map(([l, v]) => ({ l, v })),
+        ship: (dv.ship || []).filter((x) => x && x.k), totals: (dv.tots && dv.tots.length) ? dv.tots : Object.keys(by).reduce((o, c) => o.concat([{ k: 'Credited (' + c + ')', v: fmt(by[c].a), cls: '' }, { k: 'Tax reversed (' + c + ')', v: fmt(by[c].t), cls: '' }, { k: 'Credit Note Total (' + c + ')', v: fmt(by[c].a + by[c].t) + ' ' + c, cls: 'g' }]), []), remarkT: r.remark || '—',
+        mineOn: pendIdx >= 0 && r.status === 'Pending approval' && mine,
+        flowOpen: !!(s.acc || {}).flow, flowA: !!(s.acc || {}).flow ? 'true' : 'false', flowRot: !!(s.acc || {}).flow ? '180deg' : '0deg', flowTg: () => self.setState({ acc: Object.assign({}, s.acc, { flow: !(s.acc || {}).flow }) }),
+        histOpen: !!(s.acc || {}).hist, histA: !!(s.acc || {}).hist ? 'true' : 'false', histRot: !!(s.acc || {}).hist ? '180deg' : '0deg', histTg: () => self.setState({ acc: Object.assign({}, s.acc, { hist: !(s.acc || {}).hist }) }),
+        tl: (() => { // each flow step with the date, time and user from the history; other history entries (approvals, e-mails, retries…) added after
+          const H = hist.map((h) => ({ at: h[0], who: h[1], what: h[2], d: h[3], used: false })).concat((((s.local[r.no] || {}).ev) || []).map((e) => ({ at: e[0], who: e[2] || '', what: e[1], d: e[3] || '', used: false })));
+          const hit = (f) => { const t = f.t;
+            return H.find((h) => h.what === t || h.what === t + ' · failed') || (t === 'L1 approval' ? H.find((h) => /^(Approved|Rejected) · L1/.test(h.what)) : t === 'L2 approval' ? H.find((h) => /^(Approved|Rejected) · L2/.test(h.what))
+              : t === 'Requested' || t === 'Created' ? H.find((h) => /^(Requested|Created|Draft saved)$/.test(h.what)) : t === 'Credit note generated' || t === 'Posted to GFS' ? H.find((h) => h.what === 'Credit note generated and posted to GFS') : null); };
+          const rows = flowOf(r).map((f) => { const h = (f.cls === 'fl-done' || f.cls === 'fl-fail' || f.cls === 'fl-now') ? hit(f) : null; if (h) h.used = true;
+            return { t: f.t, d: f.d, cls: f.cls, mk: f.mk, at: h ? h.at + (h.who ? ' · ' + h.who : '') : (f.cls === 'fl-wait' ? 'Not started' : f.cls === 'fl-now' ? 'In progress' : '') }; });
+          return rows.concat(H.filter((h) => !h.used).map((h) => ({ t: h.what, d: h.d && h.d !== '—' ? h.d : '', cls: 'fl-ev', mk: '●', at: h.at + (h.who ? ' · ' + h.who : '') }))); })(),
+        flowSum: (() => { const f = flowOf(r), d = f.filter((x) => x.cls === 'fl-done').length, bad = f.find((x) => x.cls === 'fl-fail'); const last = hist[hist.length - 1]; return (bad ? bad.t + ' failed · ' : '') + d + ' of ' + f.length + ' steps done' + (last ? ' · last: ' + last[2] + ' · ' + last[0] : ''); })(),
+        histSum: hist.length + (hist.length === 1 ? ' entry' : ' entries') + (hist.length ? ' · last: ' + hist[hist.length - 1][2] + ' · ' + hist[hist.length - 1][0] : ''),
+        hint: r.status === 'Exception' ? 'Resolve the error to complete this credit note.' : r.status === 'Pending approval' ? (mine ? 'Waiting for ' + pendWho + ' to approve.' : 'Waiting for approval · ' + pendWho) : r.status === 'Rejected' ? 'Rejected · raise a new credit note request if needed.' : r.status === 'Draft' ? 'Draft · not submitted yet.' : 'Generated and posted to GFS' + (r.gfs ? ' (' + r.gfs + ')' : '') + '.' });
     }
     // ---------------- Credit Note List v3 (review 03-Dec): same list pattern as Invoice List
     const toast = (t) => self.setState({ __toast: t });
@@ -778,7 +857,7 @@ class GirsPage extends DCLogic {
         .concat([['GFS', r.gfs ? 'Posted · ' + r.gfs : 'Not posted yet'], ['Government tax portal', cc ? (gen ? 'Accepted' : 'Not submitted yet') : 'Not required']]); };
     const invOf = (r) => { const m = meta(r); return Object.assign({}, m, { no: r.orig, kind: '', date: m.origDate, due: '—', status: 'Generated', lines: (r.lines || []).map((l) => ({ code: l[0], name: l[1], amt: +(l[6] != null ? l[6] : l[2]) || 0, tax: l[3], cur: l[5], roe: '—' })) }); };
     const docIn = (r) => Object.assign({}, r, { ctype: r.ctype || 'Full', date: r.date });
-    const goCtx = (r, page, act, label, extra) => { const m = meta(r); try { window.GirsCtx.put(Object.assign({ page, act, label, inv: r.no, bl: m.bl, cust: (m.cust || {}).code, party: r.party, fromName: 'Credit Note List', back: 'credit-note-list-v3.html' }, extra || {})); } catch (e) {} try { location.href = page + '?q=' + encodeURIComponent(act === 'soa' ? ((m.cust || {}).code || r.party) : m.bl); } catch (e) {} };
+    const goCtx = (r, page, act, label, extra) => { const m = meta(r); try { window.GirsCtx.put(Object.assign({ page, act, label, inv: r.no, bl: m.bl, cust: (m.cust || {}).code, party: r.party, fromName: 'Credit Note List', back: 'credit-note-list-v3.html' }, extra || {})); } catch (e) {} try { location.href = page + '?q=' + encodeURIComponent(m.bl); } catch (e) {} };
     // Review 03-Dec: one Credit Note Amount in the credit note currency, same total as the credit note document (other-currency lines converted at the invoice ROE)
     const docTot = (m) => { try { const g = (window.GirsDocs.model(m).v2.grand || [])[0]; const t = String(g[1]).trim().split(' '); return { a: t.slice(0, -1).join(' '), c: t[t.length - 1], n: parseFloat(t.slice(0, -1).join('').replace(/,/g, '')) || 0 }; } catch (e) { return null; } };
     const ALL = R.map((r) => { const m = meta(r), by = totOf(r), done = cnDone(r), dt = docTot(m) || (() => { const c = Object.keys(by)[0] || ''; return { a: c ? fmt(by[c].a + by[c].t) : '—', c: c || '—', n: c ? by[c].a + by[c].t : 0 }; })();
@@ -814,7 +893,7 @@ class GirsPage extends DCLogic {
       const it = (label, run, dis, note, sep) => ({ label, run: dis ? () => {} : run, dis: !!dis, note: dis ? note : '', hasNote: !!(dis && note), sep: !!sep });
       return [
         it('View Credit Note', close(() => { try { window.GirsDocs.credit(docIn(r), {}); } catch (e) {} }), !pdfOk, 'No document for a ' + (STL[r.status] || '').toLowerCase() + ' credit note'),
-        it('View Credit Note Details', () => self.setState({ menu: null, open: r.no, tab: 'det', note: '' })),
+        it('View Credit Note Details', () => self.setState({ menu: null, open: r.no, tab: 'det', note: '', acc: {} })),
         it('View Invoice', close(() => { try { window.GirsDocs.invoice(invOf(r), {}); } catch (e) {} })),
         it('Download PDF / Interface file', close(() => { try { window.GirsDocs.creditPdf(docIn(r)); setTimeout(() => { try { window.GirsDocs.json('Credit-note-' + r.no, docIn(r)); } catch (e) {} }, 400); toast(r.no + ' PDF and interface file downloaded'); } catch (e) {} }), !gen, 'Files are created once the credit note is generated'),
         it('e-mail / Post', () => dlgOpen('mail', r.no, { ch: 'email', to: '', pt: [], toErr: false }), !gen, 'Available once the credit note is generated'),
@@ -825,7 +904,10 @@ class GirsPage extends DCLogic {
     const openMenu = (no, e) => { let pos = { x: 0, y: 0 }; try { const z = parseFloat(s.__z || 1) || 1, b = e.currentTarget.getBoundingClientRect(), vh = window.innerHeight / z, top = b.bottom / z + 4, h = 420; pos = { x: Math.max(8, b.right / z - 264), y: top + h > vh ? Math.max(8, b.top / z - h - 4) : top }; } catch (er) {} self.setState({ menu: s.menu && s.menu.no === no ? null : { no, pos } }); };
     const selNos = Object.keys(s.sel).filter((k) => s.sel[k] && byNo[k]);
     const rows3 = shown.map((x) => ({ no: x.no, on: !!s.sel[x.no], rowCls: 'grp' + (s.sel[x.no] ? ' on' : ''), hl: cx && x.inv === cx.inv ? 'true' : 'false',
-      toggle: () => self.setState({ sel: Object.assign({}, s.sel, { [x.no]: !s.sel[x.no] }) }), details: () => self.setState({ open: x.no, tab: 'det', note: '' }),
+      toggle: () => self.setState({ sel: Object.assign({}, s.sel, { [x.no]: !s.sel[x.no] }) }), details: () => self.setState({ open: x.no, tab: 'det', note: '', acc: {} }),
+      // review 07-Dec: the credit note no. opens the credit note PDF; a credit note with no document yet (needs action / rejected) opens its details
+      pdf: () => { const ok = ['Generated', 'Pending approval', 'Draft'].includes(x.r.status); if (!ok) return self.setState({ open: x.no, tab: 'det', note: '', acc: {} }); try { window.GirsDocs.credit(docIn(x.r), {}); } catch (e) {} },
+      pdfT: ['Generated', 'Pending approval', 'Draft'].includes(x.r.status) ? 'View Credit Note' : 'View Credit Note Details',
       menuOpen: s.menu && s.menu.no === x.no ? 'true' : 'false', openMenu: (e) => openMenu(x.no, e),
       cells: COLS.map(([k]) => { const c = { cls: '', st: '', isChip: false, isTxt: false, isDash: false, isLink: false, isStack: false, t: '', pill: '', vals: [], go: () => {} };
         if (k === 'st') return Object.assign(c, { isChip: true, t: x.stT, pill: PILL[x.st] });
@@ -918,6 +1000,7 @@ class Component extends GirsPage {
       setDark: () => { save('girs.th', 'dark'); this.setState({ __th: 'dark' }); },
       hub: s.__hub, setHub: (e) => { save('girs.hub', e.target.value); this.setState({ __hub: e.target.value }); },
       ent: s.__ent, setEnt: (e) => { save('girs.ent', e.target.value); this.setState({ __ent: e.target.value }); },
+      ctx: (typeof GIRS_CTX === 'function' ? GIRS_CTX(this, s) : { dds: [], nt: { open: false, aria: 'false', toggle: () => {}, close: () => {} } }),
       q: s.__q, setQ: (e) => this.setState({ __q: e.target.value }), goFind: () => save('girs.find', (s.__q || '').trim()), hasQ: !!s.__q, clearQ: () => this.setState({ __q: '' }),
       pending: 10, health: (typeof GIRS_HEALTH === 'function' ? GIRS_HEALTH(this, s) : { items: [], cls: 'btn btn-icon', n: '', hasN: false, open: false, aria: 'false', label: 'System health', sum: '', toggle: () => {}, close: () => {} }), l: L, ph: s.__narrow ? 'Search anything…' : 'Search anything: invoice, B/L, customer, container, screen…  (Ctrl K)',
       um: s.__um, umAria: s.__um ? 'true' : 'false', toggleUm: () => this.setState({ __um: !s.__um, __lgo: false, __lgq: '' }), closeUm: () => this.setState({ __um: false, __lgo: false, __lgq: '' }),
@@ -945,6 +1028,7 @@ class Component extends GirsPage {
 <script src="runtime.js"></script>
 <script src="girs-search.js"></script>
 <script src="girs-ui.js"></script>
+<script src="girs-inv.js"></script>
 <script src="girs-i18n.js"></script>
 </body>
 </html>

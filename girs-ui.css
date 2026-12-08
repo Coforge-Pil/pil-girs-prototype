@@ -3,6 +3,9 @@
    Base pieces (button, field, select, checkbox, card, table, tabs, pager, banner, dialog) live in each
    screen's shared stylesheet; this file adds the merged ones. */
 
+nav[aria-label="Screens"] .nav-grp.nav-grp-on,nav[aria-label="Screens"] .nav-grp.nav-grp-on:hover{background:var(--tint);color:var(--accent)}
+.nav-grp.nav-grp-on .ng-ic,.nav-grp.nav-grp-on .ng-ch{color:var(--accent)}
+
 /* Base components (same rules as the Invoice List, the reference screen) */
 .chip{display:inline-flex;align-items:center;gap:6px;height:24px;padding:0 10px;border-radius:12px;font-size:12px;font-weight:500;white-space:nowrap;box-sizing:border-box}
 .tabs{display:flex;gap:4px;border-bottom:1px solid var(--line)}
@@ -127,3 +130,69 @@ button.ov{display:block;margin:0;padding:0;border:0;cursor:default;appearance:no
 .ghl-s.warn{color:var(--warn);font-weight:500}.ghl-s.bad{color:var(--bad);font-weight:500}
 .ghl-f{display:flex;align-items:center;justify-content:flex-end;min-height:44px;padding:0 16px;border-top:1px solid var(--line2);font-size:13px}
 @media (prefers-reduced-motion: reduce){.ghl-p{animation:none}}
+
+/* Top bar: searchable Country / Port / Entity pickers and Notifications pop-up */
+.hdd{position:relative}
+.hdd-b{all:unset;box-sizing:border-box;display:inline-flex;align-items:center;gap:4px;height:32px;padding:0 8px 0 10px;border:1px solid var(--bd);border-radius:6px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:12px;cursor:pointer}
+.hdd-b:hover{border-color:var(--muted)}
+.hdd-b:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.hdd-b.on{border-color:var(--accent)}
+.hdd-v{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hdd-b svg{flex:none;color:var(--muted)}
+.hdd-scrim,.gnt-scrim{all:unset;position:fixed;inset:0;z-index:60;cursor:default}
+.hdd-p{position:absolute;top:calc(100% + 6px);inset-inline-start:0;z-index:61;width:260px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:10px;box-shadow:0 16px 40px rgba(22,26,33,.18);overflow:hidden}
+.hdd-s{position:relative;padding:8px;border-bottom:1px solid var(--line)}
+.hdd-s svg{position:absolute;inset-inline-start:18px;top:50%;margin-top:-7px;color:var(--muted);pointer-events:none}
+.hdd-q{box-sizing:border-box;width:100%;height:34px;padding:0 10px 0 32px;border:1px solid var(--bd);border-radius:6px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:13px}
+.hdd-q:focus{outline:2px solid var(--accent);outline-offset:-1px;border-color:transparent}
+.hdd-l{list-style:none;margin:0;padding:4px;max-height:320px;overflow:auto}
+.hdd-o{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:8px;width:100%;min-height:34px;padding:6px 10px;border-radius:6px;font-size:13px;cursor:pointer}
+.hdd-o:hover,.hdd-o:focus-visible{background:var(--hover)}
+.hdd-o.on{background:var(--tint);color:var(--accent2);font-weight:500}
+.hdd-o span:first-child{flex:1;min-width:0}
+.hdd-c{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--muted)}
+.hdd-e{padding:14px 12px;font-size:13px;color:var(--muted)}
+.hdd-n{padding:6px 12px 8px;font-size:12px;color:var(--muted);border-top:1px solid var(--line)}
+.gnt{position:relative}
+.gnt-p{position:absolute;top:calc(100% + 8px);inset-inline-end:0;z-index:61;width:320px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:10px;box-shadow:0 16px 40px rgba(22,26,33,.18);overflow:hidden}
+.gnt-h{padding:14px 16px;border-bottom:1px solid var(--line);font-size:14px;font-weight:600}
+.gnt-b{padding:28px 16px;text-align:center;font-size:13px;color:var(--muted)}
+.hdd-ent .hdd-p{width:140px}
+
+/* Invoice view (same content as the invoice PDF) used by the invoice pop-ups: Voyage Invoicing, Invoice List details */
+.ivw{font-size:13px;line-height:19px;color:var(--ink)}
+.ivw .k{display:block;font-size:11px;line-height:16px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);font-weight:600}
+.ivw .k.h{padding-bottom:6px;border-bottom:1px solid var(--line2)}
+.ivw-lh{display:flex;flex-direction:column;align-items:center;gap:2px;padding:20px 0 14px;border-bottom:1px solid var(--line2);text-align:center}
+.ivw-lh b{font-size:14px;line-height:20px}
+.ivw-lh span{font-size:12px;line-height:17px;color:var(--muted)}
+.ivw-ttl{display:flex;align-items:center;gap:12px;margin-top:24px}
+.ivw-ttl h1{margin:0;font-size:20px;line-height:26px;letter-spacing:.03em;font-weight:700}
+.ivw-strip{display:grid;grid-template-columns:repeat(3,1fr);margin-top:20px;border:1px solid var(--line);border-radius:8px}
+.ivw-strip>div{padding:12px 16px;border-inline-start:1px solid var(--line)}
+.ivw-strip>div:first-child{border-inline-start:0}
+.ivw-strip .v{margin-top:4px;font-weight:600;font-size:15px;line-height:20px}
+.ivw-two{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:24px}
+.ivw-two .n{font-weight:600;font-size:15px;line-height:21px;margin-top:8px}
+.ivw-kv{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin-top:8px}
+.ivw-kv span:nth-child(odd){color:var(--muted)}
+.ivw-ship{margin-top:24px;padding:16px 20px;border-radius:8px;background:var(--sub);display:grid;gap:14px 32px}
+.ivw-ship .v{margin-top:2px;font-weight:500}
+.ivw-tbl{width:100%;border-collapse:collapse;margin-top:24px;font-size:13px}
+.ivw-tbl th{background:var(--bg);text-align:left;font-weight:600;font-size:12px;color:var(--muted2);padding:10px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+.ivw-tbl td{padding:10px 8px;border-bottom:1px solid var(--line2);white-space:nowrap;font-variant-numeric:tabular-nums;vertical-align:middle}
+.ivw-tbl td.w{white-space:normal;min-width:180px;font-weight:500}
+.ivw-tbl .r{text-align:end}
+.ivw-tbl th:first-child,.ivw-tbl td:first-child{padding-inline-start:12px}
+.ivw-tbl tfoot tr.b td{border-top:1px solid var(--ink)}
+.ivw-tbl tfoot tr.g td{border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);font-size:15px;padding-block:11px}
+.ivw-wt{display:grid;grid-template-columns:1fr 360px;gap:48px;margin-top:20px;align-items:start}
+.ivw-w{margin-top:6px}
+.ivw-tot{display:flex;flex-direction:column;gap:8px}
+.ivw-tot>div{display:flex;justify-content:space-between;gap:16px;font-variant-numeric:tabular-nums}
+.ivw-tot>div.g{border-top:1px solid var(--ink);padding-top:10px;margin-top:2px;font-weight:700;font-size:16px;line-height:22px}
+.ivw-cg{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:4px 24px;margin-top:8px;font-family:'IBM Plex Mono',monospace;font-size:12px}
+.ivw-cg i{font-style:normal;color:var(--muted);margin-inline-end:6px}
+.ivw-tc{margin-top:24px}
+.ivw-tc ol{margin:8px 0 0;padding-inline-start:18px;columns:2;column-gap:40px;font-size:12px;line-height:17px;color:var(--muted2)}
+.ivw-tc li{break-inside:avoid;margin-bottom:4px}

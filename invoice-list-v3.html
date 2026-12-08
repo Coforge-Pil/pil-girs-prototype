@@ -167,6 +167,7 @@ tr[data-found=true] td{animation:gfound 2.8s ease-out 1}
 .step.cur{color:var(--accent)}.step.cur .dot{background:var(--accent);color:var(--onaccent)}
 .sline{flex:1 1 auto;height:1px;background:var(--line);min-width:24px}
 .kv3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 24px}
+.mn-intro{margin:0 0 12px;font-size:13px;color:var(--muted)}.mn-ed .fld .req{color:var(--bad)}.mn-ed .mn-bl{display:flex;flex-direction:row;align-items:center;gap:8px}.mn-bl .input{flex:1 1 auto;min-width:0}.mn-bl .btn{flex:none}
 .kv3 div{display:flex;flex-direction:column;gap:3px;min-width:0}
 .kv3 .l,.rv .l{font-size:12px;color:var(--muted)}
 .kv3 .v{font-size:14px;font-weight:500}
@@ -395,7 +396,7 @@ tr[data-found=true] td{animation:gfound 2.8s ease-out 1}
 .icd-f{display:flex;justify-content:flex-end;gap:8px;padding:12px 20px;border-top:1px solid var(--line)}.icd-f a{text-decoration:none}
 button.cnc-no{all:unset;cursor:pointer;color:var(--accent);font-family:var(--mono, monospace);font-size:13px;white-space:nowrap}button.cnc-no:hover{text-decoration:underline}button.cnc-no:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 
-.dlg.wide.ivdw{width:min(980px,calc(100vw - 48px))}.ivdw .db > *{flex-shrink:0}
+.dlg.wide.ivdw{width:min(1180px,calc(100vw - 48px));height:calc(100% - 36px);max-height:calc(100% - 36px)}.ivdw .ivd-bot{margin-top:28px}.ivdw .db > *{flex-shrink:0}
 .ivd-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .ivd-sum{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .ivd-sum > div{display:flex;flex-direction:column;gap:3px;padding:14px 16px;border-inline-start:1px solid var(--line)}
@@ -411,7 +412,7 @@ button.cnc-no{all:unset;cursor:pointer;color:var(--accent);font-family:var(--mon
 .ivd-info dl{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px 20px}
 .ivd-info section:first-child dl{grid-template-columns:1fr}
 .ivd-info dt{font-size:12px;color:var(--muted);margin-bottom:2px}.ivd-info dd{margin:0;font-size:13.5px;color:var(--ink)}.ivd-info dd.mu{color:var(--muted)}
-.ivd-sec{margin-top:24px}.ivd-sh{display:flex;justify-content:space-between;align-items:baseline}
+.ivd-sec{margin-top:24px}.ivdw .ivd-bot{grid-template-columns:1fr 1.4fr;gap:32px;align-items:start}.ivdw .ivd-bot>.ivd-sec{margin-top:0}.ivdw .ivd-bot>.ivd-sec h3{margin-top:0;line-height:48px}.ivd-acc{border:1px solid var(--line);border-radius:8px;overflow:hidden}.ivd-acc-h{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:10px;width:100%;min-height:48px;padding:0 16px;background:var(--sub)}.ivd-acc-h:hover{background:var(--hover)}.ivd-acc-h:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}.ivd-acc-h[aria-expanded=true]{border-bottom:1px solid var(--line)}.ivd-acc-t{font-size:14px;font-weight:600}.ivd-acc-h .cnt{font-size:12px;padding:0 6px;border-radius:9px;background:var(--neutral);color:var(--muted2)}.ivd-acc-s{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:end;font-size:12px;color:var(--muted)}.ivd-acc-h svg{flex:none;color:var(--muted)}.ivd-acc-b{padding:4px 16px 14px;display:flex;flex-direction:column;align-items:flex-start;gap:8px}.ivd-acc-b .ivd-h{width:100%;box-sizing:border-box;border:0;border-radius:0}.ivd-acc-b .ivd-h li{padding-inline:0}.ivd-sh{display:flex;justify-content:space-between;align-items:baseline}
 .ivd-t th,.ivd-t td{padding:8px 12px}.ivd-t .num{text-align:right}.ivd-t tfoot td{padding:9px 12px;line-height:18px;background:var(--sub);font-weight:600;border-bottom:0}
 .ivd-t td small{display:block;font-size:11.5px;color:var(--muted);font-family:inherit}.ivd-t td{vertical-align:top}.ivd-gt{color:var(--accent2)}
 .ivd-bot{display:grid;grid-template-columns:1fr 1.4fr;gap:32px}
@@ -546,6 +547,9 @@ input[type=date].dt-i,input[type=date].dt-i::-webkit-calendar-picker-indicator{c
 .mn-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}.mn-h h3{margin:0;font-size:14px;font-weight:600}.mn-h .mu{font-size:12px}
 .mn-lt td{white-space:nowrap}.mn-lt .mn-add td{background:var(--tint2);vertical-align:top}.mn-in{width:84px!important;height:32px;text-align:end}.mn-in-u{width:112px!important}
 .mn-lt select[aria-invalid=true]{border-color:var(--bad)}.mn-r{max-width:520px}
+html.embed,html.embed body{background:transparent!important}
+html.embed .groot{visibility:hidden;background:transparent!important}
+html.embed .groot .ov,html.embed .groot .dlg,html.embed .groot .mback,html.embed .groot .amenu,html.embed .groot .icd-scrim,html.embed .groot .icd{visibility:visible}
 </style>
 <link rel="stylesheet" href="girs-ui.css">
 </helmet>
@@ -586,11 +590,11 @@ input[type=date].dt-i,input[type=date].dt-i::-webkit-calendar-picker-indicator{c
               <sc-if value="{{shell.flyOn}}" hint-placeholder-val="{{ false }}"><div class="ng-fh">{{shell.l.g1}}</div></sc-if>
           <a href="invoice-list-v3.html" class="nav-item nav-on" aria-current="page" title="Invoice List">Invoice List
           </a>
-          <a href="manual-invoice.html" class="nav-item" title="{{shell.l.nManualInvoice}}">{{shell.l.nManualInvoice}}
+          <a href="manual-invoice-v2.html" class="nav-item" title="{{shell.l.nManualInvoice}}">{{shell.l.nManualInvoice}}
           </a>
           <a href="credit-note-list-v3.html" class="nav-item" title="{{shell.l.nCreditNoteList}}">{{shell.l.nCreditNoteList}}
           </a>
-          <a href="refund-requests.html" class="nav-item" title="Refund Requests">Refund Requests
+          <a href="refund-requests.html" class="nav-item" title="Credit Note Requests">Credit Note Requests
           </a>
             </div>
           </sc-if>
@@ -607,6 +611,8 @@ input[type=date].dt-i,input[type=date].dt-i::-webkit-calendar-picker-indicator{c
           <a href="integration-monitor.html" class="nav-item" title="{{shell.l.nIntegrationMonitor}}">{{shell.l.nIntegrationMonitor}}
           </a>
           <a href="mis-reports-v2.html" class="nav-item" title="MIS Reports">MIS Reports
+          </a>
+          <a href="exception-control-tower.html" class="nav-item" title="Exception Control Tower">Exception Control Tower
           </a>
             </div>
           </sc-if>
@@ -628,13 +634,15 @@ input[type=date].dt-i,input[type=date].dt-i::-webkit-calendar-picker-indicator{c
           </a>
           <a href="charge-master-v2c.html" class="nav-item" title="{{shell.l.nChargeMaster}}">{{shell.l.nChargeMaster}}
           </a>
+          <a href="tax-setup.html" class="nav-item" title="{{shell.l.nTaxSetup}}">{{shell.l.nTaxSetup}}
+          </a>
           <a href="tariff-setup.html" class="nav-item" title="Tariff Setup">Tariff Setup
           </a>
           <a href="business-rule-engine-v8.html" class="nav-item" title="Business Rule Engine">Business Rule Engine
           </a>
-          <a href="accounting-configuration.html" class="nav-item" title="{{shell.l.nAccountingConfig}}">{{shell.l.nAccountingConfig}}
-          </a>
           <a href="exchange-rate-master.html" class="nav-item" title="{{shell.l.nExchangeRate}}">{{shell.l.nExchangeRate}}
+          </a>
+          <a href="rbac.html" class="nav-item" title="Role Based Access Control">Role Based Access Control
           </a>
             </div>
           </sc-if>
@@ -655,8 +663,6 @@ input[type=date].dt-i,input[type=date].dt-i::-webkit-calendar-picker-indicator{c
           <a href="city-master.html" class="nav-item" title="{{shell.l.nCityMaster}}">{{shell.l.nCityMaster}}
           </a>
           <a href="port-master.html" class="nav-item" title="{{shell.l.nPortMaster}}">{{shell.l.nPortMaster}}
-          </a>
-          <a href="tax-setup.html" class="nav-item" title="{{shell.l.nTaxSetup}}">{{shell.l.nTaxSetup}}
           </a>
             </div>
           </sc-if>
@@ -683,28 +689,19 @@ input[type=date].dt-i,input[type=date].dt-i::-webkit-calendar-picker-indicator{c
             <input id="gq" class="input" placeholder="{{shell.ph}}" autocomplete="off" spellcheck="false">
           </div>
           <div class="grow"></div>
-          <div class="gctx" style="position: relative">
-            <label for="ghub" class="sr">Hub</label>
-            <select id="ghub" class="select select-sm" value="{{shell.hub}}" onChange="{{shell.setHub}}" style="width: 148px">
-              <option value="SIN">Singapore · SIN</option>
-              <option value="NSA">India · NSA</option>
-              <option value="LCH">Thailand · LCH</option>
-              <option value="PKG">Malaysia · PKG</option>
-              <option value="JED">Saudi Arabia · JED</option>
-              <option value="ZLO">Mexico · ZLO</option>
-            </select>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position: absolute; inset-inline-end: 10px; top: 50%; margin-top: -8px; pointer-events: none; color: var(--muted)"><path d="M6 9l6 6 6-6"></path></svg>
+          <sc-for list="{{shell.ctx.dds}}" as="d" hint-placeholder-count="3">
+          <div class="hdd gctx hdd-{{d.key}}">
+            <button class="{{d.btn}}" style="{{d.w}}" aria-haspopup="listbox" aria-expanded="{{d.aria}}" aria-label="{{d.name}}: {{d.label}}" title="{{d.name}}: {{d.tip}}" onClick="{{d.toggle}}"><span class="hdd-v">{{d.label}}</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
+            <sc-if value="{{d.open}}" hint-placeholder-val="{{ false }}">
+              <button class="hdd-scrim" tabindex="-1" aria-hidden="true" onClick="{{d.close}}"></button>
+              <div class="hdd-p" role="dialog" aria-label="Select {{d.lname}}">
+                <sc-if value="{{d.search}}" hint-placeholder-val="{{ true }}"><div class="hdd-s"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg><input class="hdd-q" placeholder="Search {{d.lname}}" aria-label="Search {{d.lname}}" autocomplete="off" value="{{d.q}}" onInput="{{d.setQ}}" onKeyDown="{{d.key2}}"></div></sc-if>
+                <ul class="hdd-l" role="listbox" aria-label="{{d.name}}"><sc-for list="{{d.items}}" as="o" hint-placeholder-count="6"><li><button class="{{o.cls}}" role="option" aria-selected="{{o.on}}" onClick="{{o.pick}}"><span>{{o.label}}</span><span class="hdd-c">{{o.sub}}</span></button></li></sc-for></ul>
+                <sc-if value="{{d.none}}" hint-placeholder-val="{{ false }}"><div class="hdd-e">No {{d.lname}} matches your search</div></sc-if>
+              </div>
+            </sc-if>
           </div>
-          <div class="gctx" style="position: relative">
-            <label for="gent" class="sr">Entity</label>
-            <select id="gent" class="select select-sm" value="{{shell.ent}}" onChange="{{shell.setEnt}}" style="width: 100px">
-              <option value="PIL">PIL</option>
-              <option value="MELL">MELL</option>
-              <option value="MSC">MSC</option>
-            </select>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position: absolute; inset-inline-end: 10px; top: 50%; margin-top: -8px; pointer-events: none; color: var(--muted)"><path d="M6 9l6 6 6-6"></path></svg>
-          </div>
-          <span class="chip gperiod" style="background: var(--okbg); color: var(--ok); height: 32px; border-radius: 6px"><span style="width: 8px; height: 8px; border-radius: 50%; background: var(--okdot)"></span>Period [Fiscal period] · Open</span>
+          </sc-for>
           <div class="ghl">
             <button class="{{shell.health.cls}}" aria-haspopup="dialog" aria-expanded="{{shell.health.aria}}" aria-label="{{shell.health.label}}" title="{{shell.health.label}}" onClick="{{shell.health.toggle}}">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"></path></svg>
@@ -716,6 +713,18 @@ input[type=date].dt-i,input[type=date].dt-i::-webkit-calendar-picker-indicator{c
                 <div class="ghl-h"><div><b>System health</b><small>{{shell.health.upd}}</small></div><span class="{{shell.health.tone}}">{{shell.health.sum}}</span></div>
                 <ul><sc-for list="{{shell.health.items}}" as="h" hint-placeholder-count="10"><sc-if value="{{h.isHead}}" hint-placeholder-val="{{ false }}"><li class="ghl-g">{{h.head}}</li></sc-if><sc-if value="{{h.isRow}}" hint-placeholder-val="{{ true }}"><li class="ghl-r"><i class="{{h.dot}}" aria-hidden="true"></i><span class="ghl-b"><b>{{h.name}}</b><small>{{h.detail}}</small></span><span class="{{h.sc}}">{{h.state}}</span></li></sc-if></sc-for></ul>
                 <a class="ghl-f lnk" href="integration-monitor.html">Open Integration Monitor</a>
+              </div>
+            </sc-if>
+          </div>
+          <div class="gnt">
+            <button class="btn btn-icon" aria-haspopup="dialog" aria-expanded="{{shell.ctx.nt.aria}}" aria-label="Notifications" title="Notifications" onClick="{{shell.ctx.nt.toggle}}">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"></path><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"></path></svg>
+            </button>
+            <sc-if value="{{shell.ctx.nt.open}}" hint-placeholder-val="{{ false }}">
+              <button class="gnt-scrim" tabindex="-1" aria-hidden="true" onClick="{{shell.ctx.nt.close}}"></button>
+              <div class="gnt-p" role="dialog" aria-label="Notifications">
+                <div class="gnt-h">Notifications</div>
+                <div class="gnt-b">Under discussion</div>
               </div>
             </sc-if>
           </div>
@@ -944,25 +953,39 @@ input[type=date].dt-i,input[type=date].dt-i::-webkit-calendar-picker-indicator{c
               <div class="dh"><div><h2>{{dlgTitle}}<sc-if value="{{dlgDraft}}" hint-placeholder-val="{{ false }}"><span class="chip" style="margin-inline-start: 10px; vertical-align: 2px; background: var(--neutral); color: var(--muted2)">Draft</span></sc-if></h2><p>{{dlgSub}}</p><sc-if value="{{dDetails}}" hint-placeholder-val="{{ false }}"><div class="ivd-chips"><sc-for list="{{det.chips}}" as="c" hint-placeholder-count="4"><span class="chip" style="{{c.st}}">{{c.t}}</span></sc-for></div></sc-if></div><button class="btn btn-icon btn-sm" onClick="{{closeDlg}}" aria-label="Close" title="Close" style="width: 32px; flex: none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div>
               <div class="db">
                 <sc-if value="{{dDetails}}" hint-placeholder-val="{{ false }}">
-                  <div class="ivd-sum">
-                    <div class="ivd-amt"><span class="ivd-k">{{det.amtL}}</span><b>{{det.due1}}</b><sc-if value="{{det.hasDue2}}" hint-placeholder-val="{{ false }}"><span class="ivd-k2">{{det.due2}}</span></sc-if></div>
-                    <div><span class="ivd-k">Due date</span><span class="ivd-v">{{det.dueL}}</span><sc-if value="{{det.hasDueNote}}" hint-placeholder-val="{{ false }}"><span class="{{det.dueCls}}">{{det.dueNote}}</span></sc-if></div>
-                    <div><span class="ivd-k">Invoice date</span><span class="ivd-v">{{det.idate}}</span></div>
-                    <div><span class="ivd-k">Govt. reference</span><span class="{{det.govCls}}">{{det.gov}}</span></div>
+                  <div class="ivw">
+                    <div class="ivw-ttl"><h1>{{det.iv.title}}</h1><sc-if value="{{det.iv.orig}}" hint-placeholder-val="{{ false }}"><span class="chip t-neutral">ORIGINAL FOR RECIPIENT</span></sc-if></div>
+                    <div class="ivw-strip"><sc-for list="{{det.iv.meta}}" as="x" hint-placeholder-count="3"><div><div class="k">{{x.k}}</div><div class="v">{{x.v}}</div></div></sc-for></div>
+                    <div class="ivw-two">
+                      <div><div class="k h">{{det.iv.rcvT}}</div><div class="n">{{det.iv.rcvN}}</div><div class="ivw-kv"><sc-for list="{{det.iv.rcv}}" as="x" hint-placeholder-count="5"><span>{{x.k}}</span><span>{{x.v}}</span></sc-for></div></div>
+                      <div><div class="k h">{{det.iv.supT}}</div><div class="ivw-kv"><sc-for list="{{det.iv.sup}}" as="x" hint-placeholder-count="3"><span>{{x.k}}</span><span>{{x.v}}</span></sc-for></div></div>
+                    </div>
+                    <sc-if value="{{det.iv.hasShip}}" hint-placeholder-val="{{ true }}"><div class="ivw-ship" style="{{det.iv.shipSt}}"><sc-for list="{{det.iv.ship}}" as="x" hint-placeholder-count="8"><div><div class="k">{{x.k}}</div><div class="v">{{x.v}}</div></div></sc-for></div></sc-if>
+                    <table class="ivw-tbl"><thead><tr><sc-for list="{{det.iv.cols}}" as="c" hint-placeholder-count="9"><th class="{{c.cls}}">{{c.c}}</th></sc-for></tr></thead>
+                      <tbody><sc-for list="{{det.iv.rows}}" as="r" hint-placeholder-count="3"><tr><sc-for list="{{r.cells}}" as="c" hint-placeholder-count="9"><td class="{{c.cls}}">{{c.v}}</td></sc-for></tr></sc-for></tbody>
+                      <sc-if value="{{det.iv.isIN}}" hint-placeholder-val="{{ true }}"><tfoot>
+                        <tr class="b"><td colspan="{{det.iv.n1}}" class="r">{{det.iv.inB0}}</td><td class="r"><b>{{det.iv.inB1}}</b></td></tr>
+                        <sc-for list="{{det.iv.inT}}" as="t" hint-placeholder-count="2"><tr><td colspan="{{det.iv.ir}}">{{t.l}}</td><td class="r">{{t.r}}</td><td class="r">{{t.v}}</td></tr></sc-for>
+                        <tr class="g"><td colspan="{{det.iv.n1}}" class="r"><b>{{det.iv.inG0}}</b></td><td class="r"><b>{{det.iv.inG1}}</b></td></tr>
+                      </tfoot></sc-if>
+                    </table>
+                    <div class="ivw-wt">
+                      <div><div class="k">{{det.iv.wordsLb}}</div><div class="ivw-w">{{det.iv.words}}</div><sc-if value="{{det.iv.hasSub}}" hint-placeholder-val="{{ false }}"><div class="ivw-w">{{det.iv.wordsSub}}</div></sc-if>
+                        <sc-if value="{{det.iv.hasUsd}}" hint-placeholder-val="{{ false }}"><div class="k" style="margin-top: 12px">{{det.iv.usd0}}</div><div class="ivw-w">{{det.iv.usd1}}</div></sc-if></div>
+                      <sc-if value="{{det.iv.notIN}}" hint-placeholder-val="{{ false }}"><div class="ivw-tot"><sc-for list="{{det.iv.tots}}" as="t" hint-placeholder-count="3"><div class="{{t.cls}}"><span>{{t.k}}</span><span>{{t.v}}</span></div></sc-for></div></sc-if>
+                    </div>
                   </div>
-                  <div class="ivd-info"><sc-for list="{{det.groups}}" as="g" hint-placeholder-count="2"><section><h3>{{g.t}}</h3><dl><sc-for list="{{g.fs}}" as="f" hint-placeholder-count="4"><div><dt>{{f.k}}</dt><dd class="{{f.c}}">{{f.v}}</dd></div></sc-for></dl></section></sc-for></div>
-                  <section class="ivd-sec"><div class="ivd-sh"><h3>Charges</h3><button class="lnk" onClick="{{det.openDoc}}">View PDF / Interface file</button></div>
-                    <table class="ctab ivd-t"><thead><tr><th>Charge</th><th>Currency</th><th>ROE</th><th class="num">Amount</th><th>Tax code</th><th class="num">Tax</th><th class="num">Total</th></tr></thead>
-                      <tbody><sc-for list="{{det.lines}}" as="l" hint-placeholder-count="3"><tr><td><span class="mono">{{l.chg}}</span><small>{{l.name}}</small></td><td>{{l.cur}}</td><td class="mono">{{l.roe}}</td><td class="mono num">{{l.amt}}</td><td><span class="mono">{{l.tax}}</span><small>{{l.rate}}</small></td><td class="mono num">{{l.taxAmt}}</td><td class="mono num">{{l.tot}}</td></tr></sc-for></tbody>
-                      <tfoot><sc-for list="{{det.tots}}" as="t" hint-placeholder-count="1"><tr><td colspan="3">Total · {{t.cur}}</td><td class="mono num">{{t.a}}</td><td></td><td class="mono num">{{t.t}}</td><td class="mono num ivd-gt">{{t.cur}} {{t.g}}</td></tr></sc-for></tfoot></table>
-                  </section>
                   <div class="ivd-bot">
                     <section class="ivd-sec"><h3>Credit note</h3>
                       <sc-if value="{{det.hasCn}}" hint-placeholder-val="{{ false }}"><div class="ivd-cn"><button class="lnk mono" onClick="{{det.cnOpen}}">{{det.cnNo}}</button><span class="chip" style="{{det.cnPill}}">{{det.cnSt}}</span></div></sc-if>
                       <sc-if value="{{det.noCn}}" hint-placeholder-val="{{ true }}"><p class="ivd-none">No credit note against this invoice.</p></sc-if>
                     </section>
-                    <section class="ivd-sec"><div class="ivd-sh"><h3>History</h3><button class="lnk" onClick="{{det.openAudit}}">Full audit trail</button></div>
-                      <ol class="ivd-h"><sc-for list="{{det.hist}}" as="h" hint-placeholder-count="3"><li><div><span>{{h.ev}}</span><small>{{h.by}}</small></div><time>{{h.when}}</time></li></sc-for></ol>
+                    <section class="ivd-acc">
+                      <button class="ivd-acc-h" aria-expanded="{{det.histA}}" aria-controls="ivd-hist" onClick="{{det.toggleHist}}"><span class="ivd-acc-t">History</span><span class="cnt mono">{{det.histC}}</span><span class="ivd-acc-s">{{det.histLast}}</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transform: rotate({{det.histRot}})"><path d="M6 9l6 6 6-6"></path></svg></button>
+                      <sc-if value="{{det.histOpen}}" hint-placeholder-val="{{ false }}"><div class="ivd-acc-b" id="ivd-hist">
+                        <ol class="ivd-h"><sc-for list="{{det.hist}}" as="h" hint-placeholder-count="3"><li><div><span>{{h.ev}}</span><small>{{h.by}}</small></div><time>{{h.when}}</time></li></sc-for></ol>
+                        <button class="lnk" onClick="{{det.openAudit}}">Full audit trail</button>
+                      </div></sc-if>
                     </section>
                   </div>
                 </sc-if>
@@ -1008,7 +1031,6 @@ input[type=date].dt-i,input[type=date].dt-i::-webkit-calendar-picker-indicator{c
                       <div class="cf-seg" role="radiogroup" aria-labelledby="cf-ty"><sc-for list="{{cnv.modes}}" as="m" hint-placeholder-count="2"><button type="button" role="radio" aria-checked="{{m.on}}" onClick="{{m.pick}}">{{m.t}}</button></sc-for></div>
                       <span class="cf-h">{{cnv.modeHint}}</span>
                     </div>
-                    <span class="cf-chip {{cnv.apprCls}}">{{cnv.apprChip}}</span>
                   </div>
                   <table class="cn-lt cn-pt cf-lt {{cnv.fullCls}}"><thead><tr><th scope="col"><span class="sr">Select</span></th><th scope="col">Charge</th><th scope="col">Currency</th><th scope="col" class="num">Invoice amount</th><th scope="col" class="num">Credit amount</th><th scope="col">Tax</th><th scope="col" class="num">Tax reversed</th><th scope="col" class="num">Credit total</th></tr></thead>
                     <tbody><sc-for list="{{cnv.lines}}" as="l" hint-placeholder-count="3"><tr class="{{l.cls}}">
@@ -1022,8 +1044,14 @@ input[type=date].dt-i,input[type=date].dt-i::-webkit-calendar-picker-indicator{c
                 </sc-if>
                 <sc-if value="{{dMan}}" hint-placeholder-val="{{ false }}">
                   <sc-if value="{{man.isDraft}}" hint-placeholder-val="{{ false }}"><div class="banner b-info" role="status"><span><b>Draft.</b> {{man.draftNote}}</span></div></sc-if>
-                  <div class="kv3"><sc-for list="{{man.ctx}}" as="f" hint-placeholder-count="7"><div><span class="l">{{f.k}}</span><span class="v" style="{{f.st}}">{{f.v}}</span></div></sc-for></div>
-                  <div class="mn-h"><div><h3>Charges</h3><span class="mu">Charge lines as received from LMS</span></div><button class="btn btn-sm" onClick="{{man.addCharge}}">Add Charges</button></div>
+                  <p class="mn-intro">Enter the invoice attributes. GIRS fetches the charge lines for the B/L from LMS.</p>
+                  <div class="kv3 mn-ed">
+                    <sc-for list="{{man.sels}}" as="f" hint-placeholder-count="4"><label class="fld">{{f.k}}<div style="position: relative"><select class="select" style="width: 100%" value="{{f.v}}" onChange="{{f.on}}"><sc-for list="{{f.opts}}" as="o" hint-placeholder-count="3"><option value="{{o}}">{{o}}</option></sc-for></select><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position: absolute; inset-inline-end: 10px; top: 50%; margin-top: -8px; pointer-events: none; color: var(--muted)"><path d="M6 9l6 6 6-6"></path></svg></div></label></sc-for>
+                    <label class="fld">Booking No.<input class="input mono" value="{{man.bkg}}" onInput="{{man.onBkg}}" placeholder="e.g. SIN819205348"></label>
+                    <label class="fld"><span>B/L No. <span class="req">*</span></span><div class="mn-bl"><input class="input mono {{man.blCls}}" value="{{man.bl}}" onInput="{{man.onBl}}" onKeyDown="{{man.blKey}}" aria-invalid="{{man.blBad}}" placeholder="e.g. SIN819205348"><button class="btn" onClick="{{man.fetch}}">Fetch from LMS</button></div><sc-if value="{{man.blErr}}" hint-placeholder-val="{{ false }}"><span class="err">{{man.blErrT}}</span></sc-if><sc-if value="{{man.blOk}}" hint-placeholder-val="{{ false }}"><span class="hint">{{man.blOkT}}</span></sc-if></label>
+                    <label class="fld">VVD No.<input class="input mono" value="{{man.vvd}}" onInput="{{man.onVvd}}" placeholder="e.g. KCRM / 0582 / N"></label>
+                  </div>
+                  <div class="mn-h"><div><h3>Charges</h3><span class="mu">{{man.chgSub}}</span></div><button class="btn btn-sm" onClick="{{man.addCharge}}">Add Charges</button></div>
                   <table class="cn-lt mn-lt"><thead><tr><th scope="col">Charge Description</th><th scope="col" class="num">Quantity</th><th scope="col">UOM</th><th scope="col" class="num">Unit Price</th><th scope="col">Currency</th><th scope="col" class="num">Total exc. tax</th><th scope="col" class="num">Tax applicability</th><th scope="col" class="num">Tax Amount</th><th scope="col" class="num">Total Inc. Tax</th><th scope="col"><span class="sr">Remove</span></th></tr></thead>
                     <tbody><sc-for list="{{man.lines}}" as="l" hint-placeholder-count="3"><tr><td><b>{{l.name}}</b> <span class="mono mu">{{l.code}}</span><sc-if value="{{l.added}}" hint-placeholder-val="{{ false }}"> <span class="chip" style="height: 20px; font-size: 11px; background: var(--tint); color: var(--accent2)">Added</span></sc-if></td><td class="num mono">{{l.qty}}</td><td>{{l.uom}}</td><td class="num mono">{{l.unit}}</td><td class="mono">{{l.cur}}</td><td class="num mono">{{l.ex}}</td><td class="num mono">{{l.rate}}</td><td class="num mono">{{l.tx}}</td><td class="num mono">{{l.inc}}</td><td></td></tr></sc-for>
                       <sc-for list="{{man.adds}}" as="a" hint-placeholder-count="1"><tr class="mn-add"><td><div style="position: relative; min-width: 240px"><select class="select select-sm" style="width: 100%" aria-label="Added charge {{a.n}}" aria-invalid="{{a.bad}}" value="{{a.chg}}" onChange="{{a.onChg}}"><option value="">Select charge</option><sc-for list="{{man.chgs}}" as="o" hint-placeholder-count="4"><option value="{{o.v}}">{{o.label}}</option></sc-for></select><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position: absolute; inset-inline-end: 10px; top: 50%; margin-top: -8px; pointer-events: none; color: var(--muted)"><path d="M6 9l6 6 6-6"></path></svg></div><sc-if value="{{a.bad}}" hint-placeholder-val="{{ false }}"><span class="err">{{a.badT}}</span></sc-if></td>
@@ -1122,70 +1150,9 @@ input[type=date].dt-i,input[type=date].dt-i::-webkit-calendar-picker-indicator{c
 </script>
 <script type="text/x-dc" id="logic">
 
-const IV_SEED = [{"no": "SINOF2602401", "type": "Freight", "bkg": "SINB2610231", "bl": "BL-SG-24001", "cntr": "PILU1000016", "vvd": "Vessel 01 / 012E", "party": "Straits Harbour Logistics (SG)", "cust": "SG-100231", "status": "Sent", "due": "20 Nov 2026", "gov": "—", "files": "PDF · JSON", "date": "06 Nov 2026", "port": "SGSIN", "lines": [["OFT", 1850.0, "USD", "1.3412", "SG-SR-9", "AUD-26-104812"], ["BAF", 320.0, "USD", "1.3412", "SG-SR-9", "AUD-26-104813"], ["THC-O", 305.0, "SGD", "—", "SG-SR-9", "AUD-26-104814"]]}, {"no": "SINOF2602405", "type": "Freight", "bkg": "SINB2610244", "bl": "BL-SG-24006", "cntr": "PILU3000014", "vvd": "Vessel 01 / 012E", "party": "Meridian Agro Exports (SG)", "cust": "SG-100874", "status": "Paid", "due": "17 Nov 2026", "gov": "—", "files": "PDF · JSON", "date": "03 Nov 2026", "port": "SGSIN", "lines": [["OFT", 3200.0, "USD", "1.3412", "ZR-INTL", "AUD-26-104820"]]}, {"no": "SINOF2600118PRF", "type": "Proforma", "bkg": "SINB2610252", "bl": "BL-SG-24002", "cntr": "PILU5000019", "vvd": "Vessel 01 / 012E", "party": "Kinabalu Home Furnishings (SG)", "cust": "SG-101066", "status": "Draft", "due": "—", "gov": "—", "files": "PDF", "date": "10 Nov 2026", "port": "SGSIN", "lines": [["OFT", 2100.0, "USD", "1.3412", "ZR-INTL", "AUD-26-104835"]]}, {"no": "SINOD2602150", "type": "DET / DEM", "bkg": "SINB2609870", "bl": "BL-SG-24004", "cntr": "PILU4000021", "vvd": "Vessel 03 / 108N", "party": "Straits Harbour Logistics (MY)", "cust": "MY-200417", "status": "Credited", "due": "12 Nov 2026", "gov": "—", "files": "PDF · JSON", "date": "29 Oct 2026", "port": "SGSIN", "lines": [["DEM", 4200.0, "SGD", "—", "SG-SR-9", "AUD-26-103977"]]}, {"no": "NSAOF2601044", "type": "Freight", "bkg": "NSAB2610118", "bl": "BL-IN-24005", "cntr": "PILU2000013", "vvd": "Vessel 04 / 021S", "party": "Straits Harbour Logistics (IN)", "cust": "IN-300552", "status": "Accepted", "due": "18 Nov 2026", "gov": "IRN 7c1f…a92e", "files": "PDF · JSON", "date": "04 Nov 2026", "port": "INNSA", "lines": [["OFT", 980.0, "USD", "84.1200", "IN-GST-18", "AUD-26-104402"], ["DOC", 220.0, "INR", "—", "IN-GST-18", "AUD-26-104403"]]}, {"no": "NSAOF2601051", "type": "Freight", "bkg": "NSAB2610126", "bl": "BL-IN-24008", "cntr": "PILU2000027", "vvd": "Vessel 04 / 021S", "party": "Orchid Lane Polymers (IN)", "cust": "IN-300781", "status": "Rejected", "due": "21 Nov 2026", "gov": "IRP error 2150", "files": "PDF", "date": "07 Nov 2026", "port": "INNSA", "lines": [["OFT", 1500.0, "USD", "84.1200", "IN-GST-18", "AUD-26-104451"]]}, {"no": "PKGOF2600917", "type": "Freight", "bkg": "PKGB2610064", "bl": "BL-MY-24003", "cntr": "PILU6000011", "vvd": "Vessel 02 / 044W", "party": "Kinabalu Home Furnishings (MY)", "cust": "MY-200903", "status": "Generated", "due": "24 Nov 2026", "gov": "MyInvois 3F8K…Q2LM", "files": "PDF · JSON", "date": "10 Nov 2026", "port": "MYPKG", "lines": [["OFT", 1650.0, "USD", "4.4710", "MY-SST-8", "AUD-26-104510"]]}, {"no": "LCHOD2600233", "type": "DET / DEM", "bkg": "LCHB2609551", "bl": "BL-TH-24002", "cntr": "PILU7000018", "vvd": "Vessel 05 / 077E", "party": "Andaman Bay Traders (TH)", "cust": "TH-500318", "status": "Pending validation", "due": "—", "gov": "—", "files": "—", "date": "11 Nov 2026", "port": "THLCH", "lines": [["DET", 960.0, "THB", "—", "TH-VAT-7", "AUD-26-104588"]]}, {"no": "SINMI2600042", "type": "MISC", "bkg": "SINB2610231", "bl": "BL-SG-24001", "cntr": "PILU1000016", "vvd": "Vessel 01 / 012E", "party": "Straits Harbour Logistics (SG)", "cust": "SG-100231", "status": "Cancelled", "due": "—", "gov": "—", "files": "PDF", "date": "05 Nov 2026", "port": "SGSIN", "lines": [["SEAL", 15.0, "SGD", "—", "SG-SR-9", "AUD-26-104601"]]}];
-const IV_CUST = {"SG-100231": {"name": "Straits Harbour Logistics (SG)", "tax": "UEN 201812345K", "addr": "21 Pioneer Road, #04-02, Singapore 628491", "mail": "ap@straitsharbour.sg"}, "SG-100874": {"name": "Meridian Agro Exports (SG)", "tax": "UEN 199904417M", "addr": "8 Jurong Port Road, Singapore 619088", "mail": "finance@meridianagro.sg"}, "SG-101066": {"name": "Kinabalu Home Furnishings (SG)", "tax": "UEN 201533018D", "addr": "60 Tuas South Ave 1, Singapore 637611", "mail": "billing@kinabaluhome.sg"}, "MY-200417": {"name": "Straits Harbour Logistics (MY)", "tax": "C20811047090", "addr": "Lot 12, Jalan Pelabuhan, 42000 Port Klang", "mail": "ap@straitsharbour.my"}, "IN-300552": {"name": "Straits Harbour Logistics (IN)", "tax": "GSTIN 27AAGCS4412L1Z5", "addr": "Plot 7, JNPT Road, Navi Mumbai 400707", "mail": "ap@straitsharbour.in"}, "IN-300781": {"name": "Orchid Lane Polymers (IN)", "tax": "GSTIN 24AACCO9021P1ZK", "addr": "Survey 118, Vapi GIDC, Gujarat 396195", "mail": "accounts@orchidlane.in"}, "MY-200903": {"name": "Kinabalu Home Furnishings (MY)", "tax": "C21003391080", "addr": "No. 3, Jalan Perigi, 81700 Pasir Gudang", "mail": "billing@kinabaluhome.my"}, "TH-500318": {"name": "Andaman Bay Traders (TH)", "tax": "TIN 0105559013374", "addr": "88 Moo 3, Laem Chabang, Chonburi 20230", "mail": "ar@andamanbay.co.th"}};
-const IV_CHG = {"MISC": "Miscellaneous Charge", "OFT": "Ocean Freight", "BAF": "Bunker Adjustment Factor", "THC-O": "Origin THC", "THC-DST": "Destination THC", "DOC": "Documentation", "DEM": "Demurrage", "DET": "Detention", "SEAL": "Seal Fee", "LSS": "Low Sulphur Surcharge"};
-const IV_READY = [{"id": "r1", "bl": "BL-SG-24011", "bkg": "SINB2610301", "cust": "SG-100231", "port": "SGSIN", "type": "Freight", "cntr": "PILU1000102", "vvd": "Vessel 06 / 031E", "status": "Ready", "msg": "", "checks": [["ok", "Available"], ["ok", "Available"], ["ok", "Available"], ["ok", "Available"], ["ok", "Available"], ["ok", "Available"]], "charges": [["OFT", 1, "CNTR", 7000.0, "ZR-INTL", 0], ["THC-O", 1, "BL", 750.0, "SG-SR-9", 9], ["DOC", 1, "BL", 250.0, "SG-SR-9", 9]]}, {"id": "r2", "bl": "BL-SG-24012", "bkg": "SINB2610302", "cust": "SG-100874", "port": "SGSIN", "type": "Freight", "cntr": "PILU1000117", "vvd": "Vessel 06 / 031E", "status": "Warning", "msg": "Charge THC-DST has no tax classification", "checks": [["ok", "Available"], ["ok", "Available"], ["warn", "1 charge requires confirmation"], ["ok", "Available"], ["ok", "Available"], ["ok", "Available"]], "charges": [["OFT", 1, "CNTR", 2100.0, "ZR-INTL", 0], ["THC-DST", 1, "CNTR", 200.0, "—", 0]]}, {"id": "r3", "bl": "BL-SG-24013", "bkg": "SINB2610303", "cust": "SG-101066", "port": "SGSIN", "type": "Freight", "cntr": "PILU1000125", "vvd": "Vessel 06 / 031E", "status": "Blocked", "msg": "Billing party SG-101066 has no active billing-party record", "checks": [["ok", "Available"], ["block", "Not found in Customer Master"], ["ok", "Available"], ["ok", "Available"], ["ok", "Available"], ["ok", "Available"]], "charges": [["OFT", 1, "CNTR", 6200.0, "ZR-INTL", 0], ["THC-O", 1, "BL", 500.0, "SG-SR-9", 9], ["DOC", 1, "BL", 250.0, "SG-SR-9", 9]]}, {"id": "r4", "bl": "BL-SG-24014", "bkg": "SINB2610304", "cust": "SG-100231", "port": "SGSIN", "type": "Freight", "cntr": "PILU1000133", "vvd": "Vessel 06 / 031E", "status": "Ready", "msg": "", "checks": [["ok", "Available"], ["ok", "Available"], ["ok", "Available"], ["ok", "Available"], ["ok", "Available"], ["ok", "Available"]], "charges": [["OFT", 1, "CNTR", 3400.0, "ZR-INTL", 0], ["BAF", 1, "CNTR", 420.0, "ZR-INTL", 0], ["THC-O", 1, "BL", 320.0, "SG-SR-9", 9]]}, {"id": "r5", "bl": "BL-SG-24015", "bkg": "SINB2610305", "cust": "SG-100874", "port": "SGSIN", "type": "DET / DEM", "cntr": "PILU1000148", "vvd": "Vessel 03 / 108N", "status": "Ready", "msg": "", "checks": [["ok", "Available"], ["ok", "Available"], ["ok", "Available"], ["ok", "Available"], ["ok", "Available"], ["ok", "Available"]], "charges": [["DEM", 6, "DAY", 120.0, "SG-SR-9", 9]]}, {"id": "r6", "bl": "BL-SG-24016", "bkg": "SINB2610306", "cust": "SG-101066", "port": "SGSIN", "type": "Freight", "cntr": "PILU1000156", "vvd": "Vessel 06 / 031E", "status": "Warning", "msg": "ROE USD/SGD 1.3412 is more than 1 day old", "checks": [["ok", "Available"], ["ok", "Available"], ["ok", "Available"], ["warn", "Rate dated 11 Nov 2026"], ["ok", "Available"], ["ok", "Available"]], "charges": [["OFT", 1, "CNTR", 2850.0, "ZR-INTL", 0], ["LSS", 1, "CNTR", 180.0, "ZR-INTL", 0]]}, {"id": "r7", "bl": "BL-SG-24017", "bkg": "SINB2610307", "cust": "SG-100231", "port": "SGSIN", "type": "MISC", "cntr": "PILU1000164", "vvd": "Vessel 06 / 031E", "status": "Blocked", "msg": "No tax code mapped for SEAL at SGSIN", "checks": [["ok", "Available"], ["ok", "Available"], ["ok", "Available"], ["ok", "Available"], ["block", "Tax code missing"], ["ok", "Available"]], "charges": [["SEAL", 2, "EA", 15.0, "—", 0]]}, {"id": "r8", "bl": "BL-SG-24018", "bkg": "SINB2610308", "cust": "SG-100874", "port": "SGSIN", "type": "Freight", "cntr": "PILU1000171", "vvd": "Vessel 06 / 031E", "status": "Ready", "msg": "", "checks": [["ok", "Available"], ["ok", "Available"], ["ok", "Available"], ["ok", "Available"], ["ok", "Available"], ["ok", "Available"]], "charges": [["OFT", 1, "CNTR", 4100.0, "ZR-INTL", 0], ["DOC", 1, "BL", 250.0, "SG-SR-9", 9]]}];
-function ivRand(seed) { let x = seed; return () => { x = (x * 1103515245 + 12345) % 2147483648; return x / 2147483648; }; }
-const IV_POOL = { 'SG-100231': 'SGSIN', 'SG-100874': 'SGSIN', 'SG-101066': 'SGSIN', 'MY-200417': 'MYPKG', 'MY-200903': 'MYPKG', 'IN-300552': 'INNSA', 'IN-300781': 'INNSA', 'TH-500318': 'THLCH' };
-const IV_LOC = { SGSIN: ['SIN', 'SG', 'SGD', '1.3412', 'SG-SR-9', 'ZR-INTL'], MYPKG: ['PKG', 'MY', 'MYR', '4.4710', 'MY-SST-8', 'MY-SST-8'], INNSA: ['NSA', 'IN', 'INR', '84.1200', 'IN-GST-18', 'IN-GST-18'], THLCH: ['LCH', 'TH', 'THB', '34.2500', 'TH-VAT-7', 'TH-VAT-7'] };
-function ivGen(n) {
-  const r = ivRand(20261113), pick = (a) => a[Math.floor(r() * a.length)], amt = (lo, hi) => Math.round((lo + r() * (hi - lo)) / 5) * 5;
-  const hex = (k) => Array.from({ length: k }, () => '0123456789abcdef'[Math.floor(r() * 16)]).join('');
-  const ST = [['Sent', 22], ['Paid', 30], ['Accepted', 14], ['Generated', 10], ['Draft', 4], ['Pending validation', 5], ['Rejected', 4], ['Credited', 6], ['Cancelled', 5]];
-  const tot = ST.reduce((a, x) => a + x[1], 0), stPick = () => { let v = r() * tot; for (const [k, w] of ST) { if ((v -= w) < 0) return k; } return 'Sent'; };
-  const fmt = (x) => x.toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' });
-  const custs = Object.keys(IV_POOL), out = [];
-  for (let k = 0; k < n; k++) {
-    const cust = pick(custs), port = IV_POOL[cust], L = IV_LOC[port];
-    const tr = r(), type = tr < 0.62 ? 'Freight' : (tr < 0.84 ? 'DET / DEM' : (tr < 0.95 ? 'MISC' : 'Proforma'));
-    const code = type === 'DET / DEM' ? 'OD' : (type === 'MISC' ? 'MI' : 'OF');
-    const no = L[0] + code + String(2601000 + k * 3 + Math.floor(r() * 3)).slice(-7) + (type === 'Proforma' ? 'PRF' : '');
-    const day = 1 + Math.floor(r() * 43), d = new Date(2026, 9, day), due = new Date(2026, 9, day + 14);
-    const status = type === 'Proforma' ? 'Draft' : stPick();
-    const lines = [];
-    if (type === 'Freight' || type === 'Proforma') {
-      lines.push(['OFT', amt(600, 7200), 'USD', L[3], L[5]]);
-      if (r() < 0.5) lines.push(['BAF', amt(120, 640), 'USD', L[3], L[5]]);
-      if (r() < 0.6) lines.push(['THC-O', amt(180, 820), L[2], '—', L[4]]);
-      if (r() < 0.3) lines.push(['DOC', amt(60, 260), L[2], '—', L[4]]);
-    } else if (type === 'DET / DEM') lines.push([r() < 0.5 ? 'DEM' : 'DET', amt(240, 6400), L[2], '—', L[4]]);
-    else lines.push([r() < 0.6 ? 'SEAL' : 'DOC', amt(15, 120), L[2], '—', L[4]]);
-    const aud = 110000 + k * 4;
-    lines.forEach((l, j) => l.push('AUD-26-' + (aud + j)));
-    const live = ['Sent', 'Paid', 'Accepted', 'Credited'].includes(status);
-    const gov = L[1] === 'IN' ? (live ? 'IRN ' + hex(4) + '…' + hex(4) : (status === 'Rejected' ? 'IRP error ' + pick(['2150', '2172', '2283']) : '—'))
-      : (L[1] === 'MY' ? (live || status === 'Generated' ? 'MyInvois ' + hex(4).toUpperCase() + '…' + hex(4).toUpperCase() : (status === 'Rejected' ? 'MyInvois rejected' : '—')) : '—');
-    out.push({ no, type, bkg: L[0] + 'B' + (2608000 + k), bl: 'BL-' + L[1] + '-' + (25000 + k), cntr: 'PILU' + (1100000 + k * 7), vvd: 'Vessel 0' + (1 + Math.floor(r() * 6)) + ' / 0' + (10 + Math.floor(r() * 89)) + pick(['E', 'W', 'N', 'S']),
-      party: (IV_CUST[cust] || {}).name, cust, status, due: ['Draft', 'Pending validation'].includes(status) ? '—' : fmt(due),
-      gov, files: status === 'Pending validation' ? '—' : (status === 'Draft' ? 'PDF' : 'PDF · JSON'), date: fmt(d), port, lines });
-  }
-  return out;
-}
-function ivGenReady(n) {
-  const r = ivRand(77001), pick = (a) => a[Math.floor(r() * a.length)], amt = (lo, hi) => Math.round((lo + r() * (hi - lo)) / 5) * 5;
-  const OK = ['ok', 'Available'], out = [];
-  const W = [['Charge THC-DST has no tax classification', 2, '1 charge requires confirmation', 'dst'], ['ROE USD/SGD 1.3412 is more than 1 day old', 3, 'Rate dated 11 Nov 2026'], ['Container count differs from the B/L by 1', 5, 'Container count mismatch']];
-  const B = [['Billing party has no active billing-party record', 1, 'Not found in Customer Master'], ['No tax code mapped for SEAL at SGSIN', 4, 'Tax code missing', 'seal']];
-  for (let k = 0; k < n; k++) {
-    const v = r(), status = v < 0.78 ? 'Ready' : (v < 0.93 ? 'Warning' : 'Blocked');
-    const rule = status === 'Warning' ? pick(W) : (status === 'Blocked' ? pick(B) : null);
-    const checks = [OK, OK, OK, OK, OK, OK].map((c) => c.slice());
-    if (rule) checks[rule[1]] = [status === 'Warning' ? 'warn' : 'block', rule[2]];
-    const t = r(), type = rule && rule[3] === 'seal' ? 'MISC' : (t < 0.7 ? 'Freight' : (t < 0.9 ? 'DET / DEM' : 'MISC'));
-    let charges;
-    if (type === 'Freight') { charges = [['OFT', 1, 'CNTR', amt(900, 7500), 'ZR-INTL', 0]]; if (r() < 0.5) charges.push(['BAF', 1, 'CNTR', amt(120, 600), 'ZR-INTL', 0]); charges.push(['THC-O', 1, 'BL', amt(200, 800), 'SG-SR-9', 9]); if (r() < 0.5) charges.push(['DOC', 1, 'BL', 250, 'SG-SR-9', 9]); }
-    else if (type === 'DET / DEM') charges = [[r() < 0.5 ? 'DEM' : 'DET', 1 + Math.floor(r() * 9), 'DAY', amt(80, 180), 'SG-SR-9', 9]];
-    else charges = [['SEAL', 1 + Math.floor(r() * 3), 'EA', 15, rule && rule[3] === 'seal' ? '—' : 'SG-SR-9', rule && rule[3] === 'seal' ? 0 : 9]];
-    if (rule && rule[3] === 'dst') charges.push(['THC-DST', 1, 'CNTR', amt(150, 320), '—', 0]);
-    out.push({ id: 'g' + k, bl: 'BL-SG-' + (24100 + k), bkg: 'SINB' + (2610400 + k), cust: pick(['SG-100231', 'SG-100874', 'SG-101066']), port: 'SGSIN', type, cntr: 'PILU' + (1200000 + k * 9),
-      vvd: 'Vessel 0' + (1 + Math.floor(r() * 6)) + ' / 0' + (10 + Math.floor(r() * 89)) + 'E', status, msg: rule ? rule[0] : '', checks, charges });
-  }
-  return out;
-}
-const IV_RDY = IV_READY.concat(ivGenReady(52));
-const IV_COLS = [["st2", "Invoice Status"], ["einv", "e-Invoice"], ["gfs", "GFS Status"], ["pay", "Payment Status"], ["cnst", "Credit Note Status"], ["cnno", "Credit Note No."], ["party", "Customer (Billing Party)"], ["cust", "Customer Code"], ["type", "Invoice Type"], ["bkg", "Booking No."], ["bl", "B/L No."], ["cntr", "Container No."], ["vvd", "Vessel/Voyage"], ["chg", "Charge Code"], ["camt", "Charge Amount"], ["amt", "Invoice Amount"], ["cur", "Currency"], ["roe", "ROE"], ["tax", "Tax Code"], ["due", "Due Date"], ["gov", "Govt. Reference"], ["files", "PDF / Interface file"], ["audit", "Audit ID"]];
-const IV_COLS_DEF = ["st2", "einv", "gfs", "cnst", "cnno", "party", "type", "bl", "vvd", "amt", "cur", "due"];
+// Sample data (invoices, customers, ready-to-invoice B/Ls): girs-inv.js, shared with Voyage Invoicing
+const IV_COLS = [["st2", "Invoice Status"], ["einv", "e-Invoice"], ["gfs", "GFS Status"], ["pay", "Payment Status"], ["cnst", "Credit Note Status"], ["cnno", "Credit Note No."], ["party", "Customer (Billing Party)"], ["cust", "Customer Code"], ["type", "Invoice Type"], ["pt", "Proforma / Tax"], ["bkg", "Booking No."], ["bl", "B/L No."], ["cntr", "Container No."], ["vvd", "Vessel/Voyage"], ["chg", "Charge Code"], ["camt", "Charge Amount"], ["amt", "Invoice Amount"], ["cur", "Currency"], ["roe", "ROE"], ["tax", "Tax Code"], ["due", "Due Date"], ["gov", "Govt. Reference"], ["files", "PDF / Interface file"], ["audit", "Audit ID"]];
+const IV_COLS_DEF = ["st2", "einv", "gfs", "cnst", "cnno", "party", "type", "pt", "bl", "vvd", "amt", "cur", "due"];
 function ivInDate(d, from, to) { if (!from && !to) return true; const t = Date.parse(d); if (isNaN(t)) return false; if (from && t < Date.parse(from + 'T00:00:00')) return false; if (to && t > Date.parse(to + 'T23:59:59')) return false; return true; }
 function ivDShort(v) { if (!v) return ''; const d = new Date(v + 'T00:00:00'); return d.toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' }); }
 function ivDRange(f, t) { const D = (v) => new Date(v + 'T00:00:00'), m = (d) => d.toLocaleDateString('en-GB', { month: 'short' });
@@ -1195,9 +1162,9 @@ function ivDRange(f, t) { const D = (v) => new Date(v + 'T00:00:00'), m = (d) =>
 const IV_REGIONS = [['Asia Pacific', ['Australia', 'Bangladesh', 'Cambodia', 'China', 'Hong Kong', 'India', 'Indonesia', 'Malaysia', 'Myanmar', 'New Zealand', 'Pakistan', 'Papua New Guinea', 'Philippines', 'Singapore', 'South Korea', 'Sri Lanka', 'Taiwan', 'Thailand', 'Vietnam']],
   ['Middle East', ['Jordan', 'Saudi Arabia', 'UAE']], ['Africa', ['Benin', 'Cameroon', "Côte d'Ivoire", 'Djibouti', 'Egypt', 'Ghana', 'Kenya', 'Mozambique', 'Nigeria', 'Rwanda', 'South Africa', 'Sudan', 'Tanzania', 'Togo', 'Uganda']],
   ['Latin America', ['Argentina', 'Brazil', 'Chile', 'Colombia', 'Ecuador', 'Guatemala', 'Mexico', 'Peru', 'Uruguay']]];
-function ivOrdLoad() { const all = IV_COLS.map((c) => c[0]); try { const v = JSON.parse(localStorage.getItem('girs.inv.colorder') || 'null'); if (Array.isArray(v)) { const o = v.filter((k) => all.includes(k)); return o.concat(all.filter((k) => !o.includes(k))); } } catch (e) {} return all; }
+function ivOrdLoad() { const all = IV_COLS.map((c) => c[0]); try { const v = JSON.parse(localStorage.getItem('girs.inv.colorder') || 'null'); if (Array.isArray(v)) { const o = v.filter((k) => all.includes(k)); if (!o.includes('pt')) { const at = o.indexOf('type'); o.splice(at >= 0 ? at + 1 : o.length, 0, 'pt'); } return o.concat(all.filter((k) => !o.includes(k))); } } catch (e) {} return all; }
 function ivMove(arr, k, to, after) { const a = arr.filter((x) => x !== k); let i = a.indexOf(to); if (i < 0) return arr; if (after) i += 1; a.splice(i, 0, k); return a; }
-function ivColsLoad() { try { const v = JSON.parse(localStorage.getItem('girs.inv.cols') || 'null'); if (Array.isArray(v)) { let o = v.filter((k) => IV_COLS.some((c) => c[0] === k)); if (!o.includes('cnno') && !localStorage.getItem('girs.inv.cols.cn2')) { o = IV_COLS.map((c) => c[0]).filter((k) => k === 'cnst' || k === 'cnno' || o.includes(k)); try { localStorage.setItem('girs.inv.cols.cn2', '1'); localStorage.setItem('girs.inv.cols', JSON.stringify(o)); } catch (e) {} } return o; } } catch (e) {} return IV_COLS_DEF.slice(); }
+function ivColsLoad() { try { const v = JSON.parse(localStorage.getItem('girs.inv.cols') || 'null'); if (Array.isArray(v)) { let o = v.filter((k) => IV_COLS.some((c) => c[0] === k)); if (!o.includes('pt') && !localStorage.getItem('girs.inv.cols.pt')) { const at = o.indexOf('type'); o.splice(at >= 0 ? at + 1 : o.length, 0, 'pt'); try { localStorage.setItem('girs.inv.cols.pt', '1'); localStorage.setItem('girs.inv.cols', JSON.stringify(o)); } catch (e) {} } if (!o.includes('cnno') && !localStorage.getItem('girs.inv.cols.cn2')) { o = IV_COLS.map((c) => c[0]).filter((k) => k === 'cnst' || k === 'cnno' || o.includes(k)); try { localStorage.setItem('girs.inv.cols.cn2', '1'); localStorage.setItem('girs.inv.cols', JSON.stringify(o)); } catch (e) {} } return o; } } catch (e) {} return IV_COLS_DEF.slice(); }
 // Credit note status per invoice: Credit Note List sample data + requests raised from the pop-up / Credit Notes screen, with approvals done in the list
 const IV_CN_SEED = [['SINOF2600341CR', 'SINOF2602298', 'Generated'], ['SINOD2600311CR', 'SINOD2602150', 'Generated'], ['PKGOF2600045CR', 'PKGOF2600917', 'Exception'], ['SINOF2600347CR', 'SINOF2602281', 'Exception'],
   ['NSAOF2600071CR', 'NSAOF2601044', 'Generated'], ['SINOF2600329CR', 'SINOF2602405', 'Generated'], ['SINOF2600324CR', 'SINOF2602401', 'Pending approval'], ['LCHOD2600012CR', 'LCHOD2600198', 'Rejected'], ['NSAOF2600078CR', 'NSAOF2601051', 'Draft']];
@@ -1209,10 +1176,9 @@ function ivCnMap(storeCn, all) {
   (all || []).slice().reverse().forEach((r) => { m[r.orig] = { no: r.no, st: r.status }; });
   return m;
 }
-const IV_ALL = IV_SEED.concat(ivGen(491));
 const IV_CHECKS = ["Customer", "Billing Party", "Charges", "Currency/ROE", "Tax Configuration", "B/L Data"];
-const IV_LINK = { 'CreditNoteList.dc.html': 'credit-note-list-v2.html',
-  'ManualInvoice.dc.html': 'manual-invoice.html', 'InvoiceGenerate.dc.html': 'invoice-generate.html',
+const IV_LINK = { 'CreditNoteList.dc.html': 'credit-note-list-v3.html',
+  'ManualInvoice.dc.html': 'manual-invoice-v2.html', 'InvoiceGenerate.dc.html': 'invoice-generate.html',
   'InvoiceListB.dc.html': 'invoice-list-b.html', 'InvoiceListC.dc.html': 'invoice-list-c.html', 'InvoiceListD.dc.html': 'invoice-list-d.html', 'InvoiceList.dc.html': 'invoice-list-v3.html' };
 const IV_TONE = { 'Draft': 'var(--muted)', 'Pending validation': 'var(--warn)', 'Generated': 'var(--accent2)', 'Sent': 'var(--accent2)', 'Accepted': 'var(--ok)', 'Paid': 'var(--ok)',
   'Rejected': 'var(--bad)', 'Credited': 'var(--ai)', 'Cancelled': 'var(--muted)' };
@@ -1246,14 +1212,15 @@ function ivFile(name, text, type) {
 function ivMain(i) { const c = i.lines[0][2]; return i.lines.filter((l) => l[2] === c).reduce((a, l) => a + l[1], 0); }
 function ivRate(t) { if (!t || t === '—') return 0; if (/^ZR/.test(t)) return 0; const m = String(t).match(/-(\d+(?:\.\d+)?)$/); return m ? Number(m[1]) : 0; }
 function ivDocData(i) {
+  if (i.doc) return Object.assign({}, i.doc, { status: i.status, pay: i.st2 || i.pay }); // invoice from Voyage Invoicing: same document as shown there
   const c = IV_CUST[i.cust] || {};
   return { no: i.no, type: i.type, status: i.status, pay: i.st2 || i.pay, date: i.date, due: i.due, bkg: i.bkg, bl: i.bl, cntr: i.cntr, vvd: i.vvd, port: i.port, gov: i.gov, audit: i.lines[0][5],
-    cust: { code: i.cust, name: c.name || i.party, tax: c.tax, addr: c.addr }, lines: i.lines.map((l) => ({ code: l[0], name: IV_CHG[l[0]] || l[0], amt: l[1], cur: l[2], roe: l[3], tax: l[4] })) };
+    cust: { code: i.cust, name: c.name || i.party, tax: c.tax, addr: c.addr }, lines: i.lines.map((l) => Object.assign({ code: l[0], name: IV_CHG[l[0]] || l[0], amt: l[1], cur: l[2], roe: l[3], tax: l[4] }, l[6] ? { qty: l[6], uom: l[7] } : {})) };
 }
 function ivRcptData(i) {
   const per = {}, order = [];
   i.lines.forEach((l) => { if (!(l[2] in per)) { per[l[2]] = 0; order.push(l[2]); } per[l[2]] += l[1] + Math.round(l[1] * ivRate(l[4])) / 100; });
-  const c = IV_CUST[i.cust] || {};
+  const c = IV_CUST[i.cust] || (i.doc && i.doc.cust) || {};
   return { no: '[Receipt no.]', date: i.due, inv: i.no, bl: i.bl, port: i.port, cur: order[0], amt: per[order[0]],
     items: order.map((cur) => ({ inv: i.no, bl: i.bl, cur, amt: per[cur] })), cust: { code: i.cust, name: c.name || i.party, tax: c.tax, addr: c.addr } };
 }
@@ -1270,15 +1237,17 @@ function ivSt2(i) {
   return 'Unpaid';
 }
 // Search: every word typed must match; plain words match the start of a word ("paid" finds Paid, not Unpaid), codes and numbers match anywhere
+const IV_WORDS = new Map(), IV_DTC = new Map();
 function ivMatch(h, q) {
   const t = String(q || '').trim().toLowerCase().split(/\s+/).filter(Boolean); if (!t.length) return true;
-  const w = h.split(/[^a-z0-9]+/);
+  let w = IV_WORDS.get(h); if (!w) { w = h.split(/[^a-z0-9]+/); IV_WORDS.set(h, w); }
   return t.every((k) => (/[^a-z]/.test(k) ? h.includes(k) : w.some((x) => x.startsWith(k))));
 }
 // Search text for v2: every value shown in the table (plus booking, container, customer code)
 function ivHay(i) {
+  if (i.__hay) return i.__hay;
   const amt = ivMain(i), cur = i.lines[0][2];
-  return [i.no, i.st2, i.einv, i.gfs, i.party, i.cust, i.type, i.bl, i.vvd, ivFmt(amt), String(amt), cur, i.due, i.bkg, i.cntr]
+  return i.__hay = [i.no, i.st2, i.einv, i.gfs, i.party, i.cust, i.type, i.pt, i.bl, i.vvd, ivFmt(amt), String(amt), cur, i.due, i.bkg, i.cntr]
     .concat(i.lines.map((l) => l[0] + ' ' + l[2])).join(' | ').toLowerCase();
 }
 function ivChip2(v) {
@@ -1315,7 +1284,8 @@ function ivDist(i) {
   const gov = i.gov !== '—' ? (/error|rejected/i.test(i.gov) ? 'Rejected · ' + i.gov : 'Accepted · ' + i.gov) : (['IN', 'MY'].includes(cc) ? (gen ? 'Not submitted yet' : 'Not generated yet') : 'Not required');
   return [['Email to customer-master contacts', sent ? 'Delivered' : (gen ? 'Not sent yet' : 'Not generated yet')]]
     .concat(IV_PLAT.map((p) => [p, sent && (p === 'PocketPIL / MELL / MSC' || ivHash(String(i.no) + p) % 2 === 0) ? 'Uploaded' : (gen || sent ? 'Not uploaded yet' : 'Not generated yet')]))
-    .concat([['Government tax portal', gov]]);
+    .concat([['Government tax portal', gov]])
+    .concat([['GFS', i.gfs || 'Pending']]); // review 04-Dec: same GFS Status as in the Invoice List
 }
 // Post = send the invoice to a 3rd party platform, GFS or the government portal
 function ivPostTo(i) {
@@ -1372,10 +1342,15 @@ class GirsPage extends DCLogic {
     try { const fq = localStorage.getItem('girs.find'); if (fq) { q = fq; localStorage.removeItem('girs.find'); } } catch (e) {}
     // deep links from the global search: ?rv=<ready id> opens that B/L's review, ?open=<invoice no> opens the invoice
     let rvId = '', tab = 'inv';
+    // ?type=MISC (from Voyage Invoicing > Misc. Invoicing) opens the list filtered to that invoice type
+    // ?embed=menu|view&no=<invoice> (from Voyage Invoicing > Misc. Invoicing): shows only this invoice's action menu or invoice view,
+    // over the calling screen, so every action works exactly as here; the caller is told when it closes
+    try { const P = new URLSearchParams(location.search), e = P.get('embed'); if (e) { this.__emb = { act: e, no: P.get('no') || '', r: +P.get('r') || 0, b: +P.get('b') || 0, t: +P.get('t') || 0 }; document.documentElement.classList.add('embed'); } } catch (e) {}
+    let ft0 = [], fpt0 = []; try { const P2 = new URLSearchParams(location.search), t = P2.get('type'), pt = P2.get('port'); if (t) ft0 = [t]; if (pt) fpt0 = [pt]; } catch (e) {}
     try { const P = new URLSearchParams(location.search); rvId = P.get('rv') || ''; this.__open = P.get('open') || ''; if (P.get('tab') === 'ready') tab = 'ready'; } catch (e) {}
     const rvOk = rvId && IV_RDY.some((r) => r.id === rvId);
     if (rvOk) tab = 'ready';
-    this.state = { tab, view: rvOk ? 'review' : 'list', rv: rvOk ? { ids: [rvId], i: 0 } : null, q, fd: null, fo: [], fpt: [], fs: [], fe: [], fg: [], fp: [], ft: [], fc: [], fopen: null, sel: {}, exp: {}, menu: null, dlg: null, f: {}, cols: ivColsLoad(), colOrder: ivOrdLoad(), colsOpen: false, colsDraft: null,
+    this.state = { tab, view: rvOk ? 'review' : 'list', rv: rvOk ? { ids: [rvId], i: 0 } : null, q, fd: null, fo: [], fpt: fpt0, fs: [], fe: [], fg: [], fp: [], ft: ft0, fc: [], fopen: null, sel: {}, exp: {}, menu: null, dlg: null, f: {}, cols: ivColsLoad(), colOrder: ivOrdLoad(), colsOpen: false, colsDraft: null,
       period: '', rPort: '', rProc: '', rKpi: '', rsel: {}, rexp: {}, decl: false, store: ivLoad(), pg: {}, psz: {}, sort: 'new', dview: 'cards' };
     try { document.addEventListener('keydown', (ev) => { if (ev.key === 'Escape' && this.state.cnOpen) this.setState({ cnOpen: '' }); }); } catch (e) {}
     try { document.addEventListener('click', (ev) => { const t = ev.target; if (t && t.matches && t.matches('input[type=date]') && t.showPicker) { try { t.showPicker(); } catch (x) {} } }); } catch (e) {}
@@ -1395,14 +1370,38 @@ class GirsPage extends DCLogic {
         this.setState({ ordDraft: o }); setTimeout(() => { const n = document.querySelector('[data-colk="' + k + '"] input'); if (n) n.focus(); }, 30); });
     } catch (e) {}
   }
-  componentDidMount() { if (this.__open) { const i = this.invoices().find((x) => x.no === this.__open); if (i) setTimeout(() => ivView(i), 50); } }
+  componentDidMount() { if (this.__emb) this.embedStart();
+    if (this.__open) { const i = this.invoices().find((x) => x.no === this.__open); if (i) setTimeout(() => ivView(i), 50); } }
+  embedStart() {
+    const E = this.__emb, post = (m) => { try { window.parent.postMessage(Object.assign({ girsEmbed: true }, m), '*'); } catch (e) {} };
+    const i = this.invoices().find((x) => x.no === E.no);
+    if (!i) return post({ close: true });
+    setTimeout(() => {
+      if (E.act === 'view') ivView(i, this.__toastFn);
+      else {
+        const z = parseFloat(this.state.__z || 1) || 1, vh = window.innerHeight / z, top = E.b / z + 4, h = 580;
+        this.setState({ menu: { no: i.no, pos: { x: Math.max(8, E.r / z - 264), y: top + h > vh ? Math.max(8, E.t / z - h - 4) : top, up: false } } });
+      }
+      let idle = 0;
+      this.__embT = setInterval(() => {
+        const s = this.state, open = !!(s.menu || s.dlg || s.cnOpen || document.querySelector('.gd-scrim'));
+        idle = open ? 0 : idle + 1;
+        if (idle >= 2) { clearInterval(this.__embT); post({ close: true, toast: s.__toast || '' }); }
+      }, 200);
+    }, 40);
+  }
   put(mut, extra) { const d = JSON.parse(JSON.stringify(this.state.store)); mut(d); ivSave(d); if (typeof extra === 'function') extra = extra(); this.setState(Object.assign({ store: d }, extra || {})); if (extra && extra.__toast) this.fade(extra.__toast); }
   fade(t) { try { clearTimeout(this.__ft); this.__ft = setTimeout(() => { if (this.state.__toast === t) this.setState({ __toast: '' }); }, 5000); } catch (e) {} }
   ev(d, no, what) { d.ev = d.ev || {}; (d.ev[no] = d.ev[no] || []).push([ivStamp(), what, 'Daniel Tan']); }
   invoices() {
     const d = this.state.store;
-    const all = (d.gen || []).concat(IV_ALL);
-    return all.map((i) => { const o = Object.assign({}, i, { status: (d.st && d.st[i.no]) || i.status }); o.pay = ivPay(o, (d.prf || {})[i.no]); o.st2 = ivSt2(o); o.einv = o.st2 === 'Cancelled' ? 'Cancelled' : o.st2 === 'Draft' ? 'Pending' : 'Active'; o.gfs = o.st2 === 'Unpaid' || o.st2 === 'Draft' ? 'Pending' : (ivHash(o.no + 'g') % 3 === 0 ? 'Posted' : 'Acknowledged'); o.ctry = ({ SG: 'Singapore', MY: 'Malaysia', IN: 'India', TH: 'Thailand' })[(IV_LOC[o.port] || [])[1]] || (IV_LOC[o.port] || [])[1] || String(o.port).slice(0, 2); return o; });
+    // ~16k invoices: rebuilt only when the stored data changes (performance)
+    if (this.__invC && this.__invC.d === d) return this.__invC.v;
+    const v = this.__invRaw(d); this.__invC = { d, v }; return v;
+  }
+  __invRaw(d) {
+    const all = (d.gen || []).concat(d.vy || [], IV_ALL); // vy: invoices generated in Voyage Invoicing
+    return all.map((i) => { const o = Object.assign({}, i, { status: (d.st && d.st[i.no]) || i.status }); o.pay = ivPay(o, (d.prf || {})[i.no]); o.st2 = ivSt2(o); o.einv = o.st2 === 'Cancelled' ? 'Cancelled' : o.st2 === 'Draft' ? 'Pending' : 'Active'; o.gfs = o.st2 === 'Draft' ? 'Pending' : ({ 0: 'Pending', 1: 'Acknowledged' })[ivHash(o.no + 'g') % 12] || 'Posted'; /* review 04-Dec: GFS Status Posted, a few Pending / Acknowledged */ o.pt = ivIsPrf(o) ? 'Proforma' : 'Tax'; o.ctry = ({ SG: 'Singapore', MY: 'Malaysia', IN: 'India', TH: 'Thailand' })[(IV_LOC[o.port] || [])[1]] || (IV_LOC[o.port] || [])[1] || String(o.port).slice(0, 2); return o; });
   }
   readyList() { const d = this.state.store; return IV_RDY.filter((r) => !(d.done || []).includes(r.id)).map((r) => ivRdyEff(r, (d.rdy || {})[r.id])); }
   openMenu(no, e) {
@@ -1414,7 +1413,7 @@ class GirsPage extends DCLogic {
     } catch (er) {}
     this.setState({ menu: this.state.menu && this.state.menu.no === no ? null : { no, pos } });
   }
-  dlg(kind, inv, f) { this.setState({ menu: null, dlg: { kind, no: inv ? inv.no : null }, f: f || {}, __toast: '' }); }
+  dlg(kind, inv, f) { this.setState({ menu: null, dlg: { kind, no: inv ? inv.no : null }, f: f || {}, __toast: '', histOpen: false }); }
   setF(patch) { this.setState({ f: Object.assign({}, this.state.f, patch) }); }
   audit(inv) {
     const base = [
@@ -1440,7 +1439,7 @@ class GirsPage extends DCLogic {
         size: String(size), sizes: sizes.map(String), onSize: (e) => self.setState({ psz: Object.assign({}, s.psz, { [key]: parseInt(e.target.value, 10) }), pg: Object.assign({}, s.pg, { [key]: 1 }) }) } };
     };
     const toUsd = (l) => l[2] === 'USD' ? l[1] : l[1] / ((IV_FX.USD || {})[l[2]] || 1);
-    const dt = (x) => { const t = Date.parse(x); return isNaN(t) ? Infinity : t; };
+    const dt = (x) => { let t = IV_DTC.get(x); if (t === undefined) { t = Date.parse(x); if (isNaN(t)) t = Infinity; IV_DTC.set(x, t); } return t; };
     const SORTS = [['new', 'Newest first'], ['due', 'Due date, soonest'], ['amt', 'Amount, highest'], ['no', 'Invoice No.']];
     const colVal = (k, i) => { const r = i; switch (k) {
       case 'no': return i.no; case 'amt': return ivMain(i); case 'camt': return i.lines.reduce((x, l) => x + l[1], 0); case 'due': return dt(i.due); case 'roe': { const v = parseFloat((i.lines.find((l) => l[3] !== '—') || [0, 0, 0, ''])[3]); return isNaN(v) ? -Infinity : v; }
@@ -1483,7 +1482,7 @@ class GirsPage extends DCLogic {
     const q = s.q.trim().toLowerCase();
     const shown = INV.filter((i) => (!q || ivMatch(ivHay(i), q))
       && ivInDate(i.date, s.dFrom, s.dTo) && ivIn(s.fo, i.ctry) && ivIn(s.fpt, i.port) && ivIn(s.fs, i.st2) && ivIn(s.fe, i.einv) && ivIn(s.fg, i.gfs) && ivIn(s.ft, i.type) && (!ivArr(s.fc).length || i.lines.some((l) => ivArr(s.fc).includes(l[2]))));
-    const uniq = (a) => a.filter((v, n) => a.indexOf(v) === n);
+    const uniq = (a) => Array.from(new Set(a));
     // Filters panel (v2): choices are staged in s.fd and applied only on Done
     const FKEYS = ['fo', 'fpt', 'fs', 'fe', 'fg', 'ft', 'fc'];
     const FDEF = [['Country', 'fo', uniq(INV.map((i) => i.ctry))], ['Port', 'fpt', uniq(INV.map((i) => i.port))], ['Invoice Status', 'fs', ['Unpaid', 'Paid', 'Receipted', 'Cancelled']], ['e-Invoice Status', 'fe', ['Active', 'Cancelled']], ['GFS Status', 'fg', ['Pending', 'Posted', 'Acknowledged']], ['Invoice Type', 'ft', uniq(INV.map((i) => i.type))], ['Currency', 'fc', uniq([].concat(...INV.map((i) => i.lines.map((l) => l[2]))))]];
@@ -1579,7 +1578,7 @@ class GirsPage extends DCLogic {
       const chip = (t, pill) => C({ isChip: true, t, pill }), txt = (t, cls, st) => C({ isTxt: true, t, cls: cls || '', st: st || '' }), dash = () => C({ isDash: true });
       const M = { st2: () => chip(r.st2, r.st2Pill), einv: () => chip(r.einv, r.einvPill), gfs: () => chip(r.gfs, r.gfsPill), pay: () => chip(r.pay, r.payPill),
         cnst: () => r.cnHas ? chip(r.cnSt, r.cnPill) : dash(), cnno: () => r.cnHasNo ? C({ isLink: true, t: r.cnNo, go: r.cnOpen }) : dash(),
-        party: () => txt(r.party), cust: () => txt(r.cust, 'mono'), type: () => txt(r.type), bkg: () => txt(r.bkg, 'mono'), bl: () => txt(r.bl, 'mono'), cntr: () => txt(r.cntr, 'mono'), vvd: () => txt(r.vvd), chg: () => txt(r.chg, 'mono'),
+        party: () => txt(r.party), cust: () => txt(r.cust, 'mono'), type: () => txt(r.type), pt: () => txt(r.pt), bkg: () => txt(r.bkg, 'mono'), bl: () => txt(r.bl, 'mono'), cntr: () => txt(r.cntr, 'mono'), vvd: () => txt(r.vvd), chg: () => txt(r.chg, 'mono'),
         camt: () => C({ isStack: true, amts: r.amts, cls: 'mono num' }), amt: () => txt(r.amtMain, 'mono num', 'font-weight:600'), cur: () => txt(r.curMain, 'mono'), roe: () => txt(r.roe, 'mono', r.roeSt), tax: () => txt(r.tax, 'mono'),
         due: () => txt(r.due, '', r.dueSt), gov: () => txt(r.gov, 'mono', r.govSt), files: () => r.noFile ? dash() : C({ isFiles: true, hasPdf: r.hasPdf, hasJson: r.hasJson, pdf: r.pdf, json: r.json, sep: r.hasPdf && r.hasJson }), audit: () => txt(r.audit, 'mono') };
       return Object.assign(r, { cells: shownCols.map((k) => M[k]()) });
@@ -1599,22 +1598,19 @@ class GirsPage extends DCLogic {
         it('View invoice', close(() => ivView(i, toast)), i.files === '—', 'The invoice is created after validation'),
         it('View invoice details', () => self.dlg('details', i)),
         it('View credit note', () => { if (CNM[i.no]) self.setState({ cnOpen: CNM[i.no].no, menu: null }); else self.dlg('cnv', i); }, !hasCn, 'No credit note for this invoice'),
-        it('View SOA', () => self.dlg('soa', i)),
         it('Download PDF / Interface file', close(() => ivDownload(i, toast)), i.files === '—', 'Files are created after validation'),
         it('e-Mail / Post', () => self.dlg('mail', i, { ch: 'email', to: (IV_CUST[i.cust] || {}).mail || '', msg: '' }), !live, 'Available once the invoice is generated', { sep: true }),
         it('Request credit note', () => self.dlg('cn', i, { full: true, amt: {}, sel: {}, reason: '', ref: '', file: '', remark: '' }), !cnOk || hasCn, st === 'Credited' ? 'Already credited' : hasCn ? 'A credit note already exists for this invoice' : 'Only for generated, sent, accepted or paid invoices'),
-        it('Request refund', () => self.dlg('refund', i, { amount: ivFmt(ivMain(i)), reason: '', note: '' }), !paid, 'Only for paid invoices'),
-        it('View payment', () => self.dlg('pay', i), !paid, 'No payment received yet'),
-        it('View receipt', close(() => ivReceipt(i, toast)), !paid, 'No receipt yet'),
-        it('Raise Manual Invoice', () => self.dlg('manual', i, { reason: i.status === 'Draft' && i.manual ? i.manual.reason : '', add: [] }), false, '', { sep: true }),
-        it('View audit trail', () => self.dlg('audit', i)),
+        it('View Payment Details', () => self.dlg('pay', i), !paid, 'No payment received yet'),
+        it('View audit trail', () => self.dlg('audit', i), false, '', { sep: true }),
         it('View distribution', () => self.dlg('dist', i)),
         i.type === 'Proforma' ? it('Proforma lifecycle', () => self.dlg('prf', i)) : null,
         it('Cancel invoice', () => self.dlg('cancel', i, { why: '' }), !cancelOk, st === 'Cancelled' ? 'Already cancelled' : (st === 'Accepted' ? 'E-invoice accepted · raise a credit note instead' : 'Paid or credited invoices are reversed by credit note'), { cls: 'd', sep: true })
       ].filter(Boolean);
     };
+    self.__itemsFor = itemsFor; self.__toastFn = toast;
     const PRIMARY = { 'Draft': 'View invoice details', 'Pending validation': 'View audit trail', 'Generated': 'e-Mail / Post', 'Sent': 'Download PDF / Interface file', 'Accepted': 'Download PDF / Interface file',
-      'Paid': 'View receipt', 'Rejected': 'View audit trail', 'Credited': 'View credit note', 'Cancelled': 'View audit trail' };
+      'Paid': 'View Payment Details', 'Rejected': 'View audit trail', 'Credited': 'View credit note', 'Cancelled': 'View audit trail' };
     const primaryOf = (i) => itemsFor(i).find((m) => m.label === PRIMARY[i.status]) || itemsFor(i)[0];
     let menuItems = [], menuPos = '';
     if (s.menu && byNo[s.menu.no]) {
@@ -1776,7 +1772,7 @@ class GirsPage extends DCLogic {
         hasAppr: cr.src !== 'Auto' && (cr.appr || []).length > 0,
         appr: (cr.appr || []).map((a) => ({ lvl: a[0], who: a[1], st: a[2], pill: AP[a[2]] || 'background:var(--neutral);color:var(--muted)', when: a[3] || '', note: a[4] || '', hasNote: !!a[4] })),
         hasRemark: !!cr.remark, remark: cr.remark || '',
-        href: 'credit-note-list-v2.html?q=' + cr.no,
+        href: 'credit-note-list-v3.html?q=' + cr.no,
         pdfDis: ['Generated', 'Pending approval', 'Draft'].includes(cr.status) ? '' : 'true', pdfTip: cr.status === 'Generated' ? 'Credit note document' : 'Preview · final once generated',
         viewPdf: () => { try { window.GirsDocs.credit(cr, {}); } catch (e) {} }, dlPdf: () => { try { window.GirsDocs.creditPdf(cr); self.setState({ __toast: 'Credit-note-' + cr.no + '.pdf downloaded' }); } catch (e) {} },
         close: () => self.setState({ cnOpen: '' }) };
@@ -1786,7 +1782,7 @@ class GirsPage extends DCLogic {
     const di = d && d.no ? byNo[d.no] : null;
     let cnv = { strip: [], reasons: [], modes: [], lines: [], tots: [] };
     let man = { ctx: [], lines: [], adds: [], tots: [], reasons: [], chgs: [], curs: [], uoms: [] };
-    let dlgTitle = '', dlgSub = '', dlgCls = '', det = { fields: [], lines: [] }, tbl = { cols: [], rows: [] }, okLabel = '', okCls = 'btn-primary', dlgOk = () => {}, dl = {}, prf = { rows: [] }, gen = { kv: [], fields: [], rows: [], cols: [], note: '', noteCls: '', tblTitle: '', empty: false, emptyText: '' };
+    let dlgTitle = '', dlgSub = '', dlgCls = '', det = { fields: [], lines: [], iv: { meta: [], rcv: [], sup: [], ship: [], cols: [], rows: [], inT: [], tots: [], banks: [], b0: [], cntrs: [], tc: [] } }, tbl = { cols: [], rows: [] }, okLabel = '', okCls = 'btn-primary', dlgOk = () => {}, dl = {}, prf = { rows: [] }, gen = { kv: [], fields: [], rows: [], cols: [], note: '', noteCls: '', tblTitle: '', empty: false, emptyText: '' };
     const tableOf = (cols, rows) => ({ cols, rows: rows.map((r) => ({ cells: r.map((v, n) => ({ v, cls: n === 0 ? 'mono' : '' })) })) });
     const dlFor = (name, cols, rows) => {
       const esc = (v) => '"' + String(v).replace(/"/g, '""') + '"';
@@ -1828,13 +1824,17 @@ class GirsPage extends DCLogic {
           ['Shipment', [['Booking no.', di.bkg, 'mono'], ['B/L no.', di.bl, 'mono'], ['Container no.', di.cntr, 'mono'], ['Vessel / voyage', di.vvd]]]
         ].map(([t, fs]) => ({ t, fs: fs.map(([k, v, c]) => ({ k, v: v || '—', c: (c || '') + (!v || v === '—' ? ' mu' : '') })) }));
         det.openDoc = () => ivView(di);
+        // Review 04-Dec: same invoice view as the Voyage Invoicing pop-up (content as in the invoice PDF)
+        det.iv = (window.GirsDocs && GirsDocs.view) ? GirsDocs.view(ivDocData(di)) : { meta: [], rcv: [], sup: [], ship: [], cols: [], rows: [], inT: [], tots: [], banks: [], b0: [], cntrs: [], tc: [] };
         const cn = CNM[di.no];
         det.hasCn = !!cn; det.noCn = !cn; det.cnNo = cn ? cn.no : ''; det.cnSt = cn ? (IV_CN_LBL[cn.st] || cn.st) : ''; det.cnPill = cn ? (IV_CN_PILL[cn.st] || IV_CN_PILL.Draft) : '';
         det.cnOpen = () => self.setState({ dlg: null, cnOpen: cn ? cn.no : '' });
         const hist = this.audit(di) || [];
-        det.hist = hist.slice(-4).reverse().map((r) => ({ when: r[0], ev: r[1], by: r[2] }));
+        det.hist = hist.slice(-4).reverse().map((r) => ({ when: r[0], ev: r[1], by: r[2] })); det.histC = String(det.hist.length); det.histLast = det.hist.length ? 'Latest: ' + det.hist[0].ev + ' · ' + det.hist[0].when : '';
         det.hasHist = det.hist.length > 0; det.histMore = hist.length > 4;
         det.openAudit = () => self.dlg('audit', di);
+        // Review 04-Dec: History starts collapsed
+        det.histOpen = !!s.histOpen; det.histA = s.histOpen ? 'true' : 'false'; det.histRot = s.histOpen ? '180deg' : '0deg'; det.toggleHist = () => self.setState({ histOpen: !s.histOpen });
         const pr = primaryOf(di);
         det.showPrim = pr.label !== 'View invoice details' && !pr.dis; det.prim = pr.label;
         det.showPrim2 = det.showPrim && pr.label !== 'e-Mail / Post';
@@ -1912,18 +1912,37 @@ class GirsPage extends DCLogic {
         } else if (d.kind === 'manual') {
           // Review 03-Dec (SRS Invoice CTA: Raise Manual Invoice): raise a manual invoice for the charge lines received from LMS
           const isDraft = di.status === 'Draft' && !!di.manual; // review 03-Dec: a saved draft re-opens as a draft
-          dlgTitle = 'Raise Manual Invoice'; dlgSub = isDraft ? di.no + ' · ' + di.party + ' · raised from ' + di.manual.from : 'From ' + di.no + ' · ' + di.party + ' · charge lines as received from LMS'; dlgCls = 'full';
+          dlgTitle = 'Create Manual Invoice'; dlgSub = isDraft ? di.no + ' · ' + di.party + ' · raised from ' + di.manual.from : 'From ' + di.no + ' · ' + di.party + ' · charge lines as received from LMS'; dlgCls = 'full';
           man.isDraft = isDraft; man.draftNote = isDraft ? 'Draft saved on ' + di.manual.saved + ' by ' + di.manual.by + '. Review the charges, then generate the invoice.' : '';
           const pre = di.no.slice(0, 3), CC = { SIN: ['Singapore', 'Singapore · SIN'], NSA: ['India', 'India · NSA'], PKG: ['Malaysia', 'Malaysia · PKG'], LCH: ['Thailand', 'Thailand · LCH'] }[pre] || ['—', '—'];
           const TYP = { Freight: 'Freight', 'DET / DEM': 'D&D', MISC: 'Misc.', Proforma: 'Freight' }[di.type] || di.type;
           const UOM = (c) => c === 'DOC' ? 'BL' : 'CNTR', f2 = (n) => ivFmt(Math.round((+n || 0) * 100) / 100), num = (v) => parseFloat(String(v == null ? '' : v).replace(/,/g, ''));
-          man.ctx = [['Country', CC[0]], ['Entity', s.__ent || 'PIL'], ['AR Office', CC[1]], ['Invoice Type', TYP], ['Booking No.', di.bkg], ['B/L No.', di.bl], ['VVD No.', di.vvd]].map(([k, v]) => ({ k, v, st: ['Booking No.', 'B/L No.', 'VVD No.'].includes(k) ? 'font-family: monospace' : '' }));
+          // review 08-Dec: the attributes are editable; GIRS fetches the charge lines for the B/L from LMS
+          const ARO = { Singapore: ['Singapore · SIN'], India: ['India · NSA'], Malaysia: ['Malaysia · PKG'], Thailand: ['Thailand · LCH'] };
+          const mh = Object.assign({ cty: CC[0], ent: s.__ent || 'PIL', ar: CC[1], typ: TYP, bkg: di.bkg, bl: di.bl, vvd: di.vvd }, f.mh || {});
+          const sv = (f.src && byNo[f.src]) || di, setMh = (o) => self.setF({ mh: Object.assign({}, mh, o), blErr: '' });
+          const blStale = mh.bl.trim() !== sv.bl;
+          man.sels = [['Country', 'cty', Object.keys(ARO)], ['Entity', 'ent', ['PIL']], ['AR Office', 'ar', ARO[mh.cty] || [mh.ar]], ['Invoice Type', 'typ', ['Freight', 'D&D', 'Misc.']]]
+            .map(([k, key, opts]) => ({ k, v: mh[key], opts, on: (e) => setMh(key === 'cty' ? { cty: e.target.value, ar: (ARO[e.target.value] || [''])[0] } : { [key]: e.target.value }) }));
+          man.bkg = mh.bkg; man.bl = mh.bl; man.vvd = mh.vvd;
+          man.onBkg = (e) => setMh({ bkg: e.target.value }); man.onVvd = (e) => setMh({ vvd: e.target.value }); man.onBl = (e) => setMh({ bl: e.target.value });
+          const fetchL = () => { const v = mh.bl.trim().toUpperCase(); if (!v) return self.setF({ blErr: 'Enter the B/L number' });
+            const hit = INV.find((x) => x.bl === v && x.status !== 'Draft') || INV.find((x) => x.bkg === v && x.status !== 'Draft');
+            if (!hit) return self.setF({ blErr: 'No charge lines found in LMS for ' + v });
+            const C2 = { SIN: 'Singapore', NSA: 'India', PKG: 'Malaysia', LCH: 'Thailand' }[hit.no.slice(0, 3)] || mh.cty;
+            self.setF({ src: hit.no, add: [], blErr: '', mh: Object.assign({}, mh, { bl: hit.bl, bkg: hit.bkg, vvd: hit.vvd, cty: C2, ar: (ARO[C2] || [mh.ar])[0], typ: ({ Freight: 'Freight', 'DET / DEM': 'D&D', MISC: 'Misc.', Proforma: 'Freight' })[hit.type] || mh.typ }), __fetched: hit.no }); };
+          man.fetch = fetchL; man.blKey = (e) => { if (e.key === 'Enter') { e.preventDefault(); fetchL(); } };
+          man.blErr = !!f.blErr || (!!f.blTry && blStale); man.blErrT = f.blErr || 'Fetch the charge lines for this B/L from LMS before you continue';
+          man.blBad = man.blErr ? 'true' : 'false'; man.blCls = man.blErr ? 'bad' : '';
+          man.blOk = !man.blErr && !blStale; man.blOkT = sv.lines.length + ' charge line' + (sv.lines.length === 1 ? '' : 's') + ' fetched from LMS for ' + sv.bl;
+          man.chgSub = 'Charge lines as received from LMS for ' + sv.bl;
+          if (!isDraft) dlgSub = 'From ' + sv.no + ' · ' + sv.party + ' · charge lines as received from LMS';
           const by = {}, tot = (cur, ex, tx) => { const b = by[cur] || (by[cur] = { ex: 0, tx: 0 }); b.ex += ex; b.tx += tx; };
-          const mr = (() => { try { return window.GirsDocs.model(ivDocData(di)).v2.rows || []; } catch (e) { return []; } })();
-          man.lines = di.lines.map((l, n) => { const rate = ivRate(l[4]), ex = l[1], tx = Math.round(ex * rate) / 100, r0 = mr[n] || {}; tot(l[2], ex, tx);
-            const aq = isDraft && n >= (di.manual.lms || di.lines.length) ? (di.manual.aq || [])[n - (di.manual.lms || di.lines.length)] : null;
-            return { added: isDraft && n >= (di.manual.lms || di.lines.length), name: IV_CHG[l[0]] || l[0], code: l[0], qty: aq ? String(aq[0]) : (r0.qty || '1'), uom: aq ? aq[1] : (r0.uom || UOM(l[0])), unit: aq ? f2(ex / (aq[0] || 1)) : (r0.unit || f2(ex)), cur: l[2], ex: f2(ex), rate: rate + '%', tx: f2(tx), inc: f2(ex + tx) }; });
-          const adds = f.add || [], taxCode = di.lines[0][4], rate0 = ivRate(taxCode), setAdd = (n, o) => self.setF({ add: adds.map((a, k) => k === n ? Object.assign({}, a, o) : a), addErr: false });
+          const mr = (() => { try { return window.GirsDocs.model(ivDocData(sv)).v2.rows || []; } catch (e) { return []; } })();
+          man.lines = sv.lines.map((l, n) => { const rate = ivRate(l[4]), ex = l[1], tx = Math.round(ex * rate) / 100, r0 = mr[n] || {}; tot(l[2], ex, tx);
+            const aq = isDraft && n >= (di.manual.lms || sv.lines.length) ? (di.manual.aq || [])[n - (di.manual.lms || sv.lines.length)] : null;
+            return { added: isDraft && n >= (di.manual.lms || sv.lines.length), name: IV_CHG[l[0]] || l[0], code: l[0], qty: aq ? String(aq[0]) : (r0.qty || '1'), uom: aq ? aq[1] : (r0.uom || UOM(l[0])), unit: aq ? f2(ex / (aq[0] || 1)) : (r0.unit || f2(ex)), cur: l[2], ex: f2(ex), rate: rate + '%', tx: f2(tx), inc: f2(ex + tx) }; });
+          const adds = f.add || [], taxCode = sv.lines[0][4], rate0 = ivRate(taxCode), setAdd = (n, o) => self.setF({ add: adds.map((a, k) => k === n ? Object.assign({}, a, o) : a), addErr: false });
           man.adds = adds.map((a, n) => { const q = num(a.qty), u = num(a.unit), ok = q > 0 && u > 0, ex = ok ? q * u : 0, tx = Math.round(ex * rate0) / 100; if (ok) tot(a.cur, ex, tx);
             const bad = !!f.addErr && (!a.chg || !(q > 0) || !(u > 0));
             return { n: String(n + 1), chg: a.chg, qty: a.qty, uom: a.uom, unit: a.unit, cur: a.cur, ex: ok ? f2(ex) : '—', rate: rate0 + '%', tx: ok ? f2(tx) : '—', inc: ok ? f2(ex + tx) : '—', bad, badT: 'Choose a charge and enter a quantity and unit price',
@@ -1931,29 +1950,30 @@ class GirsPage extends DCLogic {
               remove: () => self.setF({ add: adds.filter((x, k) => k !== n), addErr: false }) }; });
           man.tots = Object.keys(by).map((c) => ({ cur: c, ex: f2(by[c].ex), tx: f2(by[c].tx), inc: f2(by[c].ex + by[c].tx) }));
           man.chgs = Object.keys(IV_CHG).map((k) => ({ v: k, label: k + ' · ' + IV_CHG[k] }));
-          man.curs = uniq(di.lines.map((l) => l[2]).concat(['USD']));
+          man.curs = uniq(sv.lines.map((l) => l[2]).concat(['USD']));
           man.uoms = ['D5', 'BL', 'Day'];
           man.reasons = ['Ancillary (MISC) charges', 'Single invoice outside the batch', 'Cancelled booking with applicable charges', 'Replacement after approved Credit Note Request'];
           man.reason = f.reason || ''; man.reasonErr = !!f.reasonErr; man.reasonCls = f.reasonErr ? 'bad' : '';
           man.onReason = (e) => self.setF({ reason: e.target.value, reasonErr: false });
-          man.addCharge = () => self.setF({ add: adds.concat([{ chg: '', qty: '1', uom: 'D5', unit: '', cur: di.lines[0][2] }]), addErr: false });
-          const draftObj = (no) => ({ manual: { from: isDraft ? di.manual.from : di.no, reason: f.reason, saved: ivStamp(), by: 'Daniel Tan', lms: isDraft ? (di.manual.lms || di.lines.length) : di.lines.length, aq: (isDraft ? (di.manual.aq || []) : []).concat(adds.map((a) => [num(a.qty), a.uom])) }, no, type: di.type, bkg: di.bkg, bl: di.bl, cntr: di.cntr, vvd: di.vvd, party: di.party, cust: di.cust, status: 'Draft', due: '—', gov: '—', files: '—', date: ivToday(), port: di.port,
-            lines: di.lines.map((l) => l.slice()).concat(adds.map((a, k) => [a.chg, Math.round(num(a.qty) * num(a.unit) * 100) / 100, a.cur, a.cur === 'USD' ? di.lines[0][3] : '—', taxCode, 'AUD-26-' + String(107000 + k)])) });
-          const check = () => { const err = { reasonErr: !f.reason, addErr: adds.some((a) => !a.chg || !(num(a.qty) > 0) || !(num(a.unit) > 0)) }; if (err.reasonErr || err.addErr) { self.setF(err); return false; } return true; };
-          man.preview = () => { if (!check()) return; try { const dd = ivDocData(draftObj('[Draft] ' + di.bl)), base = di.lines.length; dd.lines = dd.lines.map((l, k) => { if (k < base) { const r0 = mr[k] || {}, aq = isDraft && k >= (di.manual.lms || base) ? (di.manual.aq || [])[k - (di.manual.lms || base)] : null; return Object.assign({}, l, aq ? { qty: aq[0], uom: aq[1] } : { qty: +r0.qty || 0, uom: r0.uom }); } const a = adds[k - base]; return Object.assign({}, l, { qty: num(a.qty), uom: a.uom }); }); window.GirsDocs.invoice(dd, {}); } catch (e) {} };
+          man.addCharge = () => self.setF({ add: adds.concat([{ chg: '', qty: '1', uom: 'D5', unit: '', cur: sv.lines[0][2] }]), addErr: false });
+          const mtype = ({ Freight: 'Freight', 'D&D': 'DET / DEM', 'Misc.': 'MISC' })[mh.typ] || di.type;
+          const draftObj = (no) => ({ manual: { from: isDraft ? di.manual.from : sv.no, reason: f.reason, saved: ivStamp(), by: 'Daniel Tan', lms: isDraft ? (di.manual.lms || sv.lines.length) : sv.lines.length, aq: (isDraft ? (di.manual.aq || []) : []).concat(adds.map((a) => [num(a.qty), a.uom])) }, no, type: mtype, bkg: mh.bkg.trim() || sv.bkg, bl: sv.bl, cntr: sv.cntr, vvd: mh.vvd.trim() || sv.vvd, party: sv.party, cust: sv.cust, status: 'Draft', due: '—', gov: '—', files: '—', date: ivToday(), port: sv.port,
+            lines: sv.lines.map((l) => l.slice()).concat(adds.map((a, k) => [a.chg, Math.round(num(a.qty) * num(a.unit) * 100) / 100, a.cur, a.cur === 'USD' ? sv.lines[0][3] : '—', taxCode, 'AUD-26-' + String(107000 + k)])) });
+          const check = () => { if (blStale) { self.setF({ blTry: true }); return false; } const err = { reasonErr: !f.reason, addErr: adds.some((a) => !a.chg || !(num(a.qty) > 0) || !(num(a.unit) > 0)) }; if (err.reasonErr || err.addErr) { self.setF(err); return false; } return true; };
+          man.preview = () => { if (!check()) return; try { const dd = ivDocData(draftObj('[Draft] ' + sv.bl)), base = sv.lines.length; dd.lines = dd.lines.map((l, k) => { if (k < base) { const r0 = mr[k] || {}, aq = isDraft && k >= (di.manual.lms || base) ? (di.manual.aq || [])[k - (di.manual.lms || base)] : null; return Object.assign({}, l, aq ? { qty: aq[0], uom: aq[1] } : { qty: +r0.qty || 0, uom: r0.uom }); } const a = adds[k - base]; return Object.assign({}, l, { qty: num(a.qty), uom: a.uom }); }); window.GirsDocs.invoice(dd, {}); } catch (e) {} };
           const upd = (status) => { self.put((x) => { x.gen = x.gen || []; const k = x.gen.findIndex((g) => g.no === di.no); const o = Object.assign(draftObj(di.no), status === 'Generated' ? { status, due: ivPlus(14), files: 'PDF · JSON' } : {}); if (k >= 0) x.gen[k] = o; else x.gen.unshift(o);
               self.ev(x, di.no, status === 'Generated' ? 'Manual invoice generated from draft · ' + f.reason : 'Draft updated' + (adds.length ? ' · ' + adds.length + ' charge' + (adds.length > 1 ? 's' : '') + ' added' : '') + ' · ' + f.reason); },
-              () => ({ dlg: null, __toast: status === 'Generated' ? di.no + ' generated · manual invoice for ' + di.bl : 'Draft ' + di.no + ' updated' })); };
+              () => ({ dlg: null, __toast: status === 'Generated' ? di.no + ' generated · manual invoice for ' + sv.bl : 'Draft ' + di.no + ' updated' })); };
           man.save = () => { if (!check()) return; if (isDraft) return upd('Draft'); let newNo = '';
-            self.put((x) => { x.gen = x.gen || []; const code = di.type === 'DET / DEM' ? 'OD' : (di.type === 'MISC' ? 'MI' : 'OF');
+            self.put((x) => { x.gen = x.gen || []; const code = mtype === 'DET / DEM' ? 'OD' : (mtype === 'MISC' ? 'MI' : 'OF');
               newNo = pre + code + String(2609500 + (x.gen.length + 1) * 7).slice(-7); x.gen.unshift(draftObj(newNo));
               self.ev(x, newNo, 'Manual invoice raised as draft from ' + di.no + ' (charge lines from LMS' + (adds.length ? ' + ' + adds.length + ' added charge' + (adds.length > 1 ? 's' : '') : '') + ') · ' + f.reason); },
               () => ({ dlg: null, __toast: newNo + ' saved as a draft manual invoice' })); };
           man.generate = () => { if (!check()) return; if (isDraft) return upd('Generated'); let newNo = '';
-            self.put((x) => { x.gen = x.gen || []; const code = di.type === 'DET / DEM' ? 'OD' : (di.type === 'MISC' ? 'MI' : 'OF');
+            self.put((x) => { x.gen = x.gen || []; const code = mtype === 'DET / DEM' ? 'OD' : (mtype === 'MISC' ? 'MI' : 'OF');
               newNo = pre + code + String(2609500 + (x.gen.length + 1) * 7).slice(-7); x.gen.unshift(Object.assign(draftObj(newNo), { status: 'Generated', due: ivPlus(14), files: 'PDF · JSON' }));
               self.ev(x, newNo, 'Manual invoice generated from ' + di.no + ' (charge lines from LMS' + (adds.length ? ' + ' + adds.length + ' added charge' + (adds.length > 1 ? 's' : '') : '') + ') · ' + f.reason); },
-              () => ({ dlg: null, __toast: newNo + ' generated · manual invoice for ' + di.bl })); };
+              () => ({ dlg: null, __toast: newNo + ' generated · manual invoice for ' + sv.bl })); };
           man.close = () => self.setState({ dlg: null });
         }
         gen.hasKv = gen.kv.length > 0; gen.hasForm = gen.fields.length > 0; gen.hasTbl = gen.rows.length > 0; gen.hasNote = !!gen.note;
@@ -1978,7 +1998,7 @@ class GirsPage extends DCLogic {
         const prevL = di.lines.map((l, n) => prevC.reduce((t, c) => t + (c.lines ? (c.lines.find((x) => x.i === n) || { a: 0 }).a : (c.ctype === 'Full' || n === 0 ? Math.min(c.ctype === 'Full' ? l[1] : c.amount, l[1]) : 0)), 0));
         const rem = (n) => Math.max(0, Math.round((di.lines[n][1] - prevL[n]) * 100) / 100);
         const full = f.full !== false, sel = f.sel || {}, amt = f.amt || {};
-        okLabel = full ? 'Create credit note' : 'Submit for approval';
+        okLabel = 'Submit for approval';
         const num = (v) => parseFloat(String(v == null ? '' : v).replace(/,/g, ''));
         const credit = (n) => full ? rem(n) : (sel[n] ? (amt[n] == null ? rem(n) : num(amt[n])) : 0);
         const R = { 'FCA approval': ['none', 'Freight Correction Advice approved for this invoice.'], 'DAR waiver': ['none', 'Waiver approved through a Dispute & Approval Request.'],
@@ -1996,17 +2016,17 @@ class GirsPage extends DCLogic {
         const totS = (k) => Object.keys(invTot).map((c) => c + ' ' + ivFmt(k === 'i' ? invTot[c].i : k === 'p' ? invTot[c].p : invTot[c].i - invTot[c].p)).join(' + ');
         const anyPrev = prevL.some((x) => x > 0);
         const crTot = tots.map((t) => t.cur + ' ' + t.tot).join(' + ') || '—';
-        cnv = { strip: [['Invoice date', di.date, ''], ['Invoice status', di.status, ''], ['B/L', di.bl || '—', ''], ['Invoice total (incl. tax)', Object.keys(invTot).map((c) => c + ' ' + ivFmt(invTot[c].g)).join(' + '), 'hi']].map(([l, v, cls]) => ({ l, v, cls })),
+        cnv = { strip: [['Invoice date', di.date, ''], ['B/L', di.bl || '—', ''], ['Invoice total (incl. tax)', Object.keys(invTot).map((c) => c + ' ' + ivFmt(invTot[c].g)).join(' + '), 'hi']].map(([l, v, cls]) => ({ l, v, cls })),
           reasons: Object.keys(R).map((k) => ({ t: k, on: f.reason === k ? 'true' : 'false', pick: () => self.setF({ reason: k, reasonErr: false, refErr: false, fileErr: false }) })),
           reasonErr: !!f.reasonErr, hasReason: !!RC, reasonHelp: RC ? RC[1] : '', needRef, refL: RC ? RC[2] : '', refPh: RC ? RC[3] : '', ref: f.ref || '', onRef: (e) => self.setF({ ref: e.target.value, refErr: false }), refErr: !!f.refErr,
           needFile, file: f.file || '', hasFile: !!f.file, noFile: !f.file, onFile: (e) => { const x = e.target.files && e.target.files[0]; if (x) self.setF({ file: x.name, fileErr: false }); }, rmFile: () => self.setF({ file: '' }), fileErr: !!f.fileErr,
           repl: f.reason === 'FCA approval',
-          modes: [['full', 'Full invoice', 'Credit everything still open · no approval needed'], ['part', 'Selected lines', 'Choose lines and amounts · needs approval']].map(([k, t, d0]) => ({ t, d: d0, on: (k === 'full') === full ? 'true' : 'false', pick: () => self.setF({ full: k === 'full', sel: k === 'full' ? {} : sel, linesErr: false }) })),
-          isPart: !full, isFull: full, fullCls: full ? 'cf-full' : '', apprT: full ? 'generated and posted to GFS when you create it' : 'approved by Agency Finance (L1), then Finance Approver (L2)',
+          modes: [['full', 'Full invoice', 'Credit everything still open · needs approval'], ['part', 'Selected lines', 'Choose lines and amounts · needs approval']].map(([k, t, d0]) => ({ t, d: d0, on: (k === 'full') === full ? 'true' : 'false', pick: () => self.setF({ full: k === 'full', sel: k === 'full' ? {} : sel, linesErr: false }) })),
+          isPart: !full, isFull: full, fullCls: full ? 'cf-full' : '', apprT: 'sent to Credit Note Requests; the credit note is generated and posted to GFS when it is approved',
           reason: f.reason || '', setReason: (e) => self.setF({ reason: e.target.value, reasonErr: false, refErr: false, fileErr: false }),
-          modeHint: full ? 'Every line is credited in full' : 'Tick the lines and enter the amounts', apprChip: full ? 'Full credit · no approval needed' : 'Partial credit · needs L1 → L2 approval', apprCls: full ? 'ok' : 'warn',
-          ftots: Object.keys(invTot).map((c) => { const t = tots.find((x) => x.cur === c); return { cur: c, inv: ivFmt(invTot[c].i), cr: t ? t.c : '—', tax: t ? t.t : '—', tot: t ? c + ' ' + t.tot : '—' }; }), crTot, afterL: full ? 'On create' : 'After approval',
-          replT: (full ? 'When the credit note is created' : 'After approval') + ' the original invoice is cancelled and a replacement invoice is generated with the corrected charges (rule BR-CRN-003).', lines, tots, hasTots: tots.length > 0, noTots: !tots.length, linesErr: !!f.linesErr, linesErrT: f.linesErrT || '',
+          modeHint: full ? 'Every line is credited in full' : 'Tick the lines and enter the amounts', apprChip: 'Needs approval in Credit Note Requests', apprCls: 'warn',
+          ftots: Object.keys(invTot).map((c) => { const t = tots.find((x) => x.cur === c); return { cur: c, inv: ivFmt(invTot[c].i), cr: t ? t.c : '—', tax: t ? t.t : '—', tot: t ? c + ' ' + t.tot : '—' }; }), crTot, afterL: 'After approval',
+          replT: 'After approval the original invoice is cancelled and a replacement invoice is generated with the corrected charges (rule BR-CRN-003).', lines, tots, hasTots: tots.length > 0, noTots: !tots.length, linesErr: !!f.linesErr, linesErrT: f.linesErrT || '',
           remark: f.remark || '', onRemark: (e) => self.setF({ remark: e.target.value.slice(0, 500) }), remN: String((f.remark || '').length) + ' / 500',
           docDate: ivToday() };
         dlgOk = () => {
@@ -2015,14 +2035,20 @@ class GirsPage extends DCLogic {
           if (!picked.length) { err.linesErr = true; err.linesErrT = full ? 'Nothing left to credit on this invoice' : 'Select at least one line and enter an amount'; }
           if (!full && di.lines.some((l, n) => sel[n] && (!(credit(n) > 0) || credit(n) > rem(n) + 0.001))) { err.linesErr = true; err.linesErrT = 'Fix the highlighted amounts. A line can\'t be credited above what is still open.'; }
           if (err.reasonErr || err.refErr || err.fileErr || err.linesErr) { self.setF(err); return; }
-          const cnNo = di.no.slice(0, 5) + '260' + String(1000 + Math.floor(Math.random() * 8999)) + 'CR';
-          const main = di.lines[0][2], camt = picked.filter((x) => di.lines[x.i][2] === main).reduce((t, x) => t + x.a, 0), ttax = picked.filter((x) => di.lines[x.i][2] === main).reduce((t, x) => t + x.a * (TR[di.lines[x.i][4]] || 0) / 100, 0);
-          const allOpen = di.lines.every((l, n) => Math.abs(credit(n) - rem(n)) < 0.005);
-          const cn = { no: cnNo, orig: di.no, ctype: full ? 'Full' : 'Partial', ref: (f.ref || '').trim() || '—', reason: f.reason, amount: camt, cur: main,
-            taxrev: di.lines[0][4] + ' · ' + main + ' ' + ivFmt(ttax), appr: full ? 'Approved' : 'Pending approval', repl: f.reason === 'FCA approval' ? (full ? 'Generated' : 'After approval') : '—', gov: '—', audit: 'AUD-26-' + String(105000 + Math.floor(Math.random() * 900)),
-            lines: picked.map((x) => { const l = di.lines[x.i]; return [l[0], IV_CHG[l[0]] || l[0], x.a, l[4], TR[l[4]] || 0, l[2], l[1]]; }), party: di.party, src: 'Manual', remark: (f.remark || '').trim(), date: ivToday(), by: 'Daniel Tan' };
-          self.put((x) => { x.cn = (x.cn || []).concat([cn]); self.ev(x, di.no, 'Credit note ' + cnNo + ' requested · ' + f.reason + ((f.remark || '').trim() ? ' · ' + f.remark.trim() : '')); }, { dlg: null, __toast: full ? cnNo + ' created and posted to GFS · see Credit Note List' : cnNo + ' submitted for approval · see Credit Note List' });
-          try { const all = JSON.parse(localStorage.getItem('girs.cn.p2') || '[]'); all.unshift(cn); localStorage.setItem('girs.cn.p2', JSON.stringify(all)); } catch (e) {}
+          // review 08-Dec: every credit note raised by a user needs approval, full or partial; one request per currency goes to Credit Note Requests
+          let rq = []; try { rq = JSON.parse(localStorage.getItem('girs.rr.new') || '[]'); if (!Array.isArray(rq)) rq = []; } catch (e) { rq = []; }
+          const p3 = di.no.slice(0, 3), t0 = new Date(), stamp = t0.getDate() + ' ' + ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][t0.getMonth()] + ' ' + t0.getFullYear() + ' ' + String(t0.getHours()).padStart(2, '0') + ':' + String(t0.getMinutes()).padStart(2, '0');
+          const curs = uniq(picked.map((x) => di.lines[x.i][2])), nos = [];
+          curs.forEach((cu) => {
+            const rrNo = 'RR-' + p3 + '-26-' + String(13 + rq.filter((r) => r.no.indexOf('RR-' + p3) === 0).length).padStart(4, '0');
+            const rlines = di.lines.map((l, n) => { if (l[2] !== cu) return null; const qty = l[6] || 1, a = credit(n), pct = l[1] ? Math.round(a / l[1] * 1e8) / 1e6 : 0;
+              return [l[0], IV_CHG[l[0]] || l[0], qty, l[7] || '—', Math.round(l[1] / qty * 100) / 100, TR[l[4]] || 0, pct, null, '', '', pct ? f.reason : '']; }).filter(Boolean);
+            rq.unshift({ no: rrNo, inv: di.no, invDate: di.date, party: di.party, cur: cu, pol: di.port || '—', pod: '—', bl: di.bl || '—', wt: '—', rate: '—', mode: 'Manual', amode: 'Manual', by: 'Daniel Tan', on: stamp,
+              status: 'Requested', ctype: full ? 'Full invoice' : 'Selected lines', rrem: (f.reason + ((f.remark || '').trim() ? ' · ' + f.remark.trim() : '')), doc: f.file || '', lines: rlines });
+            nos.push(rrNo); });
+          try { localStorage.setItem('girs.rr.new', JSON.stringify(rq)); } catch (e) {}
+          const nt = nos.join(', ');
+          self.put((x) => self.ev(x, di.no, 'Credit note request ' + nt + ' submitted for approval (' + (full ? 'full invoice' : 'selected lines') + ') · ' + f.reason + ((f.remark || '').trim() ? ' · ' + f.remark.trim() : '')), { dlg: null, __toast: nt + ' submitted for approval · see Credit Note Requests' });
         };
       } else if (d.kind === 'cancel' && di) {
         dlgTitle = 'Cancel invoice ' + di.no + '?'; dlgSub = di.party; okLabel = 'Cancel invoice'; okCls = 'dbtn-danger';
@@ -2180,6 +2206,7 @@ class Component extends GirsPage {
       setDark: () => { save('girs.th', 'dark'); this.setState({ __th: 'dark' }); },
       hub: s.__hub, setHub: (e) => { save('girs.hub', e.target.value); this.setState({ __hub: e.target.value }); },
       ent: s.__ent, setEnt: (e) => { save('girs.ent', e.target.value); this.setState({ __ent: e.target.value }); },
+      ctx: (typeof GIRS_CTX === 'function' ? GIRS_CTX(this, s) : { dds: [], nt: { open: false, aria: 'false', toggle: () => {}, close: () => {} } }),
       q: s.__q, setQ: (e) => this.setState({ __q: e.target.value }), goFind: () => save('girs.find', (s.__q || '').trim()), hasQ: !!s.__q, clearQ: () => this.setState({ __q: '' }),
       pending: 10, health: (typeof GIRS_HEALTH === 'function' ? GIRS_HEALTH(this, s) : { items: [], cls: 'btn btn-icon', n: '', hasN: false, open: false, aria: 'false', label: 'System health', sum: '', toggle: () => {}, close: () => {} }), l: L, ph: s.__narrow ? 'Search anything…' : 'Search anything: invoice, B/L, customer, container, screen…  (Ctrl K)',
       um: s.__um, umAria: s.__um ? 'true' : 'false', toggleUm: () => this.setState({ __um: !s.__um, __lgo: false, __lgq: '' }), closeUm: () => this.setState({ __um: false, __lgo: false, __lgq: '' }),
@@ -2208,6 +2235,7 @@ class Component extends GirsPage {
 <script src="runtime.js"></script>
 <script src="girs-search.js"></script>
 <script src="girs-ui.js"></script>
+<script src="girs-inv.js"></script>
 <script src="girs-i18n.js"></script>
 </body>
 </html>

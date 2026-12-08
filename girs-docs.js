@@ -508,8 +508,12 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
     var vm = String(inv.vvd || '').match(/Vessel (\d+) \/ (\w+)/), sail = minusDays(inv.date, 4 + h % 6);
     var vvd = vm ? (VESSEL[vm[1]] || 'KOTA LAYANG') + ' / ' + vm[2] : ph(inv.vvd, '—');
     var here = PORT[inv.port] || inv.port || '—', other = (OTHER_PORT[inv.port] || ['SHANGHAI'])[h % 4] || 'SHANGHAI';
-    var pc = function (n) { return n + ' (' + (PORT_CODE[n] || '—') + ')'; };
+    var pcx = {}, pc = function (n) { return n + ' (' + (pcx[n] || PORT_CODE[n] || '—') + ')'; };
     var pol = dir === 'I' ? other : here, pod = dir === 'I' ? here : other;
+    // a load / discharge port given on the document (e.g. from Voyage Invoicing) is used as is
+    var PN = { NZAKL: 'AUCKLAND', CNSHA: 'SHANGHAI', CNNGB: 'NINGBO', SAJED: 'JEDDAH', AEJEA: 'JEBEL ALI', IDJKT: 'JAKARTA', VNSGN: 'HO CHI MINH CITY', KRPUS: 'BUSAN', JPTYO: 'TOKYO', AUSYD: 'SYDNEY', HKHKG: 'HONG KONG', LKCMB: 'COLOMBO', BDCGP: 'CHATTOGRAM', KEMBA: 'MOMBASA', MXZLO: 'MANZANILLO' };
+    if (inv.pol) { pol = PORT[inv.pol] || PN[inv.pol] || inv.pol; pcx[pol] = inv.pol; }
+    if (inv.pod) { pod = PORT[inv.pod] || PN[inv.pod] || inv.pod; pcx[pod] = inv.pod; }
     var other2 = PARTY[h % PARTY.length], custName = ph(cust.name, '—');
     var pref = String(inv.cntr || 'PILU1000000').slice(0, 4), base = parseInt(String(inv.cntr || '').slice(4, 10), 10) || 100000 + h % 800000;
     var given = String(inv.cntr && inv.cntr !== '—' ? inv.cntr : '').split(/[,;\s]+/).filter(Boolean); maxQ = Math.max(maxQ, given.length);
@@ -618,7 +622,7 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
   function invoiceHtmlV2(m, land) {
     var x = m.v2, E = esc, cls = 'gv' + (land ? ' l' : '');
     var lh = function (qr) { return '<img class="gv-wm" src="data:image/jpeg;base64,' + LOGO + '" alt="" aria-hidden="true"><div class="gv-lh"><img src="data:image/jpeg;base64,' + LOGO + '" alt="PIL"><div class="gv-co"><b>' + E(x.hq[0]) + '</b><div>' + E(x.hq[1]) + '</div><div>' + E(x.hq[2]) + '</div></div>' + (qr && x.qr ? '<div class="gv-qr">' + qrSvg(x.qr, 64) + '</div>' : '<div></div>') + '</div>'; };
-    var ft = function (n) { return '<div class="gv-ft"><div class="f1"><span>' + E(x.disclaimer) + '</span><span>Page ' + n + ' of 2</span></div><div class="f2">' + E(x.foot[0]) + '</div><div class="f3"><span>' + E(x.foot[1]) + '</span><span class="mono">' + E(x.foot[2] || '') + '</span></div></div>'; };
+    var ft = function (n, of) { return '<div class="gv-ft"><div class="f1"><span>' + E(x.disclaimer) + '</span><span>Page ' + n + ' of ' + (of || 2) + '</span></div><div class="f2">' + E(x.foot[0]) + '</div><div class="f3"><span>' + E(x.foot[1]) + '</span><span class="mono">' + E(x.foot[2] || '') + '</span></div></div>'; };
     var cell = function (r) { return '<div><span class="lb">' + E(r[0]) + '</span><span class="v">' + E(r[1]) + '</span></div>'; };
     var party = function (p) { return '<div><span class="h">' + E(p.title) + '</span>' + (p.name ? '<div class="gv-pn">' + E(p.name) + '</div>' : '') + '<div class="gv-kv">' + p.rows.map(function (r) { return '<span>' + E(r[0]) + '</span><span>' + E(r[1]) + '</span>'; }).join('') + '</div></div>'; };
     var kv = function (rows) { return rows.map(function (r) { return '<span>' + E(r[0]) + '</span><span class="r">' + E(r[1]) + '</span>'; }).join(''); };
@@ -644,15 +648,24 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
         (x.usd ? '<span class="lb" style="margin-top:12px">' + E(x.usd[0]) + '</span><div class="v" style="font-size:11px;line-height:16px">' + E(x.usd[1]) + '</div>' : '') + '</div>' +
         (x.inSum ? '' : '<div><div class="gv-tot">' + kv(x.totals) + '</div><div class="gv-gt">' + x.grand.map(function (g) { return '<span>' + E(g[0]) + '</span><span>' + E(g[1]) + '</span>'; }).join('') + '</div>' +
         (x.roe.length ? '<div class="gv-roe">' + x.roe.map(function (r) { return '<span>' + E(r[0]) + '</span><b>' + E(r[1]) + '</b>'; }).join('') + '</div>' : '') + '</div>') + '</div>' +
-      '<div class="gv-sp"></div>' + ft(1) + '</div>';
-    var p2 = '<div class="' + cls + '" role="document">' + lh(false) +
-      '<div class="gv-ttl s16"><h1 style="font-size:14px">' + E(x.title.toUpperCase()) + ' <span style="font-weight:400;color:#5D6673;font-size:11px;letter-spacing:0">&nbsp;' + E(x.meta[0][1]) + ' · ' + E(x.meta[1][1]) + ' · continued</span></h1></div>' +
-      (x.banks.length ? '<div class="s24"><span class="h">' + E(x.lbBank || 'Bank Details for Remittance') + '</span><div class="gv-two">' + x.banks.map(function (b) { return '<div><div class="gv-pn">' + E(b[0]) + '</div><div class="gv-kv">' + b[1].map(function (r) { return '<span>' + E(r[0]) + '</span><span>' + E(r[1]) + '</span>'; }).join('') + '</div></div>'; }).join('') + '</div></div>' : '') +
-      '<div class="gv-two s24"><div>' + (x.cntrs.length ? '<span class="h">Container Nos. (' + x.cntrs.length + ' x 40HC)</span><div class="gv-cg" style="grid-template-columns:repeat(3,1fr)">' + x.cntrs.map(function (c) { return '<div><i>40HC</i><span>' + E(c) + '</span></div>'; }).join('') + '</div>' : '') + '</div>' +
-        '<div><span class="h">' + E(x.lbLate || 'Late Payment') + '</span><div>' + E(x.late) + '</div></div></div>' +
+      '';
+    var p2h = '<div class="' + cls + '" role="document">' + lh(false) +
+      '<div class="gv-ttl s16"><h1 style="font-size:14px">' + E(x.title.toUpperCase()) + ' <span style="font-weight:400;color:#5D6673;font-size:11px;letter-spacing:0">&nbsp;' + E(x.meta[0][1]) + ' · ' + E(x.meta[1][1]) + ' · continued</span></h1></div>';
+    // Review 04-Dec: one bank account - Bank Details and Late Payment on the same row (PDF does the same); Container Nos. below
+    var bankBox = function (b) { return '<div><div class="gv-pn">' + E(b[0]) + '</div><div class="gv-kv">' + b[1].map(function (r) { return '<span>' + E(r[0]) + '</span><span>' + E(r[1]) + '</span>'; }).join('') + '</div></div>'; };
+    var lateBox = '<div><span class="h">' + E(x.lbLate || 'Late Payment') + '</span><div>' + E(x.late) + '</div></div>';
+    var cntrBox = x.cntrs.length ? '<span class="h">Container Nos. (' + x.cntrs.length + ' x 40HC)</span><div class="gv-cg" style="grid-template-columns:repeat(3,1fr)">' + x.cntrs.map(function (c) { return '<div><i>40HC</i><span>' + E(c) + '</span></div>'; }).join('') + '</div>' : '';
+    var p2 = '' + (x.banks.length === 1
+      ? '<div class="gv-two s24"><div><span class="h">' + E(x.lbBank || 'Bank Details for Remittance') + '</span>' + bankBox(x.banks[0]).slice(5, -6) + '</div>' + lateBox + '</div>' +
+        (cntrBox ? '<div class="gv-two s24"><div>' + cntrBox + '</div><div></div></div>' : '')
+      : (x.banks.length ? '<div class="s24"><span class="h">' + E(x.lbBank || 'Bank Details for Remittance') + '</span><div class="gv-two">' + x.banks.map(bankBox).join('') + '</div></div>' : '') +
+        '<div class="gv-two s24"><div>' + cntrBox + '</div>' + lateBox + '</div>') +
       '<div class="s24 gv-tc"><span class="h">Terms &amp; Conditions</span><ol>' + x.tc.map(function (t) { return '<li>' + E(t) + '</li>'; }).join('') + '</ol><div style="font-size:8px;color:#5D6673;margin-top:4px">Full terms: <a href="https://www.pilship.com" target="_blank" rel="noopener">PIL Conditions of Carriage · www.pilship.com</a></div></div>' +
-      '<div class="gv-sp"></div>' + ft(2) + '</div>';
-    return p1 + p2;
+      '';
+    // Review 04-Dec: one sheet when the invoice fits on one page (same page count as the PDF); otherwise page 2 continues
+    var one = false; try { one = drawInvoiceV2(m).length === 1; } catch (e) {}
+    var end = function (n, of) { return '<div class="gv-sp"></div>' + ft(n, of) + '</div>'; };
+    return one ? p1 + p2 + end(1, 1) : p1 + end(1, 2) + p2h + p2 + end(2, 2);
   }
 
   // PDF (vector, Helvetica) · same layout, flows onto extra pages when needed
@@ -743,8 +756,8 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
       y = by + 6; };
     // Review 02-Dec: India - bank details start on the next page; others - a little more space above bank details
     var per = 3, ll = wrap(x.late, false, 7.9, hw), cr = Math.ceil(x.cntrs.length / per), lateDone = false;
-    if (x.isIN) y += 18;  // India: a little more space after the GST Summary (review 02-Dec)
-    else if (x.banks.length === 1) {
+    if (x.banks.length === 1) {
+      if (x.isIN) y += 2;  // India: a little more space after the totals
       // Review 02-Dec: one bank account - Bank details and Late Payment share a row (two-column grid, same as the other blocks)
       y += 16; var b1 = x.banks[0]; need(34 + Math.max(b1[1].length * 12.5, ll.length * 11));
       H6(x.lbBank || 'Bank Details for Remittance', L, hw); H6(x.lbLate || 'Late Payment', xs2[1], hw);
@@ -757,7 +770,7 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
     if (x.cntrs.length) { H6('Container Nos. (' + x.cntrs.length + ' x 40HC)', L, hw); var ccw = hw / per; x.cntrs.forEach(function (c, i) { var xx = L + (i % per) * ccw, yy = y + 26 + Math.floor(i / per) * 11; p.text(xx, yy, '40HC', { size: 7.1, color: MU }); p.text(xx + 22, yy, c, { size: 7.1 }); }); }
     if (!lateDone) { H6(x.lbLate || 'Late Payment', xs2[1], hw); ll.forEach(function (t, i) { p.text(xs2[1], y + 26 + i * 11, t, { size: 7.9 }); }); }
     if (x.cntrs.length || !lateDone) y += 26 + Math.max(lateDone ? 0 : ll.length, cr) * 11 + 6;
-    if (x.isIN && x.banks.length) { newPage(false); cont(); y += 4; drawBanks(); }
+
     // T&C (two columns, small)
     var tcw = hw - 10, half = Math.ceil(x.tc.length / 2), colH = [0, 0], tcl = x.tc.map(function (t, i) { return wrap((i + 1) + '. ' + t, false, 6, tcw); });
     tcl.forEach(function (l, i) { colH[i < half ? 0 : 1] += l.length * 8 + 2.5; }); need(30 + Math.max(colH[0], colH[1]) - 6);
@@ -1129,17 +1142,17 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
   // Credit note record (Credit Note List format) -> document input
   var CN_PORT = { SIN: 'SGSIN', NSA: 'INNSA', PKG: 'MYPKG', LCH: 'THLCH' }, CN_ROE = { SG: '1.3412', IN: '84.1200', MY: '4.4710', TH: '34.2500' }, CN_LOCAL = { SG: 'SGD', IN: 'INR', MY: 'MYR', TH: 'THB' };
   var CN_CUST = {
-    'Straits Harbour Logistics (SG)': ['SG-100231', 'UEN 201812345K', '21 Pioneer Road, #04-02, Singapore 628491'], 'Meridian Agro Exports (SG)': ['SG-100874', 'UEN 199904417M', '8 Jurong Port Road, Singapore 619088'],
-    'Kinabalu Home Furnishings (SG)': ['SG-101066', 'UEN 201533018D', '60 Tuas South Ave 1, Singapore 637611'], 'Straits Harbour Logistics (MY)': ['MY-200417', 'C20811047090', 'Lot 12, Jalan Pelabuhan, 42000 Port Klang'],
-    'Straits Harbour Logistics (IN)': ['IN-300552', 'GSTIN 27AAGCS4412L1Z5', 'Plot 7, JNPT Road, Navi Mumbai 400707'], 'Orchid Lane Polymers (IN)': ['IN-300781', 'GSTIN 24AACCO9021P1ZK', 'Survey 118, Vapi GIDC, Gujarat 396195'],
-    'Kinabalu Home Furnishings (MY)': ['MY-200903', 'C21003391080', 'No. 3, Jalan Perigi, 81700 Pasir Gudang'], 'Andaman Bay Traders (TH)': ['TH-500318', 'TIN 0105559013374', '88 Moo 3, Laem Chabang, Chonburi 20230']
+    'Straits Harbour Logistics (SG)': ['SG100231', 'UEN 201812345K', '21 Pioneer Road, #04-02, Singapore 628491'], 'Meridian Agro Exports (SG)': ['SG100874', 'UEN 199904417M', '8 Jurong Port Road, Singapore 619088'],
+    'Kinabalu Home Furnishings (SG)': ['SG101066', 'UEN 201533018D', '60 Tuas South Ave 1, Singapore 637611'], 'Straits Harbour Logistics (MY)': ['MY200417', 'C20811047090', 'Lot 12, Jalan Pelabuhan, 42000 Port Klang'],
+    'Straits Harbour Logistics (IN)': ['IN300552', 'GSTIN 27AAGCS4412L1Z5', 'Plot 7, JNPT Road, Navi Mumbai 400707'], 'Orchid Lane Polymers (IN)': ['IN300781', 'GSTIN 24AACCO9021P1ZK', 'Survey 118, Vapi GIDC, Gujarat 396195'],
+    'Kinabalu Home Furnishings (MY)': ['MY200903', 'C21003391080', 'No. 3, Jalan Perigi, 81700 Pasir Gudang'], 'Andaman Bay Traders (TH)': ['TH500318', 'TIN 0105559013374', '88 Moo 3, Laem Chabang, Chonburi 20230']
   };
   // Original invoices behind the sample credit notes (same values as the invoice sample data)
-  var CN_ORIG = { SINOF2602401: ['06 Nov 2026', 'BL-SG-24001', 'Vessel 01 / 012E', 'PILU1000016'], SINOF2602405: ['03 Nov 2026', 'BL-SG-24006', 'Vessel 01 / 012E', 'PILU3000014'],
-    SINOD2602150: ['29 Oct 2026', 'BL-SG-24004', 'Vessel 03 / 108N', 'PILU4000021'], NSAOF2601044: ['04 Nov 2026', 'BL-IN-24005', 'Vessel 04 / 021S', 'PILU2000013'],
-    NSAOF2601051: ['07 Nov 2026', 'BL-IN-24008', 'Vessel 04 / 021S', 'PILU2000027'], PKGOF2600917: ['10 Nov 2026', 'BL-MY-24003', 'Vessel 02 / 044W', 'PILU6000011'] };
+  var CN_ORIG = { SINOF2602401: ['06 Nov 2026', 'SIN687423404', 'KLYG / 0012 / E', 'PILU1000016'], SINOF2602405: ['03 Nov 2026', 'SIN644446331', 'KLYG / 0012 / E', 'PILU3000014'],
+    SINOD2602150: ['29 Oct 2026', 'SIN635920585', 'KSTR / 0108 / N', 'PILU4000021'], NSAOF2601044: ['04 Nov 2026', 'NSA730718433', 'KCRM / 0021 / S', 'PILU2000013'],
+    NSAOF2601051: ['07 Nov 2026', 'NSA799047450', 'KCRM / 0021 / S', 'PILU2000027'], PKGOF2600917: ['10 Nov 2026', 'PKG846120409', 'KPKR / 0044 / W', 'PILU6000011'] };
   function creditInput(cn) {
-    var oh = hsh(cn.orig), od = CN_ORIG[cn.orig] || [dShort(minusDays(cn.date, 9 + oh % 12)), 'BL-' + ({ SIN: 'SG', NSA: 'IN', PKG: 'MY', LCH: 'TH' }[String(cn.no).slice(0, 3)] || 'SG') + '-' + (24010 + oh % 80), 'Vessel 0' + (1 + oh % 6) + ' / 0' + (10 + oh % 89) + 'E', 'PILU' + (1000000 + oh % 899999)];
+    var oh = hsh(cn.orig), od = CN_ORIG[cn.orig] || [dShort(minusDays(cn.date, 9 + oh % 12)), (window.GirsFmt ? GirsFmt.bl(String(cn.no).slice(0, 3), cn.orig) : String(cn.no).slice(0, 3) + (600000000 + oh % 99999999)), (window.GirsFmt ? GirsFmt.vessels[oh % GirsFmt.vessels.length][1] : 'KSJI') + ' / ' + String(100 + oh % 900).padStart(4, '0') + ' / ' + 'EWNS'[oh % 4], (window.GirsFmt ? GirsFmt.cntr(cn.orig, 0) : 'PCIU' + (1000000 + oh % 8999999))];
     cn = Object.assign({ origDate: od[0], bl: od[1], vvd: od[2], cntr: od[3] }, cn);
     ['origDate', 'bl', 'vvd', 'cntr'].forEach(function (k, i) { if (!cn[k] || cn[k] === '—') cn[k] = od[i]; });
     var port = cn.port || CN_PORT[String(cn.no || '').slice(0, 3)] || 'SGSIN', cc = port.slice(0, 2), c = CN_CUST[cn.party] || [];
@@ -1150,6 +1163,25 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
       lines: (cn.lines || []).map(function (l) { return { code: l[0], name: l[1], amt: +l[2] || 0, tax: l[3], cur: l[5], roe: l[5] === 'USD' && CN_LOCAL[cc] !== 'USD' ? CN_ROE[cc] : '—' }; }) };
   }
 
+
+  // On-screen invoice view (same content as the PDF), shared by the invoice pop-ups (Voyage Invoicing, Invoice List details …)
+  function invoiceView(doc) {
+    var x = invoiceModel(doc).v2, S = x.inSum, one = x.banks.length === 1;
+    var kv = function (a) { return a.map(function (r) { return { k: r[0], v: r[1] }; }); };
+    return { hq0: x.hq[0], hq1: x.hq[1], hq2: x.hq[2], title: String(x.title).toUpperCase(), orig: !!x.orig, meta: kv(x.meta),
+      rcvT: x.rcv.title, rcvN: x.rcv.name, rcv: kv(x.rcv.rows), supT: x.sup.title, sup: kv(x.sup.rows),
+      ship: x.ship.map(function (r) { return r ? { k: r[0], v: r[1] } : { k: '', v: '' }; }), hasShip: x.ship.length > 0, shipSt: 'grid-template-columns:repeat(' + (x.shipCols || 3) + ',1fr)',
+      cols: x.cols.map(function (c, n) { return { c: c, cls: x.right[n] ? 'r' : '' }; }),
+      rows: x.rows.map(function (r) { return { cells: x.keys.map(function (k, n) { return { v: r[k], cls: (x.right[n] ? 'r' : '') + (k === 'head' ? ' w' : '') }; }) }; }),
+      isIN: !!S, notIN: !S, n1: String(x.cols.length - 1), ir: String(x.keys.indexOf('roe')),
+      inB0: S ? S.before[0] : '', inB1: S ? S.before[1] : '', inT: S ? S.taxes.map(function (t) { return { l: t[0], r: t[1], v: t[2] }; }) : [], inG0: S ? S.total[0] : '', inG1: S ? S.total[1] : '',
+      tots: S ? [] : x.totals.map(function (t) { return { k: t[0], v: t[1], cls: '' }; }).concat(x.grand.map(function (g, n) { return { k: g[0], v: g[1], cls: n ? '' : 'g' }; })),
+      wordsLb: x.wordsLb || 'Amount in Words', words: x.words, wordsSub: x.wordsSub || '', hasSub: !!x.wordsSub, hasUsd: !!x.usd, usd0: x.usd ? x.usd[0] : '', usd1: x.usd ? x.usd[1] : '',
+      lbBank: x.lbBank || 'Bank Details for Remittance', lbLate: x.lbLate || 'Late Payment', late: x.late, oneBank: one, multiBank: !one && x.banks.length > 1,
+      b0n: one ? x.banks[0][0] : '', b0: one ? kv(x.banks[0][1]) : [], banks: x.banks.map(function (b) { return { n: b[0], rows: kv(b[1]) }; }),
+      hasC: x.cntrs.length > 0, cn: String(x.cntrs.length), cntrs: x.cntrs, tc: x.tc };
+  }
+  invoiceView.empty = { meta: [], rcv: [], sup: [], ship: [], cols: [], rows: [], inT: [], tots: [], banks: [], b0: [], cntrs: [], tc: [] };
   window.GirsDocs = {
     invoice: function (inv, opts) { show(invoiceModel(inv), opts); },
     receipt: function (rc, opts) { show(receiptModel(rc), opts); },
@@ -1160,6 +1192,8 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
     creditMeta: creditInput, // credit note fields incl. B/L, vessel/voyage and customer (used by Credit Note List v3)
     json: function (name, obj) { saveFile(name + '.json', JSON.stringify(obj, null, 2), 'application/json'); },
     model: invoiceModel, // the document fields (used by the Ready to invoice screen)
+    view: invoiceView, // on-screen invoice view model for the invoice pop-ups
+    creditView: function (cn) { return invoiceView(creditInput(cn)); },
     close: close
   };
 })();

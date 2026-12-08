@@ -1,6 +1,6 @@
 /* Version 2 (partial credit): full credit notes are generated without approval; partial ones go to L1 / L2 approval.
    Shared credit note data for pages that show credit notes outside the Credit Note List
-   (same sample data and merge rules as credit-note-list.html). */
+   (same sample data and merge rules as credit-note-list-v3.html). */
 (function () {
   const ME = 'Daniel Tan';
   function all() {
@@ -12,7 +12,7 @@
         lines: [L('DEM', 'Demurrage', 4200, 'SG-SR-9', 9, 'SGD')], status: 'Generated', gfs: 'JV-SG-26-118377', repl: '', steps: { val: 'done', cxl: 'done', cn: 'done', gfs: 'done' } },
       { no: 'PKGOF2600045CR', orig: 'PKGOF2600917', party: 'Kinabalu Home Furnishings (MY)', src: 'Auto', reason: 'FCA approval', ref: 'FCA-26-0151', date: '20 Nov 2026', by: 'GIRS rule BR-CRN-003',
         lines: [L('OFT', 'Ocean Freight', 1650, 'MY-SST-8', 8, 'USD')], status: 'Exception', gfs: '', repl: '', steps: { val: 'fail' },
-        exc: 'Revised charges for BL-MY-24003 not received from LMS. The credit note and new invoice can\'t be generated until LMS sends them.' },
+        exc: 'Revised charges for PKG846120409 not received from LMS. The credit note and new invoice can\'t be generated until LMS sends them.' },
       { no: 'SINOF2600347CR', orig: 'SINOF2602281', party: 'Meridian Agro Exports (SG)', src: 'Auto', reason: 'FCA approval', ref: 'FCA-26-0160', date: '19 Nov 2026', by: 'GIRS rule BR-CRN-003',
         lines: [L('OFT', 'Ocean Freight', 62400, 'ZR-INTL', 0, 'USD')], status: 'Exception', gfs: '', repl: '', steps: { val: 'done', cxl: 'done', cn: 'done', inv: 'done', gfs: 'fail' },
         exc: 'GFS posting failed: accounting period 2026-11 is closed for entity PIL-SG. Credit note and new invoice are created but not yet posted.' },
@@ -38,10 +38,13 @@
       no: c.no, orig: c.orig, party: c.party || '—', src: c.src || 'Manual', reason: c.reason, ref: c.ref && c.ref !== '—' ? c.ref : '', file: c.file || '', date: c.date || '', by: c.by || ME, remark: c.remark || '',
       lines: Array.isArray(c.lines) && c.lines.length && Array.isArray(c.lines[0]) ? c.lines : [L('—', 'Invoice total', c.amount || 0, (c.taxrev || '—').split(' · ')[0], 0, c.cur || 'USD')],
       ctype: c.ctype || 'Full', gfs: c.appr === 'Approved' ? 'JV-' + String(c.no).slice(0, 2) + '-26-1186' + String(c.no).slice(-4, -2) : '', repl: c.appr === 'Approved' && c.reason === 'FCA approval' ? String(c.orig).slice(0, 7) + '2650' : '',
-      status: c.appr === 'Approved' ? 'Generated' : (c.appr || 'Pending approval'), appr: c.ctype === 'Partial' ? [['L1 · Agency Finance', 'Mei Lin Ong', 'Pending', '', ''], ['L2 · Finance Approver', 'Thushy (PIL)', 'Not reached', '', '']] : [] }));
+      status: c.appr === 'Approved' ? 'Generated' : (c.appr || 'Pending approval'), appr: Array.isArray(c.apprSteps) ? c.apprSteps : c.ctype === 'Partial' ? [['L1 · Agency Finance', 'Mei Lin Ong', 'Pending', '', ''], ['L2 · Finance Approver', 'Thushy (PIL)', 'Not reached', '', '']] : [] }));
     let local = {};
     try { local = JSON.parse(localStorage.getItem('girs.cnl.p2') || '{}') || {}; } catch (e) {}
-    return fromPopup.concat(SEED).map((r) => { const o = local[r.no]; return o ? Object.assign({}, r, o) : r; });
+    // Credit notes of the generated sample invoices (girs-inv.js), when the page loads it
+    const head = fromPopup.concat(SEED), seen = new Set(head.map((r) => r.orig));
+    const gen = window.GirsInv && window.GirsInv.creditNotes ? window.GirsInv.creditNotes().filter((r) => !seen.has(r.orig)) : [];
+    return head.concat(gen).map((r) => { const o = local[r.no]; return o ? Object.assign({}, r, o) : r; });
   }
   function flowOf(r) {
       const auto = r.src === 'Auto', fca = r.reason === 'FCA approval', repl = auto ? fca : !!r.repl || (r.status === 'Pending approval' || r.status === 'Draft') && (fca || r.reason === 'Pricing correction' || r.reason === 'Invoice amendment');
